@@ -1,0 +1,182 @@
+[
+  {
+    "at": 0.04,
+    "file": "whoosh_soft_01",
+    "db": -21.0,
+    "align": "start",
+    "pitch": 1.017,
+    "family": "whoosh_soft",
+    "note": "whoosh_soft:beat cut B01"
+  },
+  {
+    "at": 0.48,
+    "file": "thud_architectural_01",
+    "db": -16.0,
+    "align": "start",
+    "pitch": 0.943,
+    "family": "thud_architectural",
+    "note": "thud_architectural:hero reveal B01"
+  },
+  {
+    "at": 2.86,
+    "file": "thud_architectural_02",
+    "db": -16.0,
+    "align": "start",
+    "pitch": 0.973,
+    "family": "thud_architectural",
+    "note": "thud_architectural:hero reveal B02"
+  },
+  {
+    "at": 4.713,
+    "file": "paper_flip_01",
+    "db": -19.0,
+    "align": "start",
+    "pitch": 0.967,
+    "family": "paper_flip",
+    "note": "paper_flip:hero reveal B03"
+  },
+  {
+    "at": 8.633,
+    "file": "thud_architectural_03",
+    "db": -16.0,
+    "align": "start",
+    "pitch": 1.028,
+    "family": "thud_architectural",
+    "note": "thud_architectural:hero reveal B04"
+  },
+  {
+    "at": 12.092,
+    "file": "paper_flip_02",
+    "db": -19.0,
+    "align": "start",
+    "pitch": 1.021,
+    "family": "paper_flip",
+    "note": "paper_flip:hero reveal B05"
+  },
+  {
+    "at": 13.042,
+    "file": "whoosh_tight_01",
+    "db": -20.0,
+    "align": "start",
+    "pitch": 1.047,
+    "family": "whoosh_tight",
+    "note": "whoosh_tight:beat cut B06"
+  },
+  {
+    "at": 14.566,
+    "file": "whoosh_soft_02",
+    "db": -21.0,
+    "align": "start",
+    "pitch": 0.95,
+    "family": "whoosh_soft",
+    "note": "whoosh_soft:beat cut B07"
+  },
+  {
+    "at": 18.646,
+    "file": "whoosh_tight_02",
+    "db": -20.0,
+    "align": "start",
+    "pitch": 0.991,
+    "family": "whoosh_tight",
+    "note": "whoosh_tight:beat cut B08"
+  },
+  {
+    "at": 19.366,
+    "file": "stamp_lock_01",
+    "db": -15.0,
+    "align": "start",
+    "pitch": 0.944,
+    "family": "stamp_lock",
+    "note": "stamp_lock:hero reveal B08"
+  },
+  {
+    "at": 21.211,
+    "file": "thud_architectural_01",
+    "db": -16.0,
+    "align": "start",
+    "pitch": 0.966,
+    "family": "thud_architectural",
+    "note": "thud_architectural:hero reveal B09"
+  },
+  {
+    "at": 24.941,
+    "file": "whoosh_tight_03",
+    "db": -20.0,
+    "align": "start",
+    "pitch": 1.001,
+    "family": "whoosh_tight",
+    "note": "whoosh_tight:beat cut B10"
+  },
+  {
+    "at": 25.991,
+    "file": "stamp_lock_02",
+    "db": -15.0,
+    "align": "start",
+    "pitch": 0.943,
+    "family": "stamp_lock",
+    "note": "stamp_lock:hero reveal B10"
+  },
+  {
+    "at": 27.475,
+    "file": "whoosh_soft_03",
+    "db": -21.0,
+    "align": "start",
+    "pitch": 0.964,
+    "family": "whoosh_soft",
+    "note": "whoosh_soft:beat cut B11"
+  },
+  {
+    "at": 30.515,
+    "file": "whoosh_tight_01",
+    "db": -20.0,
+    "align": "start",
+    "pitch": 1.018,
+    "family": "whoosh_tight",
+    "note": "whoosh_tight:beat cut B12"
+  },
+  {
+    "at": 33.617,
+    "file": "whoosh_soft_01",
+    "db": -21.0,
+    "align": "start",
+    "pitch": 1.005,
+    "family": "whoosh_soft",
+    "note": "whoosh_soft:beat cut B13"
+  },
+  {
+    "at": 33.937,
+    "file": "paper_flip_03",
+    "db": -19.0,
+    "align": "start",
+    "pitch": 0.966,
+    "family": "paper_flip",
+    "note": "paper_flip:hero reveal B13"
+  },
+  {
+    "at": 38.982,
+    "file": "whoosh_tight_02",
+    "db": -20.0,
+    "align": "start",
+    "pitch": 1.011,
+    "family": "whoosh_tight",
+    "note": "whoosh_tight:beat cut B14"
+  },
+  {
+    "at": 43.184,
+    "file": "stamp_lock_03",
+    "db": -15.0,
+    "align": "start",
+    "pitch": 1.037,
+    "family": "stamp_lock",
+    "note": "stamp_lock:hero reveal B15"
+  },
+  {
+    "at": 43.374,
+    "file": "riser_subtle_01",
+    "db": -21.0,
+    "align": "start",
+    "pitch": 0.941,
+    "family": "riser_subtle",
+    "note": "riser_subtle:closing lift"
+  }
+]

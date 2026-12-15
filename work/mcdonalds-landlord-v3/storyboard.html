@@ -1,0 +1,1216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>McDonald&#x27;s Landlord — The Rent Clock (v3) — Storyboard</title>
+  <style>
+    :root {
+      --bg: #0f1115; --card: #171a21; --border: #272c38; --text: #eef1f6; --muted: #98a2b3;
+      --blue-bg: rgba(59,130,246,.12); --blue-bd: #3b82f6;
+      --yellow-bg: rgba(245,158,11,.12); --yellow-bd: #f59e0b;
+      --green-bg: rgba(16,185,129,.12); --green-bd: #10b981;
+      --purple-bg: rgba(168,85,247,.12); --purple-bd: #a855f7;
+      --eng-bg: rgba(236,72,153,.12); --eng-bd: #ec4899;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.45; }
+    .wrap { max-width: 1180px; margin: 0 auto; padding: 28px 20px 64px; }
+    .hero { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 22px 24px; margin-bottom: 20px; }
+    .hero h1 { margin: 0 0 6px; font-size: 26px; }
+    .meta-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 14px; }
+    .meta-box { background: rgba(255,255,255,.03); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; font-size: 13px; }
+    .meta-box strong { display: block; color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .06em; margin-bottom: 3px; }
+    .legend { display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0 0; font-size: 12px; }
+    .legend span { padding: 4px 10px; border-radius: 999px; border: 1px solid var(--border); }
+    .audio-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 12px 16px; margin-bottom: 20px; position: sticky; top: 10px; z-index: 10; }
+    .shot-card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 18px; margin-bottom: 18px; }
+    .shot-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 14px; }
+    .badge { display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 600; margin-right: 6px; background: rgba(255,255,255,.07); }
+    .badge.act { background: #2563eb; color: #fff; }
+    .play-btn { background: #10b981; color: #062118; border: 0; border-radius: 8px; padding: 6px 12px; font-weight: 700; cursor: pointer; font-size: 12px; }
+    .shot-body { display: grid; grid-template-columns: 224px 1fr; gap: 18px; align-items: start; }
+    .wireframe { display: flex; justify-content: center; }
+    .tracks { display: grid; gap: 10px; }
+    .track { border-radius: 10px; padding: 10px 12px; border-left: 4px solid; font-size: 14px; }
+    .track-blue { background: var(--blue-bg); border-color: var(--blue-bd); }
+    .track-yellow { background: var(--yellow-bg); border-color: var(--yellow-bd); }
+    .track-green { background: var(--green-bg); border-color: var(--green-bd); }
+    .track-purple { background: var(--purple-bg); border-color: var(--purple-bd); }
+    .track-eng { background: var(--eng-bg); border-color: var(--eng-bd); }
+    .track-label { font-size: 11px; font-weight: 800; letter-spacing: .06em; opacity: .85; margin-bottom: 4px; }
+    .anchors { margin-top: 6px; font-size: 12px; }
+    .pill { display: inline-block; padding: 1px 7px; border-radius: 999px; background: rgba(255,255,255,.12); margin-right: 4px; }
+    .muted { color: var(--muted); font-size: 12px; }
+    @media (max-width: 780px) { .shot-body { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <h1>McDonald&#x27;s Landlord — The Rent Clock (v3) <span class="muted">(mcdonalds-landlord-v3 · 15 shots · 45.55s · ZERO-RENDER SIGN-OFF)</span></h1>
+      <div>On conventional sites McDonald&#x27;s controls the land and building and collects contracted minimum rent — a slow lunch hits the operator first while the rent roll keeps paying.</div>
+      <div class="meta-grid">
+        <div class="meta-box"><strong>Visual World</strong>Architectural Lease-Clock Maquette: travertine studio miniatures, rainy-Tuesday wet slate, petrol-charcoal ledger data stages, surveyor&#x27;s brass.</div>
+        <div class="meta-box"><strong>Running Device</strong>LEASE LEDGER milestone bar advancing 01 TRAFFIC -&gt; 02 FRANCHISED -&gt; 03 MINIMUM DUE -&gt; 04 20-YR LOCK</div>
+        <div class="meta-box"><strong>Ending / CTA</strong>Send this to someone who thinks burgers pay bills. End card: WHO OWNS THE BUILDING? / SAVE &amp; SHARE</div>
+        <div class="meta-box"><strong>Neuro-Copy Gate</strong>PASS Phase-1 loop (4 rounds): text-lint 0.73 rewrite_potential 0.0 clarity/cognitive 1.0; humanizer scan 20/100 exit0; compare --check-facts OK 8/8; neuro-copy final L1=9 final=8 no red/monotony/premature-payoff. TRIBE NeuroScore probe ABORTED by user (V-JEPA2 stuck ~700s/it on dummy probe) — no TRIBE pass claimed. Voice pace-corrected atempo 1.20 (pitch-preserving) 54.66s-&gt;45.55s to meet validator &lt;=47s; L4 tail alignment patched from Whisper word timestamps (see brief).</div>
+      </div>
+      <div class="legend">
+        <span style="border-color:var(--blue-bd)">Blue = Voiceover &amp; Word Anchors</span>
+        <span style="border-color:var(--yellow-bd)">Yellow = Camera, Hero Subject &amp; Motion</span>
+        <span style="border-color:var(--green-bd)">Green = How This Shot Becomes The Next</span>
+        <span style="border-color:var(--eng-bd)">Pink = Engineering (camera / 3D / layers / safe zones / sub-beats)</span>
+        <span style="border-color:var(--purple-bd)">Purple = Music Arc &amp; SFX Cues</span>
+      </div>
+      
+        <div class="meta-grid">
+          <div class="meta-box"><strong>Motion Language · Tone</strong>calm-sharp architectural editorial<br/>enter cubic-bezier(0.22,1,0.36,1) · exit hard word-onset cut or scale-momentum match</div>
+          <div class="meta-box"><strong>Spring / Units</strong>stiffness 170, damping 24, mass 0.9 — minimal overshoot on serious finance; stamp uses damped spring<br/>base 120ms · stagger 90ms · holdMin 0.4s</div>
+          <div class="meta-box"><strong>Transitions (max 2 families)</strong>hard word-onset cut, scale-momentum match cut</div>
+          <div class="meta-box"><strong>Restraint List</strong>no camera shake; no blur on readable text; no karaoke pills; one exclusive typography slot per beat; max one stamp animation</div>
+        </div>
+        
+    </section>
+    
+        <div class="audio-bar">
+          <strong>Voice Preview:</strong>
+          <audio id="voAudio" controls preload="metadata" src="voice.wav"></audio>
+          <span id="audioStatus" class="muted">Click any shot's Play button to audition its timing.</span>
+        </div>
+        
+    
+        <article class="shot-card" data-shot="1">
+          <div class="shot-header">
+            <div>
+              <span class="badge act">ACT 1 · THE QUIET LUNCH</span>
+              <span class="badge id">Shot 01 · B01</span>
+              <span class="badge time">0.00s → 2.82s (2.82s)</span>
+              <span class="badge stage">STUDIO</span>
+            </div>
+            <button class="play-btn" onclick="playSegment(0.000, 2.820, 1)">Play 0.00s–2.82s</button>
+          </div>
+          <div class="shot-body">
+            <div class="wireframe">
+    <svg viewBox="0 0 270 480" width="216" height="384" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Shot B01 wireframe">
+      <rect width="270" height="480" rx="18" fill="#F6F7F5" stroke="rgba(0,0,0,0.08)" stroke-width="2"/>
+      <line x1="0" y1="120" x2="270" y2="120" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="0" y1="240" x2="270" y2="240" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="0" y1="360" x2="270" y2="360" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="90" y1="0" x2="90" y2="480" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="180" y1="0" x2="180" y2="480" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <rect x="20" y="54" width="230" height="352" rx="10" fill="none" stroke="#C99A3B" stroke-opacity="0.35" stroke-dasharray="6 4"/>
+      <rect x="14" y="62" width="4" height="336" rx="2" fill="#C99A3B" fill-opacity="0.8"/>
+      <rect x="30" y="66" width="210" height="24" rx="12" fill="#C99A3B" fill-opacity="0.16" stroke="#C99A3B" stroke-opacity="0.5"/>
+      <text x="135" y="82" text-anchor="middle" fill="#0B0D0C" font-size="10" font-family="system-ui,sans-serif" font-weight="600">hidden on hook</text>
+      <text x="135" y="124" text-anchor="middle" fill="#C99A3B" font-size="10" font-family="system-ui,sans-serif" font-weight="700" letter-spacing="1.2">HOOK</text>
+      <text x="135" y="160" text-anchor="middle" fill="#0B0D0C" font-size="18" font-family="system-ui,sans-serif" font-weight="800">SLOW LUNCH</text>
+      <text x="135" y="182" text-anchor="middle" fill="rgba(11,13,12,0.45)" font-size="11" font-family="system-ui,sans-serif">Busiest spot in town, quiet at noon</text>
+      <rect x="42" y="206" width="186" height="148" rx="14" fill="#C99A3B" fill-opacity="0.10" stroke="#C99A3B" stroke-width="1.5"/>
+      <circle cx="135" cy="268" r="28" fill="#C99A3B" fill-opacity="0.22" stroke="#C99A3B" stroke-width="1.5"/>
+      <text x="135" y="272" text-anchor="middle" fill="#0B0D0C" font-size="10" font-family="system-ui,sans-serif" font-weight="700">HERO VISUAL</text>
+      <text x="135" y="330" text-anchor="middle" fill="#0B0D0C" font-size="11" font-family="system-ui,sans-serif" font-weight="600">hero_corner_diner on corner </text>
+      <text x="135" y="438" text-anchor="middle" fill="rgba(11,13,12,0.45)" font-size="10" font-family="system-ui,sans-serif">9:16 SAFE ZONE PREVIEW (NO RENDER)</text>
+    </svg>
+    </div>
+            <div class="tracks">
+              <div class="track track-blue">
+                <div class="track-label">BLUE · VOICEOVER &amp; WORD ANCHORS</div>
+                <div class="track-content">&ldquo;Your busiest local McDonald&#x27;s has a slow lunch,&rdquo;<div class="anchors"><strong>Anchors:</strong> <span class="pill">Your busiest local McDonald&#x27;s</span></div></div>
+              </div>
+              <div class="track track-yellow">
+                <div class="track-label">YELLOW · WHAT MOVES (CAMERA + HERO SUBJECT + RUNNING DEVICE)</div>
+                <div class="track-content">
+                  <div><strong>Hero Subject:</strong> hero_corner_diner on corner parcel plinth; two beveled miniature cars slow in drive-thru lane</div>
+                  <div><strong>Camera Move:</strong> iso — continuous from beat start, never reversing</div>
+                  <div><strong>Motion:</strong> Cars roll then slow on &#x27;slow lunch&#x27;; 3/4 iso push-in with continuous drift</div>
+                  <div><strong>Running Device:</strong> hidden on hook</div>
+                </div>
+              </div>
+              <div class="track track-green">
+                <div class="track-label">GREEN · HOW THIS SHOT BECOMES THE NEXT</div>
+                <div class="track-content">Match-cut into payment meter reveal at beat end</div>
+              </div>
+              
+              <div class="track track-eng">
+                <div class="track-label">ENGINEERING · CAMERA / 3D OBJECTS / LAYERS / SAFE ZONES / SUB-BEATS</div>
+                <div class="track-content">
+                  <div><strong>Camera:</strong> from [-6, 4, 10] → to [3, 3, 12] · lookAt [0, -0.6, 0] · fov 40</div>
+                  <div><strong>3D Objects:</strong> ExtrudeGeometry mansard diner, inset emissive windows, bevelled cars on lane; hemisphere+key/fill/rim, RoomEnvironment PMREM</div>
+                  <div><strong>Layers:</strong> hero: hero_corner_diner on corner parcel plinth; two beveled minia · support: editorial supers in exclusive typography slot · texture: palette-consistent materials (#C99A3B) with micro-grain where travertine</div>
+                  <div><strong>Safe Zones (px @1080x1920):</strong> headline y=250..340 · focal3D y=340..1380 · citation y=1400..1500</div>
+                  <div style="margin-top:6px"><strong>Sub-beats (word-locked):</strong><br/>@0.48s &ldquo;local&rdquo; — transform: hero slides forward<br/>@0.94s &ldquo;McDonald&#x27;s&rdquo; — push: camera glides with hero<br/>@1.66s &ldquo;has&rdquo; — sweep: light sweeps across set<br/>@2.08s &ldquo;lunch,&rdquo; — lock: brass element locks into seat</div>
+                </div>
+              </div>
+            
+              <div class="track track-purple">
+                <div class="track-label">PURPLE · MUSIC ARC &amp; SFX CUES</div>
+                <div class="track-content">
+                  <div><strong>Music:</strong> pulse — tight inquisitive architectural groove</div>
+                  <div><strong>SFX:</strong> whoosh_soft</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+        
+        <article class="shot-card" data-shot="2">
+          <div class="shot-header">
+            <div>
+              <span class="badge act">ACT 1 · THE QUIET LUNCH</span>
+              <span class="badge id">Shot 02 · B02</span>
+              <span class="badge time">2.82s → 4.63s (1.81s)</span>
+              <span class="badge stage">STUDIO</span>
+            </div>
+            <button class="play-btn" onclick="playSegment(2.820, 4.633, 2)">Play 2.82s–4.63s</button>
+          </div>
+          <div class="shot-body">
+            <div class="wireframe">
+    <svg viewBox="0 0 270 480" width="216" height="384" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Shot B02 wireframe">
+      <rect width="270" height="480" rx="18" fill="#F6F7F5" stroke="rgba(0,0,0,0.08)" stroke-width="2"/>
+      <line x1="0" y1="120" x2="270" y2="120" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="0" y1="240" x2="270" y2="240" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="0" y1="360" x2="270" y2="360" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="90" y1="0" x2="90" y2="480" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="180" y1="0" x2="180" y2="480" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <rect x="20" y="54" width="230" height="352" rx="10" fill="none" stroke="#C99A3B" stroke-opacity="0.35" stroke-dasharray="6 4"/>
+      <rect x="14" y="62" width="4" height="336" rx="2" fill="#C99A3B" fill-opacity="0.8"/>
+      <rect x="30" y="66" width="210" height="24" rx="12" fill="#C99A3B" fill-opacity="0.16" stroke="#C99A3B" stroke-opacity="0.5"/>
+      <text x="135" y="82" text-anchor="middle" fill="#0B0D0C" font-size="10" font-family="system-ui,sans-serif" font-weight="600">01 TRAFFIC activates</text>
+      <text x="135" y="124" text-anchor="middle" fill="#C99A3B" font-size="10" font-family="system-ui,sans-serif" font-weight="700" letter-spacing="1.2">THE OWNER</text>
+      <text x="135" y="160" text-anchor="middle" fill="#0B0D0C" font-size="18" font-family="system-ui,sans-serif" font-weight="800">STILL GETS PAID.</text>
+      <text x="135" y="182" text-anchor="middle" fill="rgba(11,13,12,0.45)" font-size="11" font-family="system-ui,sans-serif">Owner paid anyway</text>
+      <rect x="42" y="206" width="186" height="148" rx="14" fill="#C99A3B" fill-opacity="0.10" stroke="#C99A3B" stroke-width="1.5"/>
+      <circle cx="135" cy="268" r="28" fill="#C99A3B" fill-opacity="0.22" stroke="#C99A3B" stroke-width="1.5"/>
+      <text x="135" y="272" text-anchor="middle" fill="#0B0D0C" font-size="10" font-family="system-ui,sans-serif" font-weight="700">HERO VISUAL</text>
+      <text x="135" y="330" text-anchor="middle" fill="#0B0D0C" font-size="11" font-family="system-ui,sans-serif" font-weight="600">Brass payment meter plinth s</text>
+      <text x="135" y="438" text-anchor="middle" fill="rgba(11,13,12,0.45)" font-size="10" font-family="system-ui,sans-serif">9:16 SAFE ZONE PREVIEW (NO RENDER)</text>
+    </svg>
+    </div>
+            <div class="tracks">
+              <div class="track track-blue">
+                <div class="track-label">BLUE · VOICEOVER &amp; WORD ANCHORS</div>
+                <div class="track-content">&ldquo;and its owner still gets paid.&rdquo;<div class="anchors"><strong>Anchors:</strong> <span class="pill">and its owner still</span></div></div>
+              </div>
+              <div class="track track-yellow">
+                <div class="track-label">YELLOW · WHAT MOVES (CAMERA + HERO SUBJECT + RUNNING DEVICE)</div>
+                <div class="track-content">
+                  <div><strong>Hero Subject:</strong> Brass payment meter plinth sliding from diner foundation; three brass coins</div>
+                  <div><strong>Camera Move:</strong> push — continuous from beat start, never reversing</div>
+                  <div><strong>Motion:</strong> Meter slides out on rail contact; coins seat flush on meter top y=meterTopY on &#x27;still gets paid&#x27;</div>
+                  <div><strong>Running Device:</strong> 01 TRAFFIC activates</div>
+                </div>
+              </div>
+              <div class="track track-green">
+                <div class="track-label">GREEN · HOW THIS SHOT BECOMES THE NEXT</div>
+                <div class="track-content">Match-cut into noon counter macro</div>
+              </div>
+              
+              <div class="track track-eng">
+                <div class="track-label">ENGINEERING · CAMERA / 3D OBJECTS / LAYERS / SAFE ZONES / SUB-BEATS</div>
+                <div class="track-content">
+                  <div><strong>Camera:</strong> from [-6, 4, 10] → to [3, 3, 12] · lookAt [0, -0.6, 0] · fov 40</div>
+                  <div><strong>3D Objects:</strong> Brass meter block, lathe-turned coins, travertine plinth; warm key light</div>
+                  <div><strong>Layers:</strong> hero: Brass payment meter plinth sliding from diner foundation; th · support: editorial supers in exclusive typography slot · texture: palette-consistent materials (#C99A3B) with micro-grain where travertine</div>
+                  <div><strong>Safe Zones (px @1080x1920):</strong> headline y=250..340 · focal3D y=340..1380 · citation y=1400..1500</div>
+                  <div style="margin-top:6px"><strong>Sub-beats (word-locked):</strong><br/>@2.86s &ldquo;its&rdquo; — rise: counter stack rises<br/>@3.65s &ldquo;gets&rdquo; — hold transform: orbit: slow orbit drift continues<br/>@3.93s &ldquo;paid.&rdquo; — lock: beat locks into next cut</div>
+                </div>
+              </div>
+            
+              <div class="track track-purple">
+                <div class="track-label">PURPLE · MUSIC ARC &amp; SFX CUES</div>
+                <div class="track-content">
+                  <div><strong>Music:</strong> pulse continues</div>
+                  <div><strong>SFX:</strong> chime_data, thud_architectural</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+        
+        <article class="shot-card" data-shot="3">
+          <div class="shot-header">
+            <div>
+              <span class="badge act">ACT 1 · THE QUIET LUNCH</span>
+              <span class="badge id">Shot 03 · B03</span>
+              <span class="badge time">4.63s → 8.61s (3.98s)</span>
+              <span class="badge stage">STUDIO_MACRO</span>
+            </div>
+            <button class="play-btn" onclick="playSegment(4.633, 8.614, 3)">Play 4.63s–8.61s</button>
+          </div>
+          <div class="shot-body">
+            <div class="wireframe">
+    <svg viewBox="0 0 270 480" width="216" height="384" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Shot B03 wireframe">
+      <rect width="270" height="480" rx="18" fill="#F6F7F5" stroke="rgba(0,0,0,0.08)" stroke-width="2"/>
+      <line x1="0" y1="120" x2="270" y2="120" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="0" y1="240" x2="270" y2="240" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="0" y1="360" x2="270" y2="360" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="90" y1="0" x2="90" y2="480" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="180" y1="0" x2="180" y2="480" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <rect x="20" y="54" width="230" height="352" rx="10" fill="none" stroke="#A62626" stroke-opacity="0.35" stroke-dasharray="6 4"/>
+      <rect x="14" y="62" width="4" height="336" rx="2" fill="#A62626" fill-opacity="0.8"/>
+      <rect x="30" y="66" width="210" height="24" rx="12" fill="#A62626" fill-opacity="0.16" stroke="#A62626" stroke-opacity="0.5"/>
+      <text x="135" y="82" text-anchor="middle" fill="#0B0D0C" font-size="10" font-family="system-ui,sans-serif" font-weight="600">01 TRAFFIC</text>
+      <text x="135" y="124" text-anchor="middle" fill="#A62626" font-size="10" font-family="system-ui,sans-serif" font-weight="700" letter-spacing="1.2">NOON RUSH</text>
+      <text x="135" y="160" text-anchor="middle" fill="#0B0D0C" font-size="18" font-family="system-ui,sans-serif" font-weight="800">TRAYS COVER BILLS?</text>
+      <text x="135" y="182" text-anchor="middle" fill="rgba(11,13,12,0.45)" font-size="11" font-family="system-ui,sans-serif">Noon rush at the counter</text>
+      <rect x="42" y="206" width="186" height="148" rx="14" fill="#A62626" fill-opacity="0.10" stroke="#A62626" stroke-width="1.5"/>
+      <circle cx="135" cy="268" r="28" fill="#A62626" fill-opacity="0.22" stroke="#A62626" stroke-width="1.5"/>
+      <text x="135" y="272" text-anchor="middle" fill="#0B0D0C" font-size="10" font-family="system-ui,sans-serif" font-weight="700">HERO VISUAL</text>
+      <text x="135" y="330" text-anchor="middle" fill="#0B0D0C" font-size="11" font-family="system-ui,sans-serif" font-weight="600">Three hero_burger_tray units</text>
+      <text x="135" y="438" text-anchor="middle" fill="rgba(11,13,12,0.45)" font-size="10" font-family="system-ui,sans-serif">9:16 SAFE ZONE PREVIEW (NO RENDER)</text>
+    </svg>
+    </div>
+            <div class="tracks">
+              <div class="track track-blue">
+                <div class="track-label">BLUE · VOICEOVER &amp; WORD ANCHORS</div>
+                <div class="track-content">&ldquo;You watch trays rush at noon because burgers look like they&#x27;re covering the bills.&rdquo;<div class="anchors"><strong>Anchors:</strong> <span class="pill">You watch trays rush</span></div></div>
+              </div>
+              <div class="track track-yellow">
+                <div class="track-label">YELLOW · WHAT MOVES (CAMERA + HERO SUBJECT + RUNNING DEVICE)</div>
+                <div class="track-content">
+                  <div><strong>Hero Subject:</strong> Three hero_burger_tray units on travertine counter rail; paper invoice slips behind</div>
+                  <div><strong>Camera Move:</strong> push — continuous from beat start, never reversing</div>
+                  <div><strong>Motion:</strong> Trays glide staggered on y=counterTopY; invoices rise dwarfed on &#x27;because burgers look&#x27;</div>
+                  <div><strong>Running Device:</strong> 01 TRAFFIC</div>
+                </div>
+              </div>
+              <div class="track track-green">
+                <div class="track-label">GREEN · HOW THIS SHOT BECOMES THE NEXT</div>
+                <div class="track-content">Scale-momentum wipe into rainy street</div>
+              </div>
+              
+              <div class="track track-eng">
+                <div class="track-label">ENGINEERING · CAMERA / 3D OBJECTS / LAYERS / SAFE ZONES / SUB-BEATS</div>
+                <div class="track-content">
+                  <div><strong>Camera:</strong> from [-6, 4, 10] → to [3, 3, 12] · lookAt [0, -0.6, 0] · fov 38</div>
+                  <div><strong>3D Objects:</strong> LatheGeometry burger stacks, fluted fry sleeves, tapered cups; macro travertine counter</div>
+                  <div><strong>Layers:</strong> hero: Three hero_burger_tray units on travertine counter rail; pap · support: editorial supers in exclusive typography slot · texture: palette-consistent materials (#A62626) with micro-grain where travertine</div>
+                  <div><strong>Safe Zones (px @1080x1920):</strong> headline y=250..340 · focal3D y=340..1380 · citation y=1400..1500</div>
+                  <div style="margin-top:6px"><strong>Sub-beats (word-locked):</strong><br/>@4.713s &ldquo;watch&rdquo; — grow: parcel glow grows<br/>@5.333s &ldquo;rush&rdquo; — pulse: motif pulse advances<br/>@5.813s &ldquo;noon&rdquo; — spin: clock hand spins onward<br/>@5.953s &ldquo;because&rdquo; — transform: signature beat transforms on this word<br/>@6.333s &ldquo;burgers&rdquo; — flood: warm light floods set<br/>@7.033s &ldquo;like&rdquo; — transform: hero slides forward<br/>@7.433s &ldquo;covering&rdquo; — push: camera glides with hero<br/>@7.913s &ldquo;bills.&rdquo; — sweep: light sweeps across set</div>
+                </div>
+              </div>
+            
+              <div class="track track-purple">
+                <div class="track-label">PURPLE · MUSIC ARC &amp; SFX CUES</div>
+                <div class="track-content">
+                  <div><strong>Music:</strong> pulse continues</div>
+                  <div><strong>SFX:</strong> whoosh_tight, paper_flip</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+        
+        <article class="shot-card" data-shot="4">
+          <div class="shot-header">
+            <div>
+              <span class="badge act">ACT 1 · THE QUIET LUNCH</span>
+              <span class="badge id">Shot 04 · B04</span>
+              <span class="badge time">8.61s → 11.99s (3.38s)</span>
+              <span class="badge stage">RAIN_STREET</span>
+            </div>
+            <button class="play-btn" onclick="playSegment(8.614, 11.992, 4)">Play 8.61s–11.99s</button>
+          </div>
+          <div class="shot-body">
+            <div class="wireframe">
+    <svg viewBox="0 0 270 480" width="216" height="384" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Shot B04 wireframe">
+      <rect width="270" height="480" rx="18" fill="#F6F7F5" stroke="rgba(0,0,0,0.08)" stroke-width="2"/>
+      <line x1="0" y1="120" x2="270" y2="120" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="0" y1="240" x2="270" y2="240" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="0" y1="360" x2="270" y2="360" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="90" y1="0" x2="90" y2="480" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="180" y1="0" x2="180" y2="480" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <rect x="20" y="54" width="230" height="352" rx="10" fill="none" stroke="#4B7FA3" stroke-opacity="0.35" stroke-dasharray="6 4"/>
+      <rect x="14" y="62" width="4" height="336" rx="2" fill="#4B7FA3" fill-opacity="0.8"/>
+      <rect x="30" y="66" width="210" height="24" rx="12" fill="#4B7FA3" fill-opacity="0.16" stroke="#4B7FA3" stroke-opacity="0.5"/>
+      <text x="135" y="82" text-anchor="middle" fill="#0B0D0C" font-size="10" font-family="system-ui,sans-serif" font-weight="600">01 TRAFFIC</text>
+      <text x="135" y="124" text-anchor="middle" fill="#4B7FA3" font-size="10" font-family="system-ui,sans-serif" font-weight="700" letter-spacing="1.2">RAINY TUESDAY</text>
+      <text x="135" y="160" text-anchor="middle" fill="#0B0D0C" font-size="18" font-family="system-ui,sans-serif" font-weight="800">EMPTY DRIVE-THRU</text>
+      <text x="135" y="182" text-anchor="middle" fill="rgba(11,13,12,0.45)" font-size="11" font-family="system-ui,sans-serif">Rainy Tuesday, empty lane</text>
+      <rect x="42" y="206" width="186" height="148" rx="14" fill="#4B7FA3" fill-opacity="0.10" stroke="#4B7FA3" stroke-width="1.5"/>
+      <circle cx="135" cy="268" r="28" fill="#4B7FA3" fill-opacity="0.22" stroke="#4B7FA3" stroke-width="1.5"/>
+      <text x="135" y="272" text-anchor="middle" fill="#0B0D0C" font-size="10" font-family="system-ui,sans-serif" font-weight="700">HERO VISUAL</text>
+      <text x="135" y="330" text-anchor="middle" fill="#0B0D0C" font-size="11" font-family="system-ui,sans-serif" font-weight="600">hero_corner_diner on wet sla</text>
+      <text x="135" y="438" text-anchor="middle" fill="rgba(11,13,12,0.45)" font-size="10" font-family="system-ui,sans-serif">9:16 SAFE ZONE PREVIEW (NO RENDER)</text>
+    </svg>
+    </div>
+            <div class="tracks">
+              <div class="track track-blue">
+                <div class="track-label">BLUE · VOICEOVER &amp; WORD ANCHORS</div>
+                <div class="track-content">&ldquo;Picture a rainy Tuesday when your drive-thru lane sits empty.&rdquo;<div class="anchors"><strong>Anchors:</strong> <span class="pill">Picture a rainy Tuesday</span></div></div>
+              </div>
+              <div class="track track-yellow">
+                <div class="track-label">YELLOW · WHAT MOVES (CAMERA + HERO SUBJECT + RUNNING DEVICE)</div>
+                <div class="track-content">
+                  <div><strong>Hero Subject:</strong> hero_corner_diner on wet slate asphalt; glowing menu pedestal over empty lane; hash() rain streaks</div>
+                  <div><strong>Camera Move:</strong> orbit — continuous from beat start, never reversing</div>
+                  <div><strong>Motion:</strong> Lighting snaps cool; rain streaks fall deterministically; lane stays empty</div>
+                  <div><strong>Running Device:</strong> 01 TRAFFIC</div>
+                </div>
+              </div>
+              <div class="track track-green">
+                <div class="track-label">GREEN · HOW THIS SHOT BECOMES THE NEXT</div>
+                <div class="track-content">Hard word-onset cut into warm window interior</div>
+              </div>
+              
+              <div class="track track-eng">
+                <div class="track-label">ENGINEERING · CAMERA / 3D OBJECTS / LAYERS / SAFE ZONES / SUB-BEATS</div>
+                <div class="track-content">
+                  <div><strong>Camera:</strong> from [-6, 4, 10] → to [3, 3, 12] · lookAt [0, -0.6, 0] · fov 40</div>
+                  <div><strong>3D Objects:</strong> Wet asphalt plane roughness 0.32, rain line segments, emissive menu pedestal; cool hemisphere</div>
+                  <div><strong>Layers:</strong> hero: hero_corner_diner on wet slate asphalt; glowing menu pedesta · support: editorial supers in exclusive typography slot · texture: palette-consistent materials (#4B7FA3) with micro-grain where travertine</div>
+                  <div><strong>Safe Zones (px @1080x1920):</strong> headline y=250..340 · focal3D y=340..1380 · citation y=1400..1500</div>
+                  <div style="margin-top:6px"><strong>Sub-beats (word-locked):</strong><br/>@8.633s &ldquo;a&rdquo; — lock: brass element locks into seat<br/>@9.094s &ldquo;Tuesday&rdquo; — rise: counter stack rises<br/>@10.053s &ldquo;your&rdquo; — hold transform: orbit: slow orbit drift continues<br/>@10.754s &ldquo;lane&rdquo; — grow: parcel glow grows<br/>@11.274s &ldquo;empty.&rdquo; — pulse: motif pulse advances</div>
+                </div>
+              </div>
+            
+              <div class="track track-purple">
+                <div class="track-label">PURPLE · MUSIC ARC &amp; SFX CUES</div>
+                <div class="track-content">
+                  <div><strong>Music:</strong> half_time — cool atmospheric drop</div>
+                  <div><strong>SFX:</strong> whoosh_soft</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+        
+        <article class="shot-card" data-shot="5">
+          <div class="shot-header">
+            <div>
+              <span class="badge act">ACT 1 · THE QUIET LUNCH</span>
+              <span class="badge id">Shot 05 · B05</span>
+              <span class="badge time">11.99s → 13.03s (1.04s)</span>
+              <span class="badge stage">RAIN_STREET</span>
+            </div>
+            <button class="play-btn" onclick="playSegment(11.992, 13.032, 5)">Play 11.99s–13.03s</button>
+          </div>
+          <div class="shot-body">
+            <div class="wireframe">
+    <svg viewBox="0 0 270 480" width="216" height="384" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Shot B05 wireframe">
+      <rect width="270" height="480" rx="18" fill="#F6F7F5" stroke="rgba(0,0,0,0.08)" stroke-width="2"/>
+      <line x1="0" y1="120" x2="270" y2="120" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="0" y1="240" x2="270" y2="240" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="0" y1="360" x2="270" y2="360" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="90" y1="0" x2="90" y2="480" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="180" y1="0" x2="180" y2="480" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <rect x="20" y="54" width="230" height="352" rx="10" fill="none" stroke="#4B7FA3" stroke-opacity="0.35" stroke-dasharray="6 4"/>
+      <rect x="14" y="62" width="4" height="336" rx="2" fill="#4B7FA3" fill-opacity="0.8"/>
+      <rect x="30" y="66" width="210" height="24" rx="12" fill="#4B7FA3" fill-opacity="0.16" stroke="#4B7FA3" stroke-opacity="0.5"/>
+      <text x="135" y="82" text-anchor="middle" fill="#0B0D0C" font-size="10" font-family="system-ui,sans-serif" font-weight="600">02 FRANCHISED pre-arm</text>
+      <text x="135" y="124" text-anchor="middle" fill="#4B7FA3" font-size="10" font-family="system-ui,sans-serif" font-weight="700" letter-spacing="1.2">THE CREW</text>
+      <text x="135" y="160" text-anchor="middle" fill="#0B0D0C" font-size="18" font-family="system-ui,sans-serif" font-weight="800">STILL CLOCKS IN</text>
+      <text x="135" y="182" text-anchor="middle" fill="rgba(11,13,12,0.45)" font-size="11" font-family="system-ui,sans-serif">Crew clocks in anyway</text>
+      <rect x="42" y="206" width="186" height="148" rx="14" fill="#4B7FA3" fill-opacity="0.10" stroke="#4B7FA3" stroke-width="1.5"/>
+      <circle cx="135" cy="268" r="28" fill="#4B7FA3" fill-opacity="0.22" stroke="#4B7FA3" stroke-width="1.5"/>
+      <text x="135" y="272" text-anchor="middle" fill="#0B0D0C" font-size="10" font-family="system-ui,sans-serif" font-weight="700">HERO VISUAL</text>
+      <text x="135" y="330" text-anchor="middle" fill="#0B0D0C" font-size="11" font-family="system-ui,sans-serif" font-weight="600">Warm glowing diner window cl</text>
+      <text x="135" y="438" text-anchor="middle" fill="rgba(11,13,12,0.45)" font-size="10" font-family="system-ui,sans-serif">9:16 SAFE ZONE PREVIEW (NO RENDER)</text>
+    </svg>
+    </div>
+            <div class="tracks">
+              <div class="track track-blue">
+                <div class="track-label">BLUE · VOICEOVER &amp; WORD ANCHORS</div>
+                <div class="track-content">&ldquo;The crew still clocks in&rdquo;<div class="anchors"><strong>Anchors:</strong> <span class="pill">The crew still clocks</span></div></div>
+              </div>
+              <div class="track track-yellow">
+                <div class="track-label">YELLOW · WHAT MOVES (CAMERA + HERO SUBJECT + RUNNING DEVICE)</div>
+                <div class="track-content">
+                  <div><strong>Hero Subject:</strong> Warm glowing diner window close-up; brass punch-card and wall timecard slot</div>
+                  <div><strong>Camera Move:</strong> push — continuous from beat start, never reversing</div>
+                  <div><strong>Motion:</strong> Punch-card drops into slot y=slotTopY on &#x27;clocks in&#x27;; interior warms while street stays blue</div>
+                  <div><strong>Running Device:</strong> 02 FRANCHISED pre-arm</div>
+                </div>
+              </div>
+              <div class="track track-green">
+                <div class="track-label">GREEN · HOW THIS SHOT BECOMES THE NEXT</div>
+                <div class="track-content">Hard cut on &#x27;while&#x27; into rent clock spotlight</div>
+              </div>
+              
+              <div class="track track-eng">
+                <div class="track-label">ENGINEERING · CAMERA / 3D OBJECTS / LAYERS / SAFE ZONES / SUB-BEATS</div>
+                <div class="track-content">
+                  <div><strong>Camera:</strong> from [-6, 4, 10] → to [3, 3, 12] · lookAt [0, -0.6, 0] · fov 38</div>
+                  <div><strong>3D Objects:</strong> Recessed emissive window panes, brass slot plate, punch-card slab; warm point light inside</div>
+                  <div><strong>Layers:</strong> hero: Warm glowing diner window close-up; brass punch-card and wal · support: editorial supers in exclusive typography slot · texture: palette-consistent materials (#4B7FA3) with micro-grain where travertine</div>
+                  <div><strong>Safe Zones (px @1080x1920):</strong> headline y=250..340 · focal3D y=340..1380 · citation y=1400..1500</div>
+                  <div style="margin-top:6px"><strong>Sub-beats (word-locked):</strong><br/>@12.092s &ldquo;crew&rdquo; — spin: clock hand spins onward<br/>@12.512s &ldquo;clocks&rdquo; — flood: warm light floods set</div>
+                </div>
+              </div>
+            
+              <div class="track track-purple">
+                <div class="track-label">PURPLE · MUSIC ARC &amp; SFX CUES</div>
+                <div class="track-content">
+                  <div><strong>Music:</strong> half_time continues</div>
+                  <div><strong>SFX:</strong> thud_architectural</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+        
+        <article class="shot-card" data-shot="6">
+          <div class="shot-header">
+            <div>
+              <span class="badge act">ACT 2 · THE RENT CLOCK</span>
+              <span class="badge id">Shot 06 · B06</span>
+              <span class="badge time">13.03s → 14.56s (1.52s)</span>
+              <span class="badge stage">DATA</span>
+            </div>
+            <button class="play-btn" onclick="playSegment(13.032, 14.556, 6)">Play 13.03s–14.56s</button>
+          </div>
+          <div class="shot-body">
+            <div class="wireframe">
+    <svg viewBox="0 0 270 480" width="216" height="384" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Shot B06 wireframe">
+      <rect width="270" height="480" rx="18" fill="#F6F7F5" stroke="rgba(0,0,0,0.08)" stroke-width="2"/>
+      <line x1="0" y1="120" x2="270" y2="120" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="0" y1="240" x2="270" y2="240" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="0" y1="360" x2="270" y2="360" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="90" y1="0" x2="90" y2="480" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="180" y1="0" x2="180" y2="480" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <rect x="20" y="54" width="230" height="352" rx="10" fill="none" stroke="#C99A3B" stroke-opacity="0.35" stroke-dasharray="6 4"/>
+      <rect x="14" y="62" width="4" height="336" rx="2" fill="#C99A3B" fill-opacity="0.8"/>
+      <rect x="30" y="66" width="210" height="24" rx="12" fill="#C99A3B" fill-opacity="0.16" stroke="#C99A3B" stroke-opacity="0.5"/>
+      <text x="135" y="82" text-anchor="middle" fill="#0B0D0C" font-size="10" font-family="system-ui,sans-serif" font-weight="600">02 FRANCHISED</text>
+      <text x="135" y="124" text-anchor="middle" fill="#C99A3B" font-size="10" font-family="system-ui,sans-serif" font-weight="700" letter-spacing="1.2">RENT CLOCK</text>
+      <text x="135" y="160" text-anchor="middle" fill="#0B0D0C" font-size="18" font-family="system-ui,sans-serif" font-weight="800">STILL TICKING.</text>
+      <text x="135" y="182" text-anchor="middle" fill="rgba(11,13,12,0.45)" font-size="11" font-family="system-ui,sans-serif">Rent clock ticks on</text>
+      <rect x="42" y="206" width="186" height="148" rx="14" fill="#C99A3B" fill-opacity="0.10" stroke="#C99A3B" stroke-width="1.5"/>
+      <circle cx="135" cy="268" r="28" fill="#C99A3B" fill-opacity="0.22" stroke="#C99A3B" stroke-width="1.5"/>
+      <text x="135" y="272" text-anchor="middle" fill="#0B0D0C" font-size="10" font-family="system-ui,sans-serif" font-weight="700">HERO VISUAL</text>
+      <text x="135" y="330" text-anchor="middle" fill="#0B0D0C" font-size="11" font-family="system-ui,sans-serif" font-weight="600">hero_brass_rent_clock in ove</text>
+      <text x="135" y="438" text-anchor="middle" fill="rgba(11,13,12,0.45)" font-size="10" font-family="system-ui,sans-serif">9:16 SAFE ZONE PREVIEW (NO RENDER)</text>
+    </svg>
+    </div>
+            <div class="tracks">
+              <div class="track track-blue">
+                <div class="track-label">BLUE · VOICEOVER &amp; WORD ANCHORS</div>
+                <div class="track-content">&ldquo;while the rent clock ticks behind them.&rdquo;<div class="anchors"><strong>Anchors:</strong> <span class="pill">while the rent clock</span></div></div>
+              </div>
+              <div class="track track-yellow">
+                <div class="track-label">YELLOW · WHAT MOVES (CAMERA + HERO SUBJECT + RUNNING DEVICE)</div>
+                <div class="track-content">
+                  <div><strong>Hero Subject:</strong> hero_brass_rent_clock in overhead spotlight behind wireframe diner outline</div>
+                  <div><strong>Camera Move:</strong> push — continuous from beat start, never reversing</div>
+                  <div><strong>Motion:</strong> Second hand ticks on exact half-second pulses; pendulum swings deterministically from frame</div>
+                  <div><strong>Running Device:</strong> 02 FRANCHISED</div>
+                </div>
+              </div>
+              <div class="track track-green">
+                <div class="track-label">GREEN · HOW THIS SHOT BECOMES THE NEXT</div>
+                <div class="track-content">Crash-cut into 10x10 lot matrix</div>
+              </div>
+              
+              <div class="track track-eng">
+                <div class="track-label">ENGINEERING · CAMERA / 3D OBJECTS / LAYERS / SAFE ZONES / SUB-BEATS</div>
+                <div class="track-content">
+                  <div><strong>Camera:</strong> from [-6, 4, 10] → to [3, 3, 12] · lookAt [0, -0.6, 0] · fov 38</div>
+                  <div><strong>3D Objects:</strong> Turned brass torus bezel, ivory clock face, twin-rod pendulum; single overhead spotlight</div>
+                  <div><strong>Layers:</strong> hero: hero_brass_rent_clock in overhead spotlight behind wireframe · support: editorial supers in exclusive typography slot · texture: palette-consistent materials (#C99A3B) with micro-grain where travertine</div>
+                  <div><strong>Safe Zones (px @1080x1920):</strong> headline y=250..340 · focal3D y=340..1380 · citation y=1400..1500</div>
+                  <div style="margin-top:6px"><strong>Sub-beats (word-locked):</strong><br/>@13.272s &ldquo;the&rdquo; — transform: hero slides forward<br/>@13.792s &ldquo;ticks&rdquo; — push: camera glides with hero<br/>@14.312s &ldquo;them.&rdquo; — sweep: light sweeps across set</div>
+                </div>
+              </div>
+            
+              <div class="track track-purple">
+                <div class="track-label">PURPLE · MUSIC ARC &amp; SFX CUES</div>
+                <div class="track-content">
+                  <div><strong>Music:</strong> tape_stop_silence — bounded tension dropout, then crash re-entry next beat</div>
+                  <div><strong>SFX:</strong> ticker_click</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+        
+        <article class="shot-card" data-shot="7">
+          <div class="shot-header">
+            <div>
+              <span class="badge act">ACT 2 · THE RENT CLOCK</span>
+              <span class="badge id">Shot 07 · B07</span>
+              <span class="badge time">14.56s → 18.64s (4.08s)</span>
+              <span class="badge stage">DATA</span>
+            </div>
+            <button class="play-btn" onclick="playSegment(14.556, 18.636, 7)">Play 14.56s–18.64s</button>
+          </div>
+          <div class="shot-body">
+            <div class="wireframe">
+    <svg viewBox="0 0 270 480" width="216" height="384" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Shot B07 wireframe">
+      <rect width="270" height="480" rx="18" fill="#F6F7F5" stroke="rgba(0,0,0,0.08)" stroke-width="2"/>
+      <line x1="0" y1="120" x2="270" y2="120" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="0" y1="240" x2="270" y2="240" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="0" y1="360" x2="270" y2="360" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="90" y1="0" x2="90" y2="480" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="180" y1="0" x2="180" y2="480" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <rect x="20" y="54" width="230" height="352" rx="10" fill="none" stroke="#C99A3B" stroke-opacity="0.35" stroke-dasharray="6 4"/>
+      <rect x="14" y="62" width="4" height="336" rx="2" fill="#C99A3B" fill-opacity="0.8"/>
+      <rect x="30" y="66" width="210" height="24" rx="12" fill="#C99A3B" fill-opacity="0.16" stroke="#C99A3B" stroke-opacity="0.5"/>
+      <text x="135" y="82" text-anchor="middle" fill="#0B0D0C" font-size="10" font-family="system-ui,sans-serif" font-weight="600">02 FRANCHISED locks active</text>
+      <text x="135" y="124" text-anchor="middle" fill="#C99A3B" font-size="10" font-family="system-ui,sans-serif" font-weight="700" letter-spacing="1.2">45,356 RESTAURANTS</text>
+      <text x="135" y="160" text-anchor="middle" fill="#0B0D0C" font-size="18" font-family="system-ui,sans-serif" font-weight="800">MOST FRANCHISED</text>
+      <text x="135" y="182" text-anchor="middle" fill="rgba(11,13,12,0.45)" font-size="11" font-family="system-ui,sans-serif">45,356 restaurants systemwide</text>
+      <rect x="42" y="206" width="186" height="148" rx="14" fill="#C99A3B" fill-opacity="0.10" stroke="#C99A3B" stroke-width="1.5"/>
+      <circle cx="135" cy="268" r="28" fill="#C99A3B" fill-opacity="0.22" stroke="#C99A3B" stroke-width="1.5"/>
+      <text x="135" y="272" text-anchor="middle" fill="#0B0D0C" font-size="10" font-family="system-ui,sans-serif" font-weight="700">HERO VISUAL</text>
+      <text x="135" y="330" text-anchor="middle" fill="#0B0D0C" font-size="11" font-family="system-ui,sans-serif" font-weight="600">LotMatrix3D 10x10 architectu</text>
+      <text x="135" y="438" text-anchor="middle" fill="rgba(11,13,12,0.45)" font-size="10" font-family="system-ui,sans-serif">9:16 SAFE ZONE PREVIEW (NO RENDER)</text>
+    </svg>
+    </div>
+            <div class="tracks">
+              <div class="track track-blue">
+                <div class="track-label">BLUE · VOICEOVER &amp; WORD ANCHORS</div>
+                <div class="track-content">&ldquo;Most of the 45,356 restaurants are franchised,&rdquo;<div class="anchors"><strong>Anchors:</strong> <span class="pill">Most of the 45,356</span></div></div>
+              </div>
+              <div class="track track-yellow">
+                <div class="track-label">YELLOW · WHAT MOVES (CAMERA + HERO SUBJECT + RUNNING DEVICE)</div>
+                <div class="track-content">
+                  <div><strong>Hero Subject:</strong> LotMatrix3D 10x10 architectural tiles: 95 brass franchised tiles, 5 slate company tiles</div>
+                  <div><strong>Camera Move:</strong> drone — continuous from beat start, never reversing</div>
+                  <div><strong>Motion:</strong> Tiles snap upright in deterministic hash wave; brass tiles illuminate first</div>
+                  <div><strong>Running Device:</strong> 02 FRANCHISED locks active</div>
+                </div>
+              </div>
+              <div class="track track-green">
+                <div class="track-label">GREEN · HOW THIS SHOT BECOMES THE NEXT</div>
+                <div class="track-content">Match-cut down to split plinth counter</div>
+              </div>
+              
+              <div class="track track-eng">
+                <div class="track-label">ENGINEERING · CAMERA / 3D OBJECTS / LAYERS / SAFE ZONES / SUB-BEATS</div>
+                <div class="track-content">
+                  <div><strong>Camera:</strong> from [-6, 4, 10] → to [3, 3, 12] · lookAt [0, -0.6, 0] · fov 36</div>
+                  <div><strong>3D Objects:</strong> 100 beveled lot tiles on dark plinth, brass emissive tiles, pyramid roof blocks; cool grid floor</div>
+                  <div><strong>Layers:</strong> hero: LotMatrix3D 10x10 architectural tiles: 95 brass franchised t · support: editorial supers in exclusive typography slot · texture: palette-consistent materials (#C99A3B) with micro-grain where travertine</div>
+                  <div><strong>Safe Zones (px @1080x1920):</strong> headline y=250..340 · focal3D y=340..1380 · citation y=1400..1500</div>
+                  <div style="margin-top:6px"><strong>Sub-beats (word-locked):</strong><br/>@14.816s &ldquo;of&rdquo; — lock: brass element locks into seat<br/>@16.116s &ldquo;restaurants&rdquo; — hold transform: rise: counter stack rises<br/>@17.256s &ldquo;are&rdquo; — hold transform: orbit: slow orbit drift continues<br/>@17.756s &ldquo;franchised,&rdquo; — grow: parcel glow grows<br/>@18.636s &ldquo;so&rdquo; — hold transform: holds into next beat</div>
+                </div>
+              </div>
+            
+              <div class="track track-purple">
+                <div class="track-label">PURPLE · MUSIC ARC &amp; SFX CUES</div>
+                <div class="track-content">
+                  <div><strong>Music:</strong> crash_drop — full authoritative beat re-entry</div>
+                  <div><strong>SFX:</strong> crash_drop, riser_subtle, chime_data</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+        
+        <article class="shot-card" data-shot="8">
+          <div class="shot-header">
+            <div>
+              <span class="badge act">ACT 2 · THE RENT CLOCK</span>
+              <span class="badge id">Shot 08 · B08</span>
+              <span class="badge time">18.64s → 21.03s (2.39s)</span>
+              <span class="badge stage">STUDIO</span>
+            </div>
+            <button class="play-btn" onclick="playSegment(18.636, 21.031, 8)">Play 18.64s–21.03s</button>
+          </div>
+          <div class="shot-body">
+            <div class="wireframe">
+    <svg viewBox="0 0 270 480" width="216" height="384" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Shot B08 wireframe">
+      <rect width="270" height="480" rx="18" fill="#F6F7F5" stroke="rgba(0,0,0,0.08)" stroke-width="2"/>
+      <line x1="0" y1="120" x2="270" y2="120" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="0" y1="240" x2="270" y2="240" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="0" y1="360" x2="270" y2="360" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="90" y1="0" x2="90" y2="480" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="180" y1="0" x2="180" y2="480" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <rect x="20" y="54" width="230" height="352" rx="10" fill="none" stroke="#C99A3B" stroke-opacity="0.35" stroke-dasharray="6 4"/>
+      <rect x="14" y="62" width="4" height="336" rx="2" fill="#C99A3B" fill-opacity="0.8"/>
+      <rect x="30" y="66" width="210" height="24" rx="12" fill="#C99A3B" fill-opacity="0.16" stroke="#C99A3B" stroke-opacity="0.5"/>
+      <text x="135" y="82" text-anchor="middle" fill="#0B0D0C" font-size="10" font-family="system-ui,sans-serif" font-weight="600">02 FRANCHISED</text>
+      <text x="135" y="124" text-anchor="middle" fill="#C99A3B" font-size="10" font-family="system-ui,sans-serif" font-weight="700" letter-spacing="1.2">FRANCHISEE STAFF</text>
+      <text x="135" y="160" text-anchor="middle" fill="#0B0D0C" font-size="18" font-family="system-ui,sans-serif" font-weight="800">WORKS FOR SOMEONE ELSE</text>
+      <text x="135" y="182" text-anchor="middle" fill="rgba(11,13,12,0.45)" font-size="11" font-family="system-ui,sans-serif">Your server works for the operator</text>
+      <rect x="42" y="206" width="186" height="148" rx="14" fill="#C99A3B" fill-opacity="0.10" stroke="#C99A3B" stroke-width="1.5"/>
+      <circle cx="135" cy="268" r="28" fill="#C99A3B" fill-opacity="0.22" stroke="#C99A3B" stroke-width="1.5"/>
+      <text x="135" y="272" text-anchor="middle" fill="#0B0D0C" font-size="10" font-family="system-ui,sans-serif" font-weight="700">HERO VISUAL</text>
+      <text x="135" y="330" text-anchor="middle" fill="#0B0D0C" font-size="11" font-family="system-ui,sans-serif" font-weight="600">Two-tier stepped plinth: bur</text>
+      <text x="135" y="438" text-anchor="middle" fill="rgba(11,13,12,0.45)" font-size="10" font-family="system-ui,sans-serif">9:16 SAFE ZONE PREVIEW (NO RENDER)</text>
+    </svg>
+    </div>
+            <div class="tracks">
+              <div class="track track-blue">
+                <div class="track-label">BLUE · VOICEOVER &amp; WORD ANCHORS</div>
+                <div class="track-content">&ldquo;so the person feeding you works for someone else.&rdquo;<div class="anchors"><strong>Anchors:</strong> <span class="pill">so the person feeding</span></div></div>
+              </div>
+              <div class="track track-yellow">
+                <div class="track-label">YELLOW · WHAT MOVES (CAMERA + HERO SUBJECT + RUNNING DEVICE)</div>
+                <div class="track-content">
+                  <div><strong>Hero Subject:</strong> Two-tier stepped plinth: burger tray counter below, brass LANDLORD deed marker above on column</div>
+                  <div><strong>Camera Move:</strong> drone — continuous from beat start, never reversing</div>
+                  <div><strong>Motion:</strong> Camera cranes from lower tray tier to upper brass deed tier; column connects tiers</div>
+                  <div><strong>Running Device:</strong> 02 FRANCHISED</div>
+                </div>
+              </div>
+              <div class="track track-green">
+                <div class="track-label">GREEN · HOW THIS SHOT BECOMES THE NEXT</div>
+                <div class="track-content">ACT TURN — scale-momentum morph into vault-lid parcel reveal</div>
+              </div>
+              
+              <div class="track track-eng">
+                <div class="track-label">ENGINEERING · CAMERA / 3D OBJECTS / LAYERS / SAFE ZONES / SUB-BEATS</div>
+                <div class="track-content">
+                  <div><strong>Camera:</strong> from [-6, 4, 10] → to [3, 3, 12] · lookAt [0, -0.6, 0] · fov 38</div>
+                  <div><strong>3D Objects:</strong> Stepped travertine tiers, tray hero, brass deed marker with extruded label; vertical column</div>
+                  <div><strong>Layers:</strong> hero: Two-tier stepped plinth: burger tray counter below, brass LA · support: editorial supers in exclusive typography slot · texture: palette-consistent materials (#C99A3B) with micro-grain where travertine</div>
+                  <div><strong>Safe Zones (px @1080x1920):</strong> headline y=250..340 · focal3D y=340..1380 · citation y=1400..1500</div>
+                  <div style="margin-top:6px"><strong>Sub-beats (word-locked):</strong><br/>@18.676s &ldquo;the&rdquo; — pulse: motif pulse advances<br/>@19.366s &ldquo;you&rdquo; — spin: clock hand spins onward<br/>@19.856s &ldquo;for&rdquo; — flood: warm light floods set<br/>@20.316s &ldquo;else.&rdquo; — transform: hero slides forward</div>
+                </div>
+              </div>
+            
+              <div class="track track-purple">
+                <div class="track-label">PURPLE · MUSIC ARC &amp; SFX CUES</div>
+                <div class="track-content">
+                  <div><strong>Music:</strong> crash_drop groove settles</div>
+                  <div><strong>SFX:</strong> whoosh_tight, thud_architectural</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+        
+        <article class="shot-card" data-shot="9">
+          <div class="shot-header">
+            <div>
+              <span class="badge act">ACT 3 · THE LEASE BOOK</span>
+              <span class="badge id">Shot 09 · B09</span>
+              <span class="badge time">21.03s → 24.93s (3.90s)</span>
+              <span class="badge stage">STUDIO</span>
+            </div>
+            <button class="play-btn" onclick="playSegment(21.031, 24.931, 9)">Play 21.03s–24.93s</button>
+          </div>
+          <div class="shot-body">
+            <div class="wireframe">
+    <svg viewBox="0 0 270 480" width="216" height="384" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Shot B09 wireframe">
+      <rect width="270" height="480" rx="18" fill="#F6F7F5" stroke="rgba(0,0,0,0.08)" stroke-width="2"/>
+      <line x1="0" y1="120" x2="270" y2="120" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="0" y1="240" x2="270" y2="240" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="0" y1="360" x2="270" y2="360" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="90" y1="0" x2="90" y2="480" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="180" y1="0" x2="180" y2="480" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <rect x="20" y="54" width="230" height="352" rx="10" fill="none" stroke="#A62626" stroke-opacity="0.35" stroke-dasharray="6 4"/>
+      <rect x="14" y="62" width="4" height="336" rx="2" fill="#A62626" fill-opacity="0.8"/>
+      <rect x="30" y="66" width="210" height="24" rx="12" fill="#A62626" fill-opacity="0.16" stroke="#A62626" stroke-opacity="0.5"/>
+      <text x="135" y="82" text-anchor="middle" fill="#0B0D0C" font-size="10" font-family="system-ui,sans-serif" font-weight="600">03 MINIMUM DUE activates</text>
+      <text x="135" y="124" text-anchor="middle" fill="#A62626" font-size="10" font-family="system-ui,sans-serif" font-weight="700" letter-spacing="1.2">CONVENTIONAL SITES</text>
+      <text x="135" y="160" text-anchor="middle" fill="#0B0D0C" font-size="18" font-family="system-ui,sans-serif" font-weight="800">LAND + BUILDING</text>
+      <text x="135" y="182" text-anchor="middle" fill="rgba(11,13,12,0.45)" font-size="11" font-family="system-ui,sans-serif">Land and building control</text>
+      <rect x="42" y="206" width="186" height="148" rx="14" fill="#A62626" fill-opacity="0.10" stroke="#A62626" stroke-width="1.5"/>
+      <circle cx="135" cy="268" r="28" fill="#A62626" fill-opacity="0.22" stroke="#A62626" stroke-width="1.5"/>
+      <text x="135" y="272" text-anchor="middle" fill="#0B0D0C" font-size="10" font-family="system-ui,sans-serif" font-weight="700">HERO VISUAL</text>
+      <text x="135" y="330" text-anchor="middle" fill="#0B0D0C" font-size="11" font-family="system-ui,sans-serif" font-weight="600">hero_corner_diner shell hing</text>
+      <text x="135" y="438" text-anchor="middle" fill="rgba(11,13,12,0.45)" font-size="10" font-family="system-ui,sans-serif">9:16 SAFE ZONE PREVIEW (NO RENDER)</text>
+    </svg>
+    </div>
+            <div class="tracks">
+              <div class="track track-blue">
+                <div class="track-label">BLUE · VOICEOVER &amp; WORD ANCHORS</div>
+                <div class="track-content">&ldquo;On conventional sites, McDonald&#x27;s controls land and building through ownership or leases,&rdquo;<div class="anchors"><strong>Anchors:</strong> <span class="pill">On conventional sites, McDonald&#x27;s</span></div></div>
+              </div>
+              <div class="track track-yellow">
+                <div class="track-label">YELLOW · WHAT MOVES (CAMERA + HERO SUBJECT + RUNNING DEVICE)</div>
+                <div class="track-content">
+                  <div><strong>Hero Subject:</strong> hero_corner_diner shell hinged at rear edge over glowing brass parcel slab with in-world LAND + BUILDING lettering flush on slab top</div>
+                  <div><strong>Camera Move:</strong> orbit — continuous from beat start, never reversing</div>
+                  <div><strong>Motion:</strong> Shell hinges up backOut on &#x27;ownership or leases&#x27;; brass slab floods warm light</div>
+                  <div><strong>Running Device:</strong> 03 MINIMUM DUE activates</div>
+                </div>
+              </div>
+              <div class="track track-green">
+                <div class="track-label">GREEN · HOW THIS SHOT BECOMES THE NEXT</div>
+                <div class="track-content">Scale-momentum cut into macro deed stamp</div>
+              </div>
+              
+              <div class="track track-eng">
+                <div class="track-label">ENGINEERING · CAMERA / 3D OBJECTS / LAYERS / SAFE ZONES / SUB-BEATS</div>
+                <div class="track-content">
+                  <div><strong>Camera:</strong> from [-6, 4, 10] → to [3, 3, 12] · lookAt [0, -0.6, 0] · fov 38</div>
+                  <div><strong>3D Objects:</strong> Hinged shell pivot group, recessed brass parcel slab, extruded in-world typography; warm flood light</div>
+                  <div><strong>Layers:</strong> hero: hero_corner_diner shell hinged at rear edge over glowing bra · support: editorial supers in exclusive typography slot · texture: palette-consistent materials (#A62626) with micro-grain where travertine</div>
+                  <div><strong>Safe Zones (px @1080x1920):</strong> headline y=250..340 · focal3D y=340..1380 · citation y=1400..1500</div>
+                  <div style="margin-top:6px"><strong>Sub-beats (word-locked):</strong><br/>@21.211s &ldquo;conventional&rdquo; — push: camera glides with hero<br/>@22.111s &ldquo;McDonald&#x27;s&rdquo; — hold transform: sweep: light sweeps across set<br/>@22.621s &ldquo;controls&rdquo; — lock: brass element locks into seat<br/>@23.281s &ldquo;and&rdquo; — rise: counter stack rises<br/>@23.781s &ldquo;through&rdquo; — orbit: slow orbit drift continues<br/>@24.151s &ldquo;ownership&rdquo; — transform: signature beat transforms on this word<br/>@24.491s &ldquo;or&rdquo; — grow: parcel glow grows</div>
+                </div>
+              </div>
+            
+              <div class="track track-purple">
+                <div class="track-label">PURPLE · MUSIC ARC &amp; SFX CUES</div>
+                <div class="track-content">
+                  <div><strong>Music:</strong> half_time — tactile precision groove</div>
+                  <div><strong>SFX:</strong> whoosh_soft, thud_architectural, chime_data</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+        
+        <article class="shot-card" data-shot="10">
+          <div class="shot-header">
+            <div>
+              <span class="badge act">ACT 3 · THE LEASE BOOK</span>
+              <span class="badge id">Shot 10 · B10</span>
+              <span class="badge time">24.93s → 27.46s (2.53s)</span>
+              <span class="badge stage">STUDIO_MACRO</span>
+            </div>
+            <button class="play-btn" onclick="playSegment(24.931, 27.465, 10)">Play 24.93s–27.46s</button>
+          </div>
+          <div class="shot-body">
+            <div class="wireframe">
+    <svg viewBox="0 0 270 480" width="216" height="384" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Shot B10 wireframe">
+      <rect width="270" height="480" rx="18" fill="#F6F7F5" stroke="rgba(0,0,0,0.08)" stroke-width="2"/>
+      <line x1="0" y1="120" x2="270" y2="120" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="0" y1="240" x2="270" y2="240" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="0" y1="360" x2="270" y2="360" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="90" y1="0" x2="90" y2="480" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="180" y1="0" x2="180" y2="480" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <rect x="20" y="54" width="230" height="352" rx="10" fill="none" stroke="#A62626" stroke-opacity="0.35" stroke-dasharray="6 4"/>
+      <rect x="14" y="62" width="4" height="336" rx="2" fill="#A62626" fill-opacity="0.8"/>
+      <rect x="30" y="66" width="210" height="24" rx="12" fill="#A62626" fill-opacity="0.16" stroke="#A62626" stroke-opacity="0.5"/>
+      <text x="135" y="82" text-anchor="middle" fill="#0B0D0C" font-size="10" font-family="system-ui,sans-serif" font-weight="600">03 MINIMUM DUE</text>
+      <text x="135" y="124" text-anchor="middle" fill="#A62626" font-size="10" font-family="system-ui,sans-serif" font-weight="700" letter-spacing="1.2">RENT TERMS</text>
+      <text x="135" y="160" text-anchor="middle" fill="#0B0D0C" font-size="18" font-family="system-ui,sans-serif" font-weight="800">MINIMUMS DUE.</text>
+      <text x="135" y="182" text-anchor="middle" fill="rgba(11,13,12,0.45)" font-size="11" font-family="system-ui,sans-serif">Minimum rent due</text>
+      <rect x="42" y="206" width="186" height="148" rx="14" fill="#A62626" fill-opacity="0.10" stroke="#A62626" stroke-width="1.5"/>
+      <circle cx="135" cy="268" r="28" fill="#A62626" fill-opacity="0.22" stroke="#A62626" stroke-width="1.5"/>
+      <text x="135" y="272" text-anchor="middle" fill="#0B0D0C" font-size="10" font-family="system-ui,sans-serif" font-weight="700">HERO VISUAL</text>
+      <text x="135" y="330" text-anchor="middle" fill="#0B0D0C" font-size="11" font-family="system-ui,sans-serif" font-weight="600">Exposed brass deed slab macr</text>
+      <text x="135" y="438" text-anchor="middle" fill="rgba(11,13,12,0.45)" font-size="10" font-family="system-ui,sans-serif">9:16 SAFE ZONE PREVIEW (NO RENDER)</text>
+    </svg>
+    </div>
+            <div class="tracks">
+              <div class="track track-blue">
+                <div class="track-label">BLUE · VOICEOVER &amp; WORD ANCHORS</div>
+                <div class="track-content">&ldquo;then takes rent with minimums due.&rdquo;<div class="anchors"><strong>Anchors:</strong> <span class="pill">then takes rent with</span></div></div>
+              </div>
+              <div class="track track-yellow">
+                <div class="track-label">YELLOW · WHAT MOVES (CAMERA + HERO SUBJECT + RUNNING DEVICE)</div>
+                <div class="track-content">
+                  <div><strong>Hero Subject:</strong> Exposed brass deed slab macro; hero_notary_stamp above deed top surface</div>
+                  <div><strong>Camera Move:</strong> crash — continuous from beat start, never reversing</div>
+                  <div><strong>Motion:</strong> Stamp plunges and contacts y=deedTopY zero gap on &#x27;minimums&#x27;, rebounds damped spring leaving embossed MINIMUM DUE</div>
+                  <div><strong>Running Device:</strong> 03 MINIMUM DUE</div>
+                </div>
+              </div>
+              <div class="track track-green">
+                <div class="track-label">GREEN · HOW THIS SHOT BECOMES THE NEXT</div>
+                <div class="track-content">Hard cut into split-flap rent figure</div>
+              </div>
+              
+              <div class="track track-eng">
+                <div class="track-label">ENGINEERING · CAMERA / 3D OBJECTS / LAYERS / SAFE ZONES / SUB-BEATS</div>
+                <div class="track-content">
+                  <div><strong>Camera:</strong> from [-6, 4, 10] → to [3, 3, 12] · lookAt [0, -0.6, 0] · fov 36</div>
+                  <div><strong>3D Objects:</strong> Macro brass deed slab, lathe walnut stamp grip, brass collar block; overhead macro light</div>
+                  <div><strong>Layers:</strong> hero: Exposed brass deed slab macro; hero_notary_stamp above deed  · support: editorial supers in exclusive typography slot · texture: palette-consistent materials (#A62626) with micro-grain where travertine</div>
+                  <div><strong>Safe Zones (px @1080x1920):</strong> headline y=250..340 · focal3D y=340..1380 · citation y=1400..1500</div>
+                  <div style="margin-top:6px"><strong>Sub-beats (word-locked):</strong><br/>@25.511s &ldquo;takes&rdquo; — pulse: motif pulse advances<br/>@25.991s &ldquo;with&rdquo; — spin: clock hand spins onward<br/>@26.211s &ldquo;minimums&rdquo; — transform: signature beat transforms on this word<br/>@26.751s &ldquo;due.&rdquo; — flood: warm light floods set</div>
+                </div>
+              </div>
+            
+              <div class="track track-purple">
+                <div class="track-label">PURPLE · MUSIC ARC &amp; SFX CUES</div>
+                <div class="track-content">
+                  <div><strong>Music:</strong> half_time then varispeed micro-dip on stamp, lift re-entry</div>
+                  <div><strong>SFX:</strong> stamp_lock</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+        
+        <article class="shot-card" data-shot="11">
+          <div class="shot-header">
+            <div>
+              <span class="badge act">ACT 3 · THE LEASE BOOK</span>
+              <span class="badge id">Shot 11 · B11</span>
+              <span class="badge time">27.46s → 30.50s (3.04s)</span>
+              <span class="badge stage">DATA</span>
+            </div>
+            <button class="play-btn" onclick="playSegment(27.465, 30.505, 11)">Play 27.46s–30.50s</button>
+          </div>
+          <div class="shot-body">
+            <div class="wireframe">
+    <svg viewBox="0 0 270 480" width="216" height="384" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Shot B11 wireframe">
+      <rect width="270" height="480" rx="18" fill="#F6F7F5" stroke="rgba(0,0,0,0.08)" stroke-width="2"/>
+      <line x1="0" y1="120" x2="270" y2="120" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="0" y1="240" x2="270" y2="240" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="0" y1="360" x2="270" y2="360" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="90" y1="0" x2="90" y2="480" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="180" y1="0" x2="180" y2="480" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <rect x="20" y="54" width="230" height="352" rx="10" fill="none" stroke="#C99A3B" stroke-opacity="0.35" stroke-dasharray="6 4"/>
+      <rect x="14" y="62" width="4" height="336" rx="2" fill="#C99A3B" fill-opacity="0.8"/>
+      <rect x="30" y="66" width="210" height="24" rx="12" fill="#C99A3B" fill-opacity="0.16" stroke="#C99A3B" stroke-opacity="0.5"/>
+      <text x="135" y="82" text-anchor="middle" fill="#0B0D0C" font-size="10" font-family="system-ui,sans-serif" font-weight="600">03 MINIMUM DUE</text>
+      <text x="135" y="124" text-anchor="middle" fill="#C99A3B" font-size="10" font-family="system-ui,sans-serif" font-weight="700" letter-spacing="1.2">2025 RENT</text>
+      <text x="135" y="160" text-anchor="middle" fill="#0B0D0C" font-size="18" font-family="system-ui,sans-serif" font-weight="800">10.4 BILLION IN RENT</text>
+      <text x="135" y="182" text-anchor="middle" fill="rgba(11,13,12,0.45)" font-size="11" font-family="system-ui,sans-serif">Rent revenue in 2025</text>
+      <rect x="42" y="206" width="186" height="148" rx="14" fill="#C99A3B" fill-opacity="0.10" stroke="#C99A3B" stroke-width="1.5"/>
+      <circle cx="135" cy="268" r="28" fill="#C99A3B" fill-opacity="0.22" stroke="#C99A3B" stroke-width="1.5"/>
+      <text x="135" y="272" text-anchor="middle" fill="#0B0D0C" font-size="10" font-family="system-ui,sans-serif" font-weight="700">HERO VISUAL</text>
+      <text x="135" y="330" text-anchor="middle" fill="#0B0D0C" font-size="11" font-family="system-ui,sans-serif" font-weight="600">SplitFlapBoard mechanical pa</text>
+      <text x="135" y="438" text-anchor="middle" fill="rgba(11,13,12,0.45)" font-size="10" font-family="system-ui,sans-serif">9:16 SAFE ZONE PREVIEW (NO RENDER)</text>
+    </svg>
+    </div>
+            <div class="tracks">
+              <div class="track track-blue">
+                <div class="track-label">BLUE · VOICEOVER &amp; WORD ANCHORS</div>
+                <div class="track-content">&ldquo;Rents brought in $10.4 billion in 2025,&rdquo;<div class="anchors"><strong>Anchors:</strong> <span class="pill">Rents brought in $10.4</span></div></div>
+              </div>
+              <div class="track track-yellow">
+                <div class="track-label">YELLOW · WHAT MOVES (CAMERA + HERO SUBJECT + RUNNING DEVICE)</div>
+                <div class="track-content">
+                  <div><strong>Hero Subject:</strong> SplitFlapBoard mechanical panels rolling to $10.4B and 2025</div>
+                  <div><strong>Camera Move:</strong> push — continuous from beat start, never reversing</div>
+                  <div><strong>Motion:</strong> Digits roll mechanically and lock on &#x27;2025&#x27;; ticker ticks only inside roll span</div>
+                  <div><strong>Running Device:</strong> 03 MINIMUM DUE</div>
+                </div>
+              </div>
+              <div class="track track-green">
+                <div class="track-label">GREEN · HOW THIS SHOT BECOMES THE NEXT</div>
+                <div class="track-content">Match-cut pullback into podium comparison</div>
+              </div>
+              
+              <div class="track track-eng">
+                <div class="track-label">ENGINEERING · CAMERA / 3D OBJECTS / LAYERS / SAFE ZONES / SUB-BEATS</div>
+                <div class="track-content">
+                  <div><strong>Camera:</strong> from [-6, 4, 10] → to [3, 3, 12] · lookAt [0, -0.6, 0] · fov 36</div>
+                  <div><strong>3D Objects:</strong> DOM split-flap panels over DataStage grid; brass rims</div>
+                  <div><strong>Layers:</strong> hero: SplitFlapBoard mechanical panels rolling to $10.4B and 2025 · support: editorial supers in exclusive typography slot · texture: palette-consistent materials (#C99A3B) with micro-grain where travertine</div>
+                  <div><strong>Safe Zones (px @1080x1920):</strong> headline y=250..340 · focal3D y=340..1380 · citation y=1400..1500</div>
+                  <div style="margin-top:6px"><strong>Sub-beats (word-locked):</strong><br/>@27.625s &ldquo;brought&rdquo; — transform: hero slides forward<br/>@28.505s &ldquo;billion&rdquo; — hold transform: push: camera glides with hero<br/>@29.425s &ldquo;2025,&rdquo; — hold transform: sweep: light sweeps across set<br/>@30.505s &ldquo;from&rdquo; — hold transform: holds into next beat</div>
+                </div>
+              </div>
+            
+              <div class="track track-purple">
+                <div class="track-label">PURPLE · MUSIC ARC &amp; SFX CUES</div>
+                <div class="track-content">
+                  <div><strong>Music:</strong> lift — escalating financial tension</div>
+                  <div><strong>SFX:</strong> chime_data</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+        
+        <article class="shot-card" data-shot="12">
+          <div class="shot-header">
+            <div>
+              <span class="badge act">ACT 3 · THE LEASE BOOK</span>
+              <span class="badge id">Shot 12 · B12</span>
+              <span class="badge time">30.50s → 33.61s (3.10s)</span>
+              <span class="badge stage">DATA</span>
+            </div>
+            <button class="play-btn" onclick="playSegment(30.505, 33.607, 12)">Play 30.50s–33.61s</button>
+          </div>
+          <div class="shot-body">
+            <div class="wireframe">
+    <svg viewBox="0 0 270 480" width="216" height="384" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Shot B12 wireframe">
+      <rect width="270" height="480" rx="18" fill="#F6F7F5" stroke="rgba(0,0,0,0.08)" stroke-width="2"/>
+      <line x1="0" y1="120" x2="270" y2="120" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="0" y1="240" x2="270" y2="240" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="0" y1="360" x2="270" y2="360" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="90" y1="0" x2="90" y2="480" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="180" y1="0" x2="180" y2="480" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <rect x="20" y="54" width="230" height="352" rx="10" fill="none" stroke="#C99A3B" stroke-opacity="0.35" stroke-dasharray="6 4"/>
+      <rect x="14" y="62" width="4" height="336" rx="2" fill="#C99A3B" fill-opacity="0.8"/>
+      <rect x="30" y="66" width="210" height="24" rx="12" fill="#C99A3B" fill-opacity="0.16" stroke="#C99A3B" stroke-opacity="0.5"/>
+      <text x="135" y="82" text-anchor="middle" fill="#0B0D0C" font-size="10" font-family="system-ui,sans-serif" font-weight="600">03 MINIMUM DUE</text>
+      <text x="135" y="124" text-anchor="middle" fill="#C99A3B" font-size="10" font-family="system-ui,sans-serif" font-weight="700" letter-spacing="1.2">OVERALL REVENUE</text>
+      <text x="135" y="160" text-anchor="middle" fill="#0B0D0C" font-size="18" font-family="system-ui,sans-serif" font-weight="800">OF 26.9 BILLION TOTAL</text>
+      <text x="135" y="182" text-anchor="middle" fill="rgba(11,13,12,0.45)" font-size="11" font-family="system-ui,sans-serif">Share of overall revenue</text>
+      <rect x="42" y="206" width="186" height="148" rx="14" fill="#C99A3B" fill-opacity="0.10" stroke="#C99A3B" stroke-width="1.5"/>
+      <circle cx="135" cy="268" r="28" fill="#C99A3B" fill-opacity="0.22" stroke="#C99A3B" stroke-width="1.5"/>
+      <text x="135" y="272" text-anchor="middle" fill="#0B0D0C" font-size="10" font-family="system-ui,sans-serif" font-weight="700">HERO VISUAL</text>
+      <text x="135" y="330" text-anchor="middle" fill="#0B0D0C" font-size="11" font-family="system-ui,sans-serif" font-weight="600">PodiumCompare3D categorical </text>
+      <text x="135" y="438" text-anchor="middle" fill="rgba(11,13,12,0.45)" font-size="10" font-family="system-ui,sans-serif">9:16 SAFE ZONE PREVIEW (NO RENDER)</text>
+    </svg>
+    </div>
+            <div class="tracks">
+              <div class="track track-blue">
+                <div class="track-label">BLUE · VOICEOVER &amp; WORD ANCHORS</div>
+                <div class="track-content">&ldquo;from $26.9 billion in overall revenue.&rdquo;<div class="anchors"><strong>Anchors:</strong> <span class="pill">from $26.9 billion in</span></div></div>
+              </div>
+              <div class="track track-yellow">
+                <div class="track-label">YELLOW · WHAT MOVES (CAMERA + HERO SUBJECT + RUNNING DEVICE)</div>
+                <div class="track-content">
+                  <div><strong>Hero Subject:</strong> PodiumCompare3D categorical pair: brass RENT podium left, ivory REVENUE podium right, single post-rise labels</div>
+                  <div><strong>Camera Move:</strong> orbit — continuous from beat start, never reversing</div>
+                  <div><strong>Motion:</strong> Podiums extrude and settle; single front labels reveal only after rise completes</div>
+                  <div><strong>Running Device:</strong> 03 MINIMUM DUE</div>
+                </div>
+              </div>
+              <div class="track track-green">
+                <div class="track-label">GREEN · HOW THIS SHOT BECOMES THE NEXT</div>
+                <div class="track-content">Crisp stage-switch wipe into filing card</div>
+              </div>
+              
+              <div class="track track-eng">
+                <div class="track-label">ENGINEERING · CAMERA / 3D OBJECTS / LAYERS / SAFE ZONES / SUB-BEATS</div>
+                <div class="track-content">
+                  <div><strong>Camera:</strong> from [-6, 4, 10] → to [3, 3, 12] · lookAt [0, -0.6, 0] · fov 36</div>
+                  <div><strong>3D Objects:</strong> Beveled podiums with rim trim, front label plates bonded to faces, no trend line; petrol grid floor</div>
+                  <div><strong>Layers:</strong> hero: PodiumCompare3D categorical pair: brass RENT podium left, iv · support: editorial supers in exclusive typography slot · texture: palette-consistent materials (#C99A3B) with micro-grain where travertine</div>
+                  <div><strong>Safe Zones (px @1080x1920):</strong> headline y=250..340 · focal3D y=340..1380 · citation y=1400..1500</div>
+                  <div style="margin-top:6px"><strong>Sub-beats (word-locked):</strong><br/>@30.515s &ldquo;$26.9&rdquo; — lock: brass element locks into seat<br/>@31.494s &ldquo;billion&rdquo; — hold transform: rise: counter stack rises<br/>@32.354s &ldquo;overall&rdquo; — hold transform: orbit: slow orbit drift continues<br/>@32.614s &ldquo;revenue.&rdquo; — lock: beat locks into next cut<br/>@33.607s &ldquo;Deals&rdquo; — hold transform: holds into next beat</div>
+                </div>
+              </div>
+            
+              <div class="track track-purple">
+                <div class="track-label">PURPLE · MUSIC ARC &amp; SFX CUES</div>
+                <div class="track-content">
+                  <div><strong>Music:</strong> lift continues</div>
+                  <div><strong>SFX:</strong> riser_subtle, thud_architectural</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+        
+        <article class="shot-card" data-shot="13">
+          <div class="shot-header">
+            <div>
+              <span class="badge act">ACT 3 · THE LEASE BOOK</span>
+              <span class="badge id">Shot 13 · B13</span>
+              <span class="badge time">33.61s → 38.97s (5.37s)</span>
+              <span class="badge stage">STUDIO</span>
+            </div>
+            <button class="play-btn" onclick="playSegment(33.607, 38.972, 13)">Play 33.61s–38.97s</button>
+          </div>
+          <div class="shot-body">
+            <div class="wireframe">
+    <svg viewBox="0 0 270 480" width="216" height="384" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Shot B13 wireframe">
+      <rect width="270" height="480" rx="18" fill="#F6F7F5" stroke="rgba(0,0,0,0.08)" stroke-width="2"/>
+      <line x1="0" y1="120" x2="270" y2="120" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="0" y1="240" x2="270" y2="240" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="0" y1="360" x2="270" y2="360" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="90" y1="0" x2="90" y2="480" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="180" y1="0" x2="180" y2="480" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <rect x="20" y="54" width="230" height="352" rx="10" fill="none" stroke="#C99A3B" stroke-opacity="0.35" stroke-dasharray="6 4"/>
+      <rect x="14" y="62" width="4" height="336" rx="2" fill="#C99A3B" fill-opacity="0.8"/>
+      <rect x="30" y="66" width="210" height="24" rx="12" fill="#C99A3B" fill-opacity="0.16" stroke="#C99A3B" stroke-opacity="0.5"/>
+      <text x="135" y="82" text-anchor="middle" fill="#0B0D0C" font-size="10" font-family="system-ui,sans-serif" font-weight="600">03 MINIMUM DUE</text>
+      <text x="135" y="124" text-anchor="middle" fill="#C99A3B" font-size="10" font-family="system-ui,sans-serif" font-weight="700" letter-spacing="1.2">FUTURE LEASES</text>
+      <text x="135" y="160" text-anchor="middle" fill="#0B0D0C" font-size="18" font-family="system-ui,sans-serif" font-weight="800">OVER 31 BILLION PROMISED</text>
+      <text x="135" y="182" text-anchor="middle" fill="rgba(11,13,12,0.45)" font-size="11" font-family="system-ui,sans-serif">Future minimum rent promised</text>
+      <rect x="42" y="206" width="186" height="148" rx="14" fill="#C99A3B" fill-opacity="0.10" stroke="#C99A3B" stroke-width="1.5"/>
+      <circle cx="135" cy="268" r="28" fill="#C99A3B" fill-opacity="0.22" stroke="#C99A3B" stroke-width="1.5"/>
+      <text x="135" y="272" text-anchor="middle" fill="#0B0D0C" font-size="10" font-family="system-ui,sans-serif" font-weight="700">HERO VISUAL</text>
+      <text x="135" y="330" text-anchor="middle" fill="#0B0D0C" font-size="11" font-family="system-ui,sans-serif" font-weight="600">FilingHighlightCard tilted S</text>
+      <text x="135" y="438" text-anchor="middle" fill="rgba(11,13,12,0.45)" font-size="10" font-family="system-ui,sans-serif">9:16 SAFE ZONE PREVIEW (NO RENDER)</text>
+    </svg>
+    </div>
+            <div class="tracks">
+              <div class="track track-blue">
+                <div class="track-label">BLUE · VOICEOVER &amp; WORD ANCHORS</div>
+                <div class="track-content">&ldquo;Deals promise over $31 billion, including over $3 billion due in 2026.&rdquo;<div class="anchors"><strong>Anchors:</strong> <span class="pill">Deals promise over $31</span></div></div>
+              </div>
+              <div class="track track-yellow">
+                <div class="track-label">YELLOW · WHAT MOVES (CAMERA + HERO SUBJECT + RUNNING DEVICE)</div>
+                <div class="track-content">
+                  <div><strong>Hero Subject:</strong> FilingHighlightCard tilted SEC lease table; gold highlighter sweeps $31B row then $3B due-2026 row on sub-beat</div>
+                  <div><strong>Camera Move:</strong> push — continuous from beat start, never reversing</div>
+                  <div><strong>Motion:</strong> Highlighter sweeps and locks on &#x27;$31 billion&#x27;, secondary lock on &#x27;including over $3 billion&#x27;; external citation suppressed, built-in footer only</div>
+                  <div><strong>Running Device:</strong> 03 MINIMUM DUE</div>
+                </div>
+              </div>
+              <div class="track track-green">
+                <div class="track-label">GREEN · HOW THIS SHOT BECOMES THE NEXT</div>
+                <div class="track-content">Hard cut into 20-year timeline</div>
+              </div>
+              
+              <div class="track track-eng">
+                <div class="track-label">ENGINEERING · CAMERA / 3D OBJECTS / LAYERS / SAFE ZONES / SUB-BEATS</div>
+                <div class="track-content">
+                  <div><strong>Camera:</strong> from [-6, 4, 10] → to [3, 3, 12] · lookAt [0, -0.6, 0] · fov 36</div>
+                  <div><strong>3D Objects:</strong> DOM tilted filing sheet with gold sweep over travertine drafting floor; no external SourceCitation on this beat</div>
+                  <div><strong>Layers:</strong> hero: FilingHighlightCard tilted SEC lease table; gold highlighter · support: editorial supers in exclusive typography slot · texture: palette-consistent materials (#C99A3B) with micro-grain where travertine</div>
+                  <div><strong>Safe Zones (px @1080x1920):</strong> headline y=250..340 · focal3D y=340..1380 · citation y=1400..1500</div>
+                  <div style="margin-top:6px"><strong>Sub-beats (word-locked):</strong><br/>@33.937s &ldquo;promise&rdquo; — grow: parcel glow grows<br/>@34.437s &ldquo;$31&rdquo; — pulse: motif pulse advances<br/>@35.907s &ldquo;including&rdquo; — hold transform: spin: clock hand spins onward<br/>@36.367s &ldquo;$3&rdquo; — flood: warm light floods set<br/>@37.047s &ldquo;due&rdquo; — transform: hero slides forward<br/>@37.567s &ldquo;in&rdquo; — push: camera glides with hero<br/>@37.707s &ldquo;2026.&rdquo; — lock: beat locks into next cut<br/>@38.972s &ldquo;Those&rdquo; — hold transform: holds into next beat</div>
+                </div>
+              </div>
+            
+              <div class="track track-purple">
+                <div class="track-label">PURPLE · MUSIC ARC &amp; SFX CUES</div>
+                <div class="track-content">
+                  <div><strong>Music:</strong> lift sustains under document</div>
+                  <div><strong>SFX:</strong> paper_flip, chime_data</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+        
+        <article class="shot-card" data-shot="14">
+          <div class="shot-header">
+            <div>
+              <span class="badge act">ACT 3 · THE LEASE BOOK</span>
+              <span class="badge id">Shot 14 · B14</span>
+              <span class="badge time">38.97s → 43.17s (4.20s)</span>
+              <span class="badge stage">DATA</span>
+            </div>
+            <button class="play-btn" onclick="playSegment(38.972, 43.174, 14)">Play 38.97s–43.17s</button>
+          </div>
+          <div class="shot-body">
+            <div class="wireframe">
+    <svg viewBox="0 0 270 480" width="216" height="384" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Shot B14 wireframe">
+      <rect width="270" height="480" rx="18" fill="#F6F7F5" stroke="rgba(0,0,0,0.08)" stroke-width="2"/>
+      <line x1="0" y1="120" x2="270" y2="120" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="0" y1="240" x2="270" y2="240" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="0" y1="360" x2="270" y2="360" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="90" y1="0" x2="90" y2="480" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="180" y1="0" x2="180" y2="480" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <rect x="20" y="54" width="230" height="352" rx="10" fill="none" stroke="#4B7FA3" stroke-opacity="0.35" stroke-dasharray="6 4"/>
+      <rect x="14" y="62" width="4" height="336" rx="2" fill="#4B7FA3" fill-opacity="0.8"/>
+      <rect x="30" y="66" width="210" height="24" rx="12" fill="#4B7FA3" fill-opacity="0.16" stroke="#4B7FA3" stroke-opacity="0.5"/>
+      <text x="135" y="82" text-anchor="middle" fill="#0B0D0C" font-size="10" font-family="system-ui,sans-serif" font-weight="600">04 20-YR LOCK completes</text>
+      <text x="135" y="124" text-anchor="middle" fill="#4B7FA3" font-size="10" font-family="system-ui,sans-serif" font-weight="700" letter-spacing="1.2">20 YEARS</text>
+      <text x="135" y="160" text-anchor="middle" fill="#0B0D0C" font-size="18" font-family="system-ui,sans-serif" font-weight="800">OPERATORS HIT FIRST</text>
+      <text x="135" y="182" text-anchor="middle" fill="rgba(11,13,12,0.45)" font-size="11" font-family="system-ui,sans-serif">Long leases; operators absorb quiet </text>
+      <rect x="42" y="206" width="186" height="148" rx="14" fill="#4B7FA3" fill-opacity="0.10" stroke="#4B7FA3" stroke-width="1.5"/>
+      <circle cx="135" cy="268" r="28" fill="#4B7FA3" fill-opacity="0.22" stroke="#4B7FA3" stroke-width="1.5"/>
+      <text x="135" y="272" text-anchor="middle" fill="#0B0D0C" font-size="10" font-family="system-ui,sans-serif" font-weight="700">HERO VISUAL</text>
+      <text x="135" y="330" text-anchor="middle" fill="#0B0D0C" font-size="11" font-family="system-ui,sans-serif" font-weight="600">TimelineStage3D brass beam Y</text>
+      <text x="135" y="438" text-anchor="middle" fill="rgba(11,13,12,0.45)" font-size="10" font-family="system-ui,sans-serif">9:16 SAFE ZONE PREVIEW (NO RENDER)</text>
+    </svg>
+    </div>
+            <div class="tracks">
+              <div class="track track-blue">
+                <div class="track-label">BLUE · VOICEOVER &amp; WORD ANCHORS</div>
+                <div class="track-content">&ldquo;Those conventional leases run 20 years, so quiet Tuesdays hit operators first.&rdquo;<div class="anchors"><strong>Anchors:</strong> <span class="pill">Those conventional leases run</span></div></div>
+              </div>
+              <div class="track track-yellow">
+                <div class="track-label">YELLOW · WHAT MOVES (CAMERA + HERO SUBJECT + RUNNING DEVICE)</div>
+                <div class="track-content">
+                  <div><strong>Hero Subject:</strong> TimelineStage3D brass beam YR01 to YR20 with cleared node labels; rain-blue wash over lower operator plinth</div>
+                  <div><strong>Camera Move:</strong> orbit — continuous from beat start, never reversing</div>
+                  <div><strong>Motion:</strong> Beam sweeps chronologically; cool streaks wash operator plinth on &#x27;so quiet Tuesdays&#x27; while brass rail stays lit</div>
+                  <div><strong>Running Device:</strong> 04 20-YR LOCK completes</div>
+                </div>
+              </div>
+              <div class="track track-green">
+                <div class="track-label">GREEN · HOW THIS SHOT BECOMES THE NEXT</div>
+                <div class="track-content">ACT TURN — epic scale-morph pullback into climax empire</div>
+              </div>
+              
+              <div class="track track-eng">
+                <div class="track-label">ENGINEERING · CAMERA / 3D OBJECTS / LAYERS / SAFE ZONES / SUB-BEATS</div>
+                <div class="track-content">
+                  <div><strong>Camera:</strong> from [-6, 4, 10] → to [3, 3, 12] · lookAt [0, -0.6, 0] · fov 36</div>
+                  <div><strong>3D Objects:</strong> Chronological ribbon, node spheres with auto-clearance labels clamped X within limits; rain streak overlays</div>
+                  <div><strong>Layers:</strong> hero: TimelineStage3D brass beam YR01 to YR20 with cleared node la · support: editorial supers in exclusive typography slot · texture: palette-consistent materials (#4B7FA3) with micro-grain where travertine</div>
+                  <div><strong>Safe Zones (px @1080x1920):</strong> headline y=250..340 · focal3D y=340..1380 · citation y=1400..1500</div>
+                  <div style="margin-top:6px"><strong>Sub-beats (word-locked):</strong><br/>@38.982s &ldquo;conventional&rdquo; — sweep: light sweeps across set<br/>@39.661s &ldquo;run&rdquo; — lock: brass element locks into seat<br/>@40.161s &ldquo;years,&rdquo; — rise: counter stack rises<br/>@40.701s &ldquo;so&rdquo; — orbit: slow orbit drift continues<br/>@41.632s &ldquo;hit&rdquo; — hold transform: grow: parcel glow grows<br/>@42.172s &ldquo;first.&rdquo; — pulse: motif pulse advances<br/>@43.174s &ldquo;Send&rdquo; — hold transform: holds into next beat</div>
+                </div>
+              </div>
+            
+              <div class="track track-purple">
+                <div class="track-label">PURPLE · MUSIC ARC &amp; SFX CUES</div>
+                <div class="track-content">
+                  <div><strong>Music:</strong> lift resolves toward payoff</div>
+                  <div><strong>SFX:</strong> whoosh_tight, thud_architectural</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+        
+        <article class="shot-card" data-shot="15">
+          <div class="shot-header">
+            <div>
+              <span class="badge act">ACT 4 · LAND PAYS</span>
+              <span class="badge id">Shot 15 · B15</span>
+              <span class="badge time">43.17s → 45.55s (2.38s)</span>
+              <span class="badge stage">CLIMAX_STUDIO</span>
+            </div>
+            <button class="play-btn" onclick="playSegment(43.174, 45.552, 15)">Play 43.17s–45.55s</button>
+          </div>
+          <div class="shot-body">
+            <div class="wireframe">
+    <svg viewBox="0 0 270 480" width="216" height="384" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Shot B15 wireframe">
+      <rect width="270" height="480" rx="18" fill="#F6F7F5" stroke="rgba(0,0,0,0.08)" stroke-width="2"/>
+      <line x1="0" y1="120" x2="270" y2="120" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="0" y1="240" x2="270" y2="240" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="0" y1="360" x2="270" y2="360" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="90" y1="0" x2="90" y2="480" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <line x1="180" y1="0" x2="180" y2="480" stroke="rgba(0,0,0,0.08)" stroke-dasharray="4 4"/>
+      <rect x="20" y="54" width="230" height="352" rx="10" fill="none" stroke="#C99A3B" stroke-opacity="0.35" stroke-dasharray="6 4"/>
+      <rect x="14" y="62" width="4" height="336" rx="2" fill="#C99A3B" fill-opacity="0.8"/>
+      <rect x="30" y="66" width="210" height="24" rx="12" fill="#C99A3B" fill-opacity="0.16" stroke="#C99A3B" stroke-opacity="0.5"/>
+      <text x="135" y="82" text-anchor="middle" fill="#0B0D0C" font-size="10" font-family="system-ui,sans-serif" font-weight="600">04 20-YR LOCK gold glow</text>
+      <text x="135" y="124" text-anchor="middle" fill="#C99A3B" font-size="10" font-family="system-ui,sans-serif" font-weight="700" letter-spacing="1.2">SHARE THIS</text>
+      <text x="135" y="160" text-anchor="middle" fill="#0B0D0C" font-size="18" font-family="system-ui,sans-serif" font-weight="800">SEND THIS.</text>
+      <text x="135" y="182" text-anchor="middle" fill="rgba(11,13,12,0.45)" font-size="11" font-family="system-ui,sans-serif">Send to a burger believer</text>
+      <rect x="42" y="206" width="186" height="148" rx="14" fill="#C99A3B" fill-opacity="0.10" stroke="#C99A3B" stroke-width="1.5"/>
+      <circle cx="135" cy="268" r="28" fill="#C99A3B" fill-opacity="0.22" stroke="#C99A3B" stroke-width="1.5"/>
+      <text x="135" y="272" text-anchor="middle" fill="#0B0D0C" font-size="10" font-family="system-ui,sans-serif" font-weight="700">HERO VISUAL</text>
+      <text x="135" y="330" text-anchor="middle" fill="#0B0D0C" font-size="11" font-family="system-ui,sans-serif" font-weight="600">Nine-lot brass-lit city bloc</text>
+      <text x="135" y="438" text-anchor="middle" fill="rgba(11,13,12,0.45)" font-size="10" font-family="system-ui,sans-serif">9:16 SAFE ZONE PREVIEW (NO RENDER)</text>
+    </svg>
+    </div>
+            <div class="tracks">
+              <div class="track track-blue">
+                <div class="track-label">BLUE · VOICEOVER &amp; WORD ANCHORS</div>
+                <div class="track-content">&ldquo;Send this to someone who thinks burgers pay bills.&rdquo;<div class="anchors"><strong>Anchors:</strong> <span class="pill">Send this to someone</span></div></div>
+              </div>
+              <div class="track track-yellow">
+                <div class="track-label">YELLOW · WHAT MOVES (CAMERA + HERO SUBJECT + RUNNING DEVICE)</div>
+                <div class="track-content">
+                  <div><strong>Hero Subject:</strong> Nine-lot brass-lit city block expansion; shells dim slate while land parcels ignite gold; in-world road lettering LAND PAYS BILLS</div>
+                  <div><strong>Camera Move:</strong> drone — continuous from beat start, never reversing</div>
+                  <div><strong>Motion:</strong> Aerial pullback expands one parcel to nine lots; brass borders ignite along boulevard lettering</div>
+                  <div><strong>Running Device:</strong> 04 20-YR LOCK gold glow</div>
+                </div>
+              </div>
+              <div class="track track-green">
+                <div class="track-label">GREEN · HOW THIS SHOT BECOMES THE NEXT</div>
+                <div class="track-content">Clean fade into centered end card hold</div>
+              </div>
+              
+              <div class="track track-eng">
+                <div class="track-label">ENGINEERING · CAMERA / 3D OBJECTS / LAYERS / SAFE ZONES / SUB-BEATS</div>
+                <div class="track-content">
+                  <div><strong>Camera:</strong> from [-6, 4, 10] → to [3, 3, 12] · lookAt [0, -0.6, 0] · fov 42</div>
+                  <div><strong>3D Objects:</strong> 3x3 parcel grid, dimmed diner shells, emissive brass parcel borders, extruded road typography; twilight slate</div>
+                  <div><strong>Layers:</strong> hero: Nine-lot brass-lit city block expansion; shells dim slate wh · support: editorial supers in exclusive typography slot · texture: palette-consistent materials (#C99A3B) with micro-grain where travertine</div>
+                  <div><strong>Safe Zones (px @1080x1920):</strong> headline y=250..340 · focal3D y=340..1380 · citation y=1400..1500</div>
+                  <div style="margin-top:6px"><strong>Sub-beats (word-locked):</strong><br/>@43.184s &ldquo;this&rdquo; — spin: clock hand spins onward<br/>@43.654s &ldquo;someone&rdquo; — flood: warm light floods set<br/>@44.094s &ldquo;thinks&rdquo; — transform: hero slides forward<br/>@44.594s &ldquo;pay&rdquo; — push: camera glides with hero<br/>@45.034s &ldquo;bills.&rdquo; — sweep: light sweeps across set</div>
+                </div>
+              </div>
+            
+              <div class="track track-purple">
+                <div class="track-label">PURPLE · MUSIC ARC &amp; SFX CUES</div>
+                <div class="track-content">
+                  <div><strong>Music:</strong> key_lift plus payoff hit</div>
+                  <div><strong>SFX:</strong> chime_data</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+        
+  </div>
+  <script>
+    let stopAt = null;
+    function playSegment(start, end, shotIdx) {
+      const a = document.getElementById('voAudio');
+      if (!a) return;
+      stopAt = end;
+      a.currentTime = start;
+      a.play();
+      const st = document.getElementById('audioStatus');
+      if (st) st.textContent = 'Playing Shot ' + shotIdx + ' (' + start.toFixed(2) + 's → ' + end.toFixed(2) + 's)';
+    }
+    const a = document.getElementById('voAudio');
+    if (a) {
+      a.addEventListener('timeupdate', () => {
+        if (stopAt !== null && a.currentTime >= stopAt) {
+          a.pause();
+          stopAt = null;
+        }
+      });
+    }
+  </script>
+</body>
+</html>

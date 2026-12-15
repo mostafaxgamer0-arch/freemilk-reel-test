@@ -1,0 +1,1503 @@
+{
+  "FPS": 30,
+  "DURATION_IN_FRAMES": 1330,
+  "TIMELINE_END_FRAMES": 1379,
+  "SHOTS": [
+    {
+      "id": "s1-rent-beats-royalties",
+      "start": 0,
+      "end": 134,
+      "stage": "dark",
+      "accent": "#FFC72C",
+      "kicker": "WHERE DOES IT GO?",
+      "headline": "Part of it becomes rent.",
+      "sub": "A burger, a drink, and a quiet rent payment",
+      "heroSubject": "3D corner-lot parcel with growing rent bars (gold $10.444B vs grey $6.02B royalties).",
+      "threeJsObjects": "Corner-lot parcel: BoxGeometry platform 8x0.4x6 (matte navy), restaurant block 3.2x1.6x2.4 (cream matte), gold edge trim (metalness .6); warm key DirectionalLight + cyan rim; fog falloff.",
+      "layers": {
+        "hero": "corner-lot parcel + restaurant block",
+        "support": "dashed grid ground plane, parcel pins",
+        "texture": "navy blueprint grid shader"
+      },
+      "safeZoneBands": {
+        "headlineY": [
+          220,
+          420
+        ],
+        "focal3DY": [
+          560,
+          1150
+        ],
+        "citationY": [
+          1180,
+          1260
+        ]
+      },
+      "subBeats": [
+        {
+          "atSec": 0.4134,
+          "word": "When",
+          "action": "gold rent bar grows on parcel roof"
+        },
+        {
+          "atSec": 0.666,
+          "word": "buy",
+          "action": "bar locks; micro label 'McDonald's FY2025 10-K' fades in"
+        },
+        {
+          "atSec": 1.0105,
+          "word": "burger,",
+          "action": "year tick stamps onto gold bar"
+        },
+        {
+          "atSec": 1.9292,
+          "word": "some",
+          "action": "smaller grey bar grows beside gold bar"
+        },
+        {
+          "atSec": 2.2048,
+          "word": "that",
+          "action": "grey bar locks at $6B height"
+        },
+        {
+          "atSec": 2.6181,
+          "word": "quietly",
+          "action": "gold bar pulses once; headline super lands"
+        },
+        {
+          "atSec": 3.422,
+          "word": "rent?",
+          "action": "gold rent bar grows on parcel roof"
+        }
+      ],
+      "voLines": [
+        "When you buy a burger, doesn't some of that money quietly become rent?"
+      ]
+    },
+    {
+      "id": "s2-you-paid-rent",
+      "start": 134,
+      "end": 297,
+      "stage": "dark",
+      "accent": "#E4002B",
+      "kicker": "1950s · THE FLIP",
+      "headline": "Own the corner lot.",
+      "sub": "Harry Sonneborn's idea · 1950s",
+      "heroSubject": "Lease band wrapping the parcel, lighting segment by segment.",
+      "threeJsObjects": "Same parcel, macro: lease band = extruded rounded plane (cream) wrapping parcel edge; block roof becomes counter slab; cyan rim tightens.",
+      "layers": {
+        "hero": "lease band on parcel edge",
+        "support": "restaurant block (dimmed)",
+        "texture": "fine dashed survey lines"
+      },
+      "safeZoneBands": {
+        "headlineY": [
+          220,
+          400
+        ],
+        "focal3DY": [
+          520,
+          1080
+        ],
+        "citationY": [
+          1120,
+          1200
+        ]
+      },
+      "subBeats": [
+        {
+          "atSec": 4.4554,
+          "word": "Except",
+          "action": "hard cut to macro; lease band draws on"
+        },
+        {
+          "atSec": 4.6621,
+          "word": "Harry",
+          "action": "band segment lights (geometric tick segment)"
+        },
+        {
+          "atSec": 5.5578,
+          "word": "flipped",
+          "action": "next band segment lights"
+        },
+        {
+          "atSec": 6.1779,
+          "word": "in",
+          "action": "RENT BEFORE PROFIT super lands in safe zone"
+        },
+        {
+          "atSec": 6.4076,
+          "word": "1950s:",
+          "action": "hard cut to macro; lease band draws on"
+        },
+        {
+          "atSec": 7.6477,
+          "word": "the",
+          "action": "band segment lights (geometric tick segment)"
+        },
+        {
+          "atSec": 8.0611,
+          "word": "lot,",
+          "action": "next band segment lights"
+        },
+        {
+          "atSec": 8.7972,
+          "word": "it",
+          "action": "RENT BEFORE PROFIT super lands in safe zone"
+        },
+        {
+          "atSec": 9.0487,
+          "word": "out.",
+          "action": "hard cut to macro; lease band draws on"
+        }
+      ],
+      "voLines": [
+        "Except Harry Sonneborn flipped it in the 1950s: own the corner lot, lease it out."
+      ]
+    },
+    {
+      "id": "s3-owns-the-ground",
+      "start": 297,
+      "end": 445,
+      "stage": "mid",
+      "accent": "#37D6C2",
+      "kicker": "EVERY ORDER PAYS UP",
+      "headline": "A slice flows uphill first.",
+      "sub": "Before profit, the landlord gets paid",
+      "heroSubject": "Ownership bars 56% LAND / 80% BUILDINGS on mid-tone data stage.",
+      "threeJsObjects": "Data wall: two extruded bars (gold 56, cyan 80) on dashed-grid plane; parcel as flat blueprint inset (cyan outline material).",
+      "layers": {
+        "hero": "ownership bars",
+        "support": "blueprint inset parcel",
+        "texture": "dashed grid + axis ticks"
+      },
+      "safeZoneBands": {
+        "headlineY": [
+          220,
+          420
+        ],
+        "focal3DY": [
+          560,
+          1180
+        ],
+        "citationY": [
+          1220,
+          1300
+        ]
+      },
+      "subBeats": [
+        {
+          "atSec": 9.9099,
+          "word": "Which",
+          "action": "data wall fades in; inset parcel appears"
+        },
+        {
+          "atSec": 10.2085,
+          "word": "every",
+          "action": "gold LAND bar grows to 56%"
+        },
+        {
+          "atSec": 11.1042,
+          "word": "sends",
+          "action": "parcel inset outline fills gold"
+        },
+        {
+          "atSec": 11.6783,
+          "word": "slice",
+          "action": "cyan BUILDINGS bar grows to 80%"
+        },
+        {
+          "atSec": 11.9539,
+          "word": "uphill",
+          "action": "data wall fades in; inset parcel appears"
+        },
+        {
+          "atSec": 12.8496,
+          "word": "that",
+          "action": "gold LAND bar grows to 56%"
+        },
+        {
+          "atSec": 13.286,
+          "word": "first.",
+          "action": "data wall fades in; inset parcel appears"
+        }
+      ],
+      "voLines": [
+        "Which means every order sends a slice uphill to that landlord first."
+      ]
+    },
+    {
+      "id": "s4a-twenty-year-leases",
+      "start": 445,
+      "end": 588,
+      "stage": "dark",
+      "accent": "#FFC72C",
+      "kicker": "WHO OWNS THE GROUND?",
+      "headline": "56% land · 80% buildings",
+      "sub": "McDonald's FY2025 10-K",
+      "heroSubject": "20-year lease clock; hand sweeps on '20-year'.",
+      "threeJsObjects": "Lease clock: torus rim + cylinder hand pivoting on parcel center; tick marks (InstancedMesh boxes); warm key light.",
+      "layers": {
+        "hero": "lease clock rim + hand",
+        "support": "parcel block beneath",
+        "texture": "brushed metal dial, engraved ticks"
+      },
+      "safeZoneBands": {
+        "headlineY": [
+          240,
+          440
+        ],
+        "focal3DY": [
+          580,
+          1180
+        ],
+        "citationY": [
+          1220,
+          1300
+        ]
+      },
+      "subBeats": [
+        {
+          "atSec": 14.8477,
+          "word": "McDonald's",
+          "action": "clock hand sweeps full 20-year arc"
+        },
+        {
+          "atSec": 15.5366,
+          "word": "56",
+          "action": "rim locks gold; rent counter ticks up"
+        },
+        {
+          "atSec": 16.639,
+          "word": "of",
+          "action": "rim pulses once (tension, no icons)"
+        },
+        {
+          "atSec": 16.8916,
+          "word": "land",
+          "action": "clock hand sweeps full 20-year arc"
+        },
+        {
+          "atSec": 17.6495,
+          "word": "80",
+          "action": "rim locks gold; rent counter ticks up"
+        },
+        {
+          "atSec": 18.4074,
+          "word": "of",
+          "action": "rim pulses once (tension, no icons)"
+        },
+        {
+          "atSec": 18.66,
+          "word": "buildings.",
+          "action": "clock hand sweeps full 20-year arc"
+        }
+      ],
+      "voLines": [
+        "McDonald's owns 56 percent of the land and 80 percent of the buildings."
+      ]
+    },
+    {
+      "id": "s4b-2020-deferral",
+      "start": 588,
+      "end": 732,
+      "stage": "light",
+      "accent": "#E4002B",
+      "kicker": "20-YEAR LEASES",
+      "headline": "Owed in good years and bad.",
+      "sub": "20-year leases · McDonald's FY2025 10-K",
+      "heroSubject": "Sales-dip line + gold 2020 notch on the lease rim.",
+      "threeJsObjects": "Wide stress-test stage (lit): parcel + clock rim from distance; a notch notch-marker (small gold box) on rim at 2020 position; sales line chart as thin extruded polyline dipping then recovering.",
+      "layers": {
+        "hero": "sales dip line + 2020 notch on rim",
+        "support": "parcel + clock wide",
+        "texture": "light paper grid, thin ink chart line"
+      },
+      "safeZoneBands": {
+        "headlineY": [
+          220,
+          400
+        ],
+        "focal3DY": [
+          540,
+          1120
+        ],
+        "citationY": [
+          1160,
+          1240
+        ]
+      },
+      "subBeats": [
+        {
+          "atSec": 19.5902,
+          "word": "And",
+          "action": "hard cut wide; dip line drops"
+        },
+        {
+          "atSec": 19.682,
+          "word": "once",
+          "action": "2020 notch lights gold on rim"
+        },
+        {
+          "atSec": 20.6237,
+          "word": "sign,",
+          "action": "rim steadies; dip line recovers"
+        },
+        {
+          "atSec": 21.4734,
+          "word": "20-year",
+          "action": "hard cut wide; dip line drops"
+        },
+        {
+          "atSec": 22.1165,
+          "word": "stay",
+          "action": "2020 notch lights gold on rim"
+        },
+        {
+          "atSec": 22.7825,
+          "word": "in",
+          "action": "rim steadies; dip line recovers"
+        },
+        {
+          "atSec": 23.104,
+          "word": "years",
+          "action": "hard cut wide; dip line drops"
+        },
+        {
+          "atSec": 23.5863,
+          "word": "bad.",
+          "action": "2020 notch lights gold on rim"
+        }
+      ],
+      "voLines": [
+        "And once franchisees sign, those 20-year leases stay owed in good years and bad."
+      ]
+    },
+    {
+      "id": "s5a-rent-reveal",
+      "start": 732,
+      "end": 879,
+      "stage": "dark",
+      "accent": "#37D6C2",
+      "kicker": "FY2025 · THE REVEAL",
+      "headline": "Rent wins by a mile.",
+      "sub": "$10.44B rent vs $6.02B royalties · McDonald's FY2025 10-K",
+      "heroSubject": "Blueprint parcel being drawn line by line, lease arrow extending.",
+      "threeJsObjects": "Blueprint table plane (dark cyan paper, cyan line material); parcel outline as LineSegments drawing via dashOffset; compass rose flat torus on paper.",
+      "layers": {
+        "hero": "drawn parcel outline",
+        "support": "compass rose, draft grid",
+        "texture": "dark blueprint grain + cyan ink lines"
+      },
+      "safeZoneBands": {
+        "headlineY": [
+          220,
+          400
+        ],
+        "focal3DY": [
+          500,
+          1100
+        ],
+        "citationY": [
+          1140,
+          1220
+        ]
+      },
+      "subBeats": [
+        {
+          "atSec": 24.4131,
+          "word": "And",
+          "action": "blueprint table fades in; draft grid lights"
+        },
+        {
+          "atSec": 24.6427,
+          "word": "rent",
+          "action": "name super lands; compass rose fades in"
+        },
+        {
+          "atSec": 24.7805,
+          "word": "alone",
+          "action": "compass rose locks; parcel outline starts"
+        },
+        {
+          "atSec": 25.4006,
+          "word": "10.44",
+          "action": "burger-block ghost dims (reject beat)"
+        },
+        {
+          "atSec": 26.48,
+          "word": "billion",
+          "action": "parcel lines draw corner-lot outline"
+        },
+        {
+          "atSec": 27.0772,
+          "word": "dollars",
+          "action": "lease arrow line extends off-parcel"
+        },
+        {
+          "atSec": 27.858,
+          "word": "2025.",
+          "action": "blueprint table fades in; draft grid lights"
+        }
+      ],
+      "voLines": [
+        "And the rent alone reached 10.44 billion dollars in 2025."
+      ]
+    },
+    {
+      "id": "s5b-royalties-punch",
+      "start": 879,
+      "end": 1066,
+      "stage": "light",
+      "accent": "#37D6C2",
+      "kicker": "ROYALTIES · PUNCHLINE",
+      "headline": "Rent wins by a mile.",
+      "sub": "$6.02B royalties vs $10.44B rent · McDonald's FY2025 10-K",
+      "heroSubject": "Blueprint parcel being drawn line by line, lease arrow extending.",
+      "threeJsObjects": "Blueprint table plane (dark cyan paper, cyan line material); parcel outline as LineSegments drawing via dashOffset; compass rose flat torus on paper.",
+      "layers": {
+        "hero": "drawn parcel outline",
+        "support": "compass rose, draft grid",
+        "texture": "dark blueprint grain + cyan ink lines"
+      },
+      "safeZoneBands": {
+        "headlineY": [
+          220,
+          400
+        ],
+        "focal3DY": [
+          500,
+          1100
+        ],
+        "citationY": [
+          1140,
+          1220
+        ]
+      },
+      "subBeats": [
+        {
+          "atSec": 29.3112,
+          "word": "Royalties",
+          "action": "blueprint table fades in; draft grid lights"
+        },
+        {
+          "atSec": 30.2069,
+          "word": "6.02",
+          "action": "name super lands; compass rose fades in"
+        },
+        {
+          "atSec": 31.5389,
+          "word": "billion",
+          "action": "compass rose locks; parcel outline starts"
+        },
+        {
+          "atSec": 32.182,
+          "word": "dollars.",
+          "action": "burger-block ghost dims (reject beat)"
+        },
+        {
+          "atSec": 33.9274,
+          "word": "Rent",
+          "action": "parcel lines draw corner-lot outline"
+        },
+        {
+          "atSec": 34.0422,
+          "word": "wins",
+          "action": "lease arrow line extends off-parcel"
+        },
+        {
+          "atSec": 34.2719,
+          "word": "by",
+          "action": "blueprint table fades in; draft grid lights"
+        },
+        {
+          "atSec": 34.7083,
+          "word": "mile.",
+          "action": "name super lands; compass rose fades in"
+        }
+      ],
+      "voLines": [
+        "Royalties added 6.02 billion dollars.",
+        "Rent wins by a mile."
+      ]
+    },
+    {
+      "id": "s6-price-hikes-flow-uphill",
+      "start": 1066,
+      "end": 1199,
+      "stage": "mid",
+      "accent": "#E4002B",
+      "kicker": "2020 · STRESS TEST",
+      "headline": "Deferred. Not broken.",
+      "sub": "2020 deferrals · the leases held",
+      "heroSubject": "Gold flow from burger counter to rent ledger; rent column rising.",
+      "threeJsObjects": "Split-depth diorama: left counter block (warm light), right ledger slab (cool) with rising gold column (BoxGeometry scale animated); flow tube (TubeGeometry) connecting them; parcel on ledger side.",
+      "layers": {
+        "hero": "gold flow tube + rising rent column",
+        "support": "counter block left, ledger slab right",
+        "texture": "split warm/cool lighting, DoF falloff"
+      },
+      "safeZoneBands": {
+        "headlineY": [
+          220,
+          420
+        ],
+        "focal3DY": [
+          540,
+          1160
+        ],
+        "citationY": [
+          1200,
+          1280
+        ]
+      },
+      "subBeats": [
+        {
+          "atSec": 35.5357,
+          "word": "And",
+          "action": "counter block lifts slightly (geometric, no tags)"
+        },
+        {
+          "atSec": 36.041,
+          "word": "2020",
+          "action": "flow tube draws counter->ledger upward"
+        },
+        {
+          "atSec": 37.2123,
+          "word": "some",
+          "action": "column base segment grows"
+        },
+        {
+          "atSec": 37.396,
+          "word": "was",
+          "action": "gold column locks full height"
+        },
+        {
+          "atSec": 37.9472,
+          "word": "but",
+          "action": "counter block lifts slightly (geometric, no tags)"
+        },
+        {
+          "atSec": 38.4065,
+          "word": "leases",
+          "action": "flow tube draws counter->ledger upward"
+        },
+        {
+          "atSec": 38.9577,
+          "word": "held.",
+          "action": "column base segment grows"
+        }
+      ],
+      "voLines": [
+        "And when 2020 hit, some rent was deferred, but the leases themselves held."
+      ]
+    },
+    {
+      "id": "s7-payoff-cta",
+      "start": 1199,
+      "end": 1379,
+      "stage": "light",
+      "accent": "#FFC72C",
+      "kicker": "SAVE THIS",
+      "headline": "Who owns the building?",
+      "sub": "Save this for the next money conversation",
+      "heroSubject": "Signed deed with corner-lot parcel; single gold seal stamps on 'Save'.",
+      "threeJsObjects": "Deed document plane (cream, paper texture) with parcel as embossed line art; single gold seal disc (reel's only seal) stamps at corner; soft shadow floor.",
+      "layers": {
+        "hero": "deed plane + parcel line art",
+        "support": "soft shadow floor",
+        "texture": "paper grain, embossed lines"
+      },
+      "safeZoneBands": {
+        "headlineY": [
+          240,
+          460
+        ],
+        "focal3DY": [
+          560,
+          1120
+        ],
+        "citationY": [
+          1160,
+          1240
+        ]
+      },
+      "subBeats": [
+        {
+          "atSec": 39.9682,
+          "word": "So",
+          "action": "parcel outline highlights on deed"
+        },
+        {
+          "atSec": 40.0371,
+          "word": "next",
+          "action": "line-art building embosses up"
+        },
+        {
+          "atSec": 40.772,
+          "word": "you",
+          "action": "deed settles flat, centred"
+        },
+        {
+          "atSec": 41.6218,
+          "word": "picture",
+          "action": "single seal stamps (reel's only seal); hold to timelineEndSec"
+        },
+        {
+          "atSec": 42.3797,
+          "word": "the",
+          "action": "seal glow settles; card holds"
+        },
+        {
+          "atSec": 42.862,
+          "word": "you're",
+          "action": "ring_tail decay; card stills, >=30f hold continues"
+        },
+        {
+          "atSec": 43.3442,
+          "word": "in,",
+          "action": "parcel outline highlights on deed"
+        },
+        {
+          "atSec": 43.8047,
+          "word": "save",
+          "action": "line-art building embosses up"
+        },
+        {
+          "atSec": 44.0332,
+          "word": "this.",
+          "action": "parcel outline highlights on deed"
+        },
+        {
+          "atSec": 44.9,
+          "word": "(hold)",
+          "action": "seal holds centred through ring_tail decay; fade begins"
+        }
+      ],
+      "voLines": [
+        "So next time you order, picture who owns the building you're standing in, and save this."
+      ]
+    }
+  ],
+  "VO_LINES": [
+    "When you buy a burger, doesn't some of that money quietly become rent? Except Harry Sonneborn flipped it in the 1950s: own the corner lot, lease it out.",
+    "Which means every order sends a slice uphill to that landlord first. McDonald's owns 56 percent of the land and 80 percent of the buildings.",
+    "And once franchisees sign, those 20-year leases stay owed in good years and bad. And the rent alone reached 10.44 billion dollars in 2025.",
+    "Royalties added 6.02 billion dollars. Rent wins by a mile.",
+    "And when 2020 hit, some rent was deferred, but the leases themselves held. So next time you order, picture who owns the building you're standing in, and save this."
+  ],
+  "WORDS": [
+    {
+      "word": "When",
+      "start": 0.04,
+      "end": 0.12,
+      "frame": 1,
+      "line": 1
+    },
+    {
+      "word": "you",
+      "start": 0.12,
+      "end": 0.2,
+      "frame": 4,
+      "line": 1
+    },
+    {
+      "word": "buy",
+      "start": 0.2,
+      "end": 0.38,
+      "frame": 6,
+      "line": 1
+    },
+    {
+      "word": "a",
+      "start": 0.38,
+      "end": 0.54,
+      "frame": 11,
+      "line": 1
+    },
+    {
+      "word": "burger,",
+      "start": 0.54,
+      "end": 0.94,
+      "frame": 16,
+      "line": 1
+    },
+    {
+      "word": "doesn't",
+      "start": 1.38,
+      "end": 1.58,
+      "frame": 41,
+      "line": 1
+    },
+    {
+      "word": "some",
+      "start": 1.58,
+      "end": 1.82,
+      "frame": 47,
+      "line": 1
+    },
+    {
+      "word": "of",
+      "start": 1.82,
+      "end": 1.94,
+      "frame": 55,
+      "line": 1
+    },
+    {
+      "word": "that",
+      "start": 1.94,
+      "end": 2.1,
+      "frame": 58,
+      "line": 1
+    },
+    {
+      "word": "money",
+      "start": 2.1,
+      "end": 2.46,
+      "frame": 63,
+      "line": 1
+    },
+    {
+      "word": "quietly",
+      "start": 2.46,
+      "end": 2.76,
+      "frame": 74,
+      "line": 1
+    },
+    {
+      "word": "become",
+      "start": 2.76,
+      "end": 3.32,
+      "frame": 83,
+      "line": 1
+    },
+    {
+      "word": "rent?",
+      "start": 3.32,
+      "end": 3.84,
+      "frame": 100,
+      "line": 1
+    },
+    {
+      "word": "Except",
+      "start": 4.28,
+      "end": 4.38,
+      "frame": 128,
+      "line": 1
+    },
+    {
+      "word": "Harry",
+      "start": 4.38,
+      "end": 4.7,
+      "frame": 131,
+      "line": 1
+    },
+    {
+      "word": "Sonneborn",
+      "start": 4.7,
+      "end": 5.32,
+      "frame": 141,
+      "line": 1
+    },
+    {
+      "word": "flipped",
+      "start": 5.32,
+      "end": 5.62,
+      "frame": 160,
+      "line": 1
+    },
+    {
+      "word": "it",
+      "start": 5.62,
+      "end": 5.88,
+      "frame": 169,
+      "line": 1
+    },
+    {
+      "word": "in",
+      "start": 5.88,
+      "end": 6.02,
+      "frame": 176,
+      "line": 1
+    },
+    {
+      "word": "the",
+      "start": 6.02,
+      "end": 6.08,
+      "frame": 181,
+      "line": 1
+    },
+    {
+      "word": "1950s:",
+      "start": 6.08,
+      "end": 7.42,
+      "frame": 182,
+      "line": 1
+    },
+    {
+      "word": "own",
+      "start": 7.42,
+      "end": 7.52,
+      "frame": 223,
+      "line": 1
+    },
+    {
+      "word": "the",
+      "start": 7.52,
+      "end": 7.66,
+      "frame": 226,
+      "line": 1
+    },
+    {
+      "word": "corner",
+      "start": 7.66,
+      "end": 7.86,
+      "frame": 230,
+      "line": 1
+    },
+    {
+      "word": "lot,",
+      "start": 7.86,
+      "end": 8.34,
+      "frame": 236,
+      "line": 1
+    },
+    {
+      "word": "lease",
+      "start": 8.46,
+      "end": 8.52,
+      "frame": 254,
+      "line": 1
+    },
+    {
+      "word": "it",
+      "start": 8.52,
+      "end": 8.72,
+      "frame": 256,
+      "line": 1
+    },
+    {
+      "word": "out.",
+      "start": 8.72,
+      "end": 9.0,
+      "frame": 262,
+      "line": 1
+    },
+    {
+      "word": "Which",
+      "start": 9.3578,
+      "end": 9.5178,
+      "frame": 281,
+      "line": 2
+    },
+    {
+      "word": "means",
+      "start": 9.5178,
+      "end": 9.6378,
+      "frame": 286,
+      "line": 2
+    },
+    {
+      "word": "every",
+      "start": 9.6378,
+      "end": 10.0578,
+      "frame": 289,
+      "line": 2
+    },
+    {
+      "word": "order",
+      "start": 10.0578,
+      "end": 10.5578,
+      "frame": 302,
+      "line": 2
+    },
+    {
+      "word": "sends",
+      "start": 10.5578,
+      "end": 10.8578,
+      "frame": 317,
+      "line": 2
+    },
+    {
+      "word": "a",
+      "start": 10.8578,
+      "end": 11.0978,
+      "frame": 326,
+      "line": 2
+    },
+    {
+      "word": "slice",
+      "start": 11.0978,
+      "end": 11.3978,
+      "frame": 333,
+      "line": 2
+    },
+    {
+      "word": "uphill",
+      "start": 11.3978,
+      "end": 11.8578,
+      "frame": 342,
+      "line": 2
+    },
+    {
+      "word": "to",
+      "start": 11.8578,
+      "end": 12.2178,
+      "frame": 356,
+      "line": 2
+    },
+    {
+      "word": "that",
+      "start": 12.2178,
+      "end": 12.3778,
+      "frame": 367,
+      "line": 2
+    },
+    {
+      "word": "landlord",
+      "start": 12.3778,
+      "end": 12.6178,
+      "frame": 371,
+      "line": 2
+    },
+    {
+      "word": "first.",
+      "start": 12.6178,
+      "end": 13.3578,
+      "frame": 379,
+      "line": 2
+    },
+    {
+      "word": "McDonald's",
+      "start": 13.8578,
+      "end": 14.2978,
+      "frame": 416,
+      "line": 2
+    },
+    {
+      "word": "owns",
+      "start": 14.2978,
+      "end": 14.4578,
+      "frame": 429,
+      "line": 2
+    },
+    {
+      "word": "56",
+      "start": 14.4578,
+      "end": 14.8578,
+      "frame": 434,
+      "line": 2
+    },
+    {
+      "word": "percent",
+      "start": 14.8578,
+      "end": 15.5378,
+      "frame": 446,
+      "line": 2
+    },
+    {
+      "word": "of",
+      "start": 15.5378,
+      "end": 15.6978,
+      "frame": 466,
+      "line": 2
+    },
+    {
+      "word": "the",
+      "start": 15.6978,
+      "end": 15.7978,
+      "frame": 471,
+      "line": 2
+    },
+    {
+      "word": "land",
+      "start": 15.7978,
+      "end": 16.0178,
+      "frame": 474,
+      "line": 2
+    },
+    {
+      "word": "and",
+      "start": 16.0178,
+      "end": 16.4378,
+      "frame": 481,
+      "line": 2
+    },
+    {
+      "word": "80",
+      "start": 16.4378,
+      "end": 16.7778,
+      "frame": 493,
+      "line": 2
+    },
+    {
+      "word": "percent",
+      "start": 16.7778,
+      "end": 17.1778,
+      "frame": 503,
+      "line": 2
+    },
+    {
+      "word": "of",
+      "start": 17.1778,
+      "end": 17.3178,
+      "frame": 515,
+      "line": 2
+    },
+    {
+      "word": "the",
+      "start": 17.3178,
+      "end": 17.3978,
+      "frame": 520,
+      "line": 2
+    },
+    {
+      "word": "buildings.",
+      "start": 17.3978,
+      "end": 17.8178,
+      "frame": 522,
+      "line": 2
+    },
+    {
+      "word": "And",
+      "start": 18.3557,
+      "end": 18.4757,
+      "frame": 551,
+      "line": 3
+    },
+    {
+      "word": "once",
+      "start": 18.4757,
+      "end": 18.6157,
+      "frame": 554,
+      "line": 3
+    },
+    {
+      "word": "franchisees",
+      "start": 18.6157,
+      "end": 19.4157,
+      "frame": 558,
+      "line": 3
+    },
+    {
+      "word": "sign,",
+      "start": 19.4157,
+      "end": 20.0357,
+      "frame": 582,
+      "line": 3
+    },
+    {
+      "word": "those",
+      "start": 20.2757,
+      "end": 20.3757,
+      "frame": 608,
+      "line": 3
+    },
+    {
+      "word": "20-year",
+      "start": 20.3757,
+      "end": 20.9557,
+      "frame": 611,
+      "line": 3
+    },
+    {
+      "word": "leases",
+      "start": 20.9557,
+      "end": 21.1957,
+      "frame": 629,
+      "line": 3
+    },
+    {
+      "word": "stay",
+      "start": 21.1957,
+      "end": 21.6957,
+      "frame": 636,
+      "line": 3
+    },
+    {
+      "word": "owed",
+      "start": 21.6957,
+      "end": 22.0357,
+      "frame": 651,
+      "line": 3
+    },
+    {
+      "word": "in",
+      "start": 22.0357,
+      "end": 22.2557,
+      "frame": 661,
+      "line": 3
+    },
+    {
+      "word": "good",
+      "start": 22.2557,
+      "end": 22.4557,
+      "frame": 668,
+      "line": 3
+    },
+    {
+      "word": "years",
+      "start": 22.4557,
+      "end": 22.7957,
+      "frame": 674,
+      "line": 3
+    },
+    {
+      "word": "and",
+      "start": 22.7957,
+      "end": 22.9957,
+      "frame": 684,
+      "line": 3
+    },
+    {
+      "word": "bad.",
+      "start": 22.9957,
+      "end": 23.3757,
+      "frame": 690,
+      "line": 3
+    },
+    {
+      "word": "And",
+      "start": 23.7157,
+      "end": 23.7957,
+      "frame": 711,
+      "line": 3
+    },
+    {
+      "word": "the",
+      "start": 23.7957,
+      "end": 23.8957,
+      "frame": 714,
+      "line": 3
+    },
+    {
+      "word": "rent",
+      "start": 23.8957,
+      "end": 24.0957,
+      "frame": 717,
+      "line": 3
+    },
+    {
+      "word": "alone",
+      "start": 24.0957,
+      "end": 24.4557,
+      "frame": 723,
+      "line": 3
+    },
+    {
+      "word": "reached",
+      "start": 24.4557,
+      "end": 24.7957,
+      "frame": 734,
+      "line": 3
+    },
+    {
+      "word": "10.44",
+      "start": 24.7957,
+      "end": 25.8357,
+      "frame": 744,
+      "line": 3
+    },
+    {
+      "word": "billion",
+      "start": 25.8357,
+      "end": 26.4557,
+      "frame": 775,
+      "line": 3
+    },
+    {
+      "word": "dollars",
+      "start": 26.4557,
+      "end": 27.0157,
+      "frame": 794,
+      "line": 3
+    },
+    {
+      "word": "in",
+      "start": 27.0157,
+      "end": 27.2557,
+      "frame": 810,
+      "line": 3
+    },
+    {
+      "word": "2025.",
+      "start": 27.2557,
+      "end": 27.6557,
+      "frame": 818,
+      "line": 3
+    },
+    {
+      "word": "Royalties",
+      "start": 28.9448,
+      "end": 29.2648,
+      "frame": 868,
+      "line": 4
+    },
+    {
+      "word": "added",
+      "start": 29.2648,
+      "end": 29.6848,
+      "frame": 878,
+      "line": 4
+    },
+    {
+      "word": "6.02",
+      "start": 29.6848,
+      "end": 31.0248,
+      "frame": 891,
+      "line": 4
+    },
+    {
+      "word": "billion",
+      "start": 31.0248,
+      "end": 31.6848,
+      "frame": 931,
+      "line": 4
+    },
+    {
+      "word": "dollars.",
+      "start": 31.6848,
+      "end": 33.0848,
+      "frame": 951,
+      "line": 4
+    },
+    {
+      "word": "Rent",
+      "start": 33.0848,
+      "end": 33.2448,
+      "frame": 993,
+      "line": 4
+    },
+    {
+      "word": "wins",
+      "start": 33.2448,
+      "end": 33.6848,
+      "frame": 997,
+      "line": 4
+    },
+    {
+      "word": "by",
+      "start": 33.6848,
+      "end": 34.1848,
+      "frame": 1011,
+      "line": 4
+    },
+    {
+      "word": "a",
+      "start": 34.1848,
+      "end": 34.3048,
+      "frame": 1026,
+      "line": 4
+    },
+    {
+      "word": "mile.",
+      "start": 34.3048,
+      "end": 34.8648,
+      "frame": 1029,
+      "line": 4
+    },
+    {
+      "word": "And",
+      "start": 35.2679,
+      "end": 35.3879,
+      "frame": 1058,
+      "line": 5
+    },
+    {
+      "word": "when",
+      "start": 35.3879,
+      "end": 35.4879,
+      "frame": 1062,
+      "line": 5
+    },
+    {
+      "word": "2020",
+      "start": 35.4879,
+      "end": 35.8679,
+      "frame": 1065,
+      "line": 5
+    },
+    {
+      "word": "hit,",
+      "start": 35.8679,
+      "end": 36.7879,
+      "frame": 1076,
+      "line": 5
+    },
+    {
+      "word": "some",
+      "start": 36.8479,
+      "end": 36.9079,
+      "frame": 1105,
+      "line": 5
+    },
+    {
+      "word": "rent",
+      "start": 36.9079,
+      "end": 37.1079,
+      "frame": 1107,
+      "line": 5
+    },
+    {
+      "word": "was",
+      "start": 37.1079,
+      "end": 37.3479,
+      "frame": 1113,
+      "line": 5
+    },
+    {
+      "word": "deferred,",
+      "start": 37.3479,
+      "end": 37.9479,
+      "frame": 1120,
+      "line": 5
+    },
+    {
+      "word": "but",
+      "start": 38.0679,
+      "end": 38.1479,
+      "frame": 1142,
+      "line": 5
+    },
+    {
+      "word": "the",
+      "start": 38.1479,
+      "end": 38.2479,
+      "frame": 1144,
+      "line": 5
+    },
+    {
+      "word": "leases",
+      "start": 38.2479,
+      "end": 38.4879,
+      "frame": 1147,
+      "line": 5
+    },
+    {
+      "word": "themselves",
+      "start": 38.4879,
+      "end": 39.0079,
+      "frame": 1155,
+      "line": 5
+    },
+    {
+      "word": "held.",
+      "start": 39.0079,
+      "end": 39.6079,
+      "frame": 1170,
+      "line": 5
+    },
+    {
+      "word": "So",
+      "start": 40.0479,
+      "end": 40.0879,
+      "frame": 1201,
+      "line": 5
+    },
+    {
+      "word": "next",
+      "start": 40.0879,
+      "end": 40.2479,
+      "frame": 1203,
+      "line": 5
+    },
+    {
+      "word": "time",
+      "start": 40.2479,
+      "end": 40.5479,
+      "frame": 1207,
+      "line": 5
+    },
+    {
+      "word": "you",
+      "start": 40.5479,
+      "end": 40.7079,
+      "frame": 1216,
+      "line": 5
+    },
+    {
+      "word": "order,",
+      "start": 40.7079,
+      "end": 41.1079,
+      "frame": 1221,
+      "line": 5
+    },
+    {
+      "word": "picture",
+      "start": 41.2879,
+      "end": 41.4679,
+      "frame": 1239,
+      "line": 5
+    },
+    {
+      "word": "who",
+      "start": 41.4679,
+      "end": 41.7079,
+      "frame": 1244,
+      "line": 5
+    },
+    {
+      "word": "owns",
+      "start": 41.7079,
+      "end": 41.9879,
+      "frame": 1251,
+      "line": 5
+    },
+    {
+      "word": "the",
+      "start": 41.9879,
+      "end": 42.1279,
+      "frame": 1260,
+      "line": 5
+    },
+    {
+      "word": "building",
+      "start": 42.1279,
+      "end": 42.3679,
+      "frame": 1264,
+      "line": 5
+    },
+    {
+      "word": "you're",
+      "start": 42.3679,
+      "end": 42.5479,
+      "frame": 1271,
+      "line": 5
+    },
+    {
+      "word": "standing",
+      "start": 42.5479,
+      "end": 42.8679,
+      "frame": 1276,
+      "line": 5
+    },
+    {
+      "word": "in,",
+      "start": 42.8679,
+      "end": 43.3079,
+      "frame": 1286,
+      "line": 5
+    },
+    {
+      "word": "and",
+      "start": 43.4079,
+      "end": 43.5079,
+      "frame": 1302,
+      "line": 5
+    },
+    {
+      "word": "save",
+      "start": 43.5079,
+      "end": 43.7679,
+      "frame": 1305,
+      "line": 5
+    },
+    {
+      "word": "this.",
+      "start": 43.7679,
+      "end": 44.3079,
+      "frame": 1313,
+      "line": 5
+    }
+  ]
+}

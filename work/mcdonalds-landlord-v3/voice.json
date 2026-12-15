@@ -1,0 +1,931 @@
+{
+ "out": "work\\mcdonalds-landlord-v3\\voice.wav",
+ "engine": "voxcpm2-gguf-clone",
+ "model": "D:\\ai-cache\\models\\VoxCPM2-GGUF\\VoxCPM2-BaseLM-Q8_0.gguf",
+ "acoustic": "D:\\ai-cache\\models\\VoxCPM2-GGUF\\VoxCPM2-Acoustic-F16.gguf",
+ "ref_wav": "assets\\voices\\channel_narrator_ref.wav",
+ "ref_text": "Let me tell you what my grandpa told me when I was just six years old. Son, always speak the truth.",
+ "clone_mode": "-r + --prompt-wav continuation",
+ "prompt_wav": "assets\\voices\\channel_narrator_prompt.wav",
+ "prompt_text": "A new generation can reignite the torch of freedom, highlighting the hope, optimism, and welcoming arms America has offered century after century.",
+ "natural_mastering": true,
+ "pronunciation_overrides": {
+  "Sonneborn": "Sonnborn"
+ },
+ "prosody_sculpt": false,
+ "gain_only_mastering": false,
+ "sentences_per_chunk": 2,
+ "chunk_styles": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "chunk_seeds": {
+  "1": 42,
+  "2": 42,
+  "3": 43,
+  "4": 43,
+  "5": 43,
+  "6": 42
+ },
+ "seed": 42,
+ "cfg": 1.75,
+ "timesteps": 12,
+ "beats": [
+  "flow",
+  "flow",
+  "reveal",
+  "reveal",
+  "reveal"
+ ],
+ "sample_rate": 48000,
+ "duration_sec": 45.5523,
+ "remotion_frames_30fps": 1367,
+ "lines": [
+  {
+   "index": 1,
+   "text": "Your busiest local McDonald's has a slow lunch, and its owner still gets paid.",
+   "start": 0.0,
+   "duration": 5.15,
+   "end": 4.2917,
+   "gap_after": 0.41,
+   "words": [
+    {
+     "word": "Your",
+     "start": 0.0,
+     "end": 0.14,
+     "frame": 0
+    },
+    {
+     "word": "busiest",
+     "start": 0.14,
+     "end": 0.42,
+     "frame": 4
+    },
+    {
+     "word": "local",
+     "start": 0.48,
+     "end": 0.92,
+     "frame": 14
+    },
+    {
+     "word": "McDonald's",
+     "start": 0.94,
+     "end": 1.66,
+     "frame": 28
+    },
+    {
+     "word": "has",
+     "start": 1.66,
+     "end": 1.76,
+     "frame": 50
+    },
+    {
+     "word": "a",
+     "start": 1.76,
+     "end": 1.86,
+     "frame": 53
+    },
+    {
+     "word": "slow",
+     "start": 1.86,
+     "end": 2.08,
+     "frame": 56
+    },
+    {
+     "word": "lunch,",
+     "start": 2.08,
+     "end": 2.78,
+     "frame": 62
+    },
+    {
+     "word": "and",
+     "start": 2.82,
+     "end": 2.86,
+     "frame": 85
+    },
+    {
+     "word": "its",
+     "start": 2.86,
+     "end": 2.96,
+     "frame": 86
+    },
+    {
+     "word": "owner",
+     "start": 3.01,
+     "end": 3.21,
+     "frame": 90
+    },
+    {
+     "word": "still",
+     "start": 3.23,
+     "end": 3.65,
+     "frame": 97
+    },
+    {
+     "word": "gets",
+     "start": 3.65,
+     "end": 3.91,
+     "frame": 110
+    },
+    {
+     "word": "paid.",
+     "start": 3.93,
+     "end": 4.29,
+     "frame": 118
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "You watch trays rush at noon because burgers look like they're covering the bills.",
+   "start": 4.6333,
+   "duration": 4.52,
+   "end": 8.4,
+   "gap_after": 0.0882,
+   "words": [
+    {
+     "word": "You",
+     "start": 4.6333,
+     "end": 4.7133,
+     "frame": 139
+    },
+    {
+     "word": "watch",
+     "start": 4.7133,
+     "end": 4.8933,
+     "frame": 141
+    },
+    {
+     "word": "trays",
+     "start": 4.9533,
+     "end": 5.3333,
+     "frame": 149
+    },
+    {
+     "word": "rush",
+     "start": 5.3333,
+     "end": 5.5733,
+     "frame": 160
+    },
+    {
+     "word": "at",
+     "start": 5.5733,
+     "end": 5.8133,
+     "frame": 167
+    },
+    {
+     "word": "noon",
+     "start": 5.8133,
+     "end": 5.9533,
+     "frame": 174
+    },
+    {
+     "word": "because",
+     "start": 5.9533,
+     "end": 6.3333,
+     "frame": 179
+    },
+    {
+     "word": "burgers",
+     "start": 6.3333,
+     "end": 6.5933,
+     "frame": 190
+    },
+    {
+     "word": "look",
+     "start": 6.5933,
+     "end": 7.0333,
+     "frame": 198
+    },
+    {
+     "word": "like",
+     "start": 7.0333,
+     "end": 7.3133,
+     "frame": 211
+    },
+    {
+     "word": "they're",
+     "start": 7.3133,
+     "end": 7.4333,
+     "frame": 219
+    },
+    {
+     "word": "covering",
+     "start": 7.4333,
+     "end": 7.7733,
+     "frame": 223
+    },
+    {
+     "word": "the",
+     "start": 7.7933,
+     "end": 7.9133,
+     "frame": 234
+    },
+    {
+     "word": "bills.",
+     "start": 7.9133,
+     "end": 8.4333,
+     "frame": 237
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Picture a rainy Tuesday when your drive-thru lane sits empty.",
+   "start": 8.4735,
+   "duration": 4.15,
+   "end": 11.9318,
+   "gap_after": 0.0,
+   "words": [
+    {
+     "word": "Picture",
+     "start": 8.6135,
+     "end": 8.6335,
+     "frame": 258
+    },
+    {
+     "word": "a",
+     "start": 8.6335,
+     "end": 8.7335,
+     "frame": 259
+    },
+    {
+     "word": "rainy",
+     "start": 8.8735,
+     "end": 9.0935,
+     "frame": 266
+    },
+    {
+     "word": "Tuesday",
+     "start": 9.0935,
+     "end": 9.3935,
+     "frame": 273
+    },
+    {
+     "word": "when",
+     "start": 9.3935,
+     "end": 10.0535,
+     "frame": 282
+    },
+    {
+     "word": "your",
+     "start": 10.0535,
+     "end": 10.1535,
+     "frame": 302
+    },
+    {
+     "word": "drive-thru",
+     "start": 10.1535,
+     "end": 10.7535,
+     "frame": 305
+    },
+    {
+     "word": "lane",
+     "start": 10.7535,
+     "end": 10.9135,
+     "frame": 323
+    },
+    {
+     "word": "sits",
+     "start": 10.9135,
+     "end": 11.2735,
+     "frame": 327
+    },
+    {
+     "word": "empty.",
+     "start": 11.2735,
+     "end": 11.6735,
+     "frame": 338
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "The crew still clocks in while the rent clock ticks behind them.",
+   "start": 11.9318,
+   "duration": 3.03,
+   "end": 14.512,
+   "gap_after": 0.1195,
+   "words": [
+    {
+     "word": "The",
+     "start": 11.992,
+     "end": 12.092,
+     "frame": 360
+    },
+    {
+     "word": "crew",
+     "start": 12.092,
+     "end": 12.252,
+     "frame": 363
+    },
+    {
+     "word": "still",
+     "start": 12.252,
+     "end": 12.512,
+     "frame": 368
+    },
+    {
+     "word": "clocks",
+     "start": 12.512,
+     "end": 12.812,
+     "frame": 375
+    },
+    {
+     "word": "in",
+     "start": 12.812,
+     "end": 13.032,
+     "frame": 384
+    },
+    {
+     "word": "while",
+     "start": 13.032,
+     "end": 13.272,
+     "frame": 391
+    },
+    {
+     "word": "the",
+     "start": 13.272,
+     "end": 13.372,
+     "frame": 398
+    },
+    {
+     "word": "rent",
+     "start": 13.372,
+     "end": 13.532,
+     "frame": 401
+    },
+    {
+     "word": "clock",
+     "start": 13.532,
+     "end": 13.792,
+     "frame": 406
+    },
+    {
+     "word": "ticks",
+     "start": 13.792,
+     "end": 14.012,
+     "frame": 414
+    },
+    {
+     "word": "behind",
+     "start": 14.012,
+     "end": 14.312,
+     "frame": 420
+    },
+    {
+     "word": "them.",
+     "start": 14.312,
+     "end": 14.512,
+     "frame": 429
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Most of the 45,356 restaurants are franchised, so the person feeding you works for someone else.",
+   "start": 14.5564,
+   "duration": 7.48,
+   "end": 20.7898,
+   "gap_after": 0.2898,
+   "words": [
+    {
+     "word": "Most",
+     "start": 14.5564,
+     "end": 14.7164,
+     "frame": 437
+    },
+    {
+     "word": "of",
+     "start": 14.8164,
+     "end": 14.9364,
+     "frame": 444
+    },
+    {
+     "word": "the",
+     "start": 14.9364,
+     "end": 14.9964,
+     "frame": 448
+    },
+    {
+     "word": "45,356",
+     "start": 14.9964,
+     "end": 16.1164,
+     "frame": 450
+    },
+    {
+     "word": "restaurants",
+     "start": 16.1164,
+     "end": 17.2564,
+     "frame": 483
+    },
+    {
+     "word": "are",
+     "start": 17.2564,
+     "end": 17.7564,
+     "frame": 518
+    },
+    {
+     "word": "franchised,",
+     "start": 17.7564,
+     "end": 18.6364,
+     "frame": 533
+    },
+    {
+     "word": "so",
+     "start": 18.6364,
+     "end": 18.6764,
+     "frame": 559
+    },
+    {
+     "word": "the",
+     "start": 18.6764,
+     "end": 18.7564,
+     "frame": 560
+    },
+    {
+     "word": "person",
+     "start": 18.7864,
+     "end": 19.0264,
+     "frame": 564
+    },
+    {
+     "word": "feeding",
+     "start": 19.0264,
+     "end": 19.3664,
+     "frame": 571
+    },
+    {
+     "word": "you",
+     "start": 19.3664,
+     "end": 19.6464,
+     "frame": 581
+    },
+    {
+     "word": "works",
+     "start": 19.6564,
+     "end": 19.8564,
+     "frame": 590
+    },
+    {
+     "word": "for",
+     "start": 19.8564,
+     "end": 20.0564,
+     "frame": 596
+    },
+    {
+     "word": "someone",
+     "start": 20.0564,
+     "end": 20.3164,
+     "frame": 602
+    },
+    {
+     "word": "else.",
+     "start": 20.3164,
+     "end": 20.8364,
+     "frame": 609
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "On conventional sites, McDonald's controls land and building through ownership or leases, then takes rent with minimums due.",
+   "start": 21.0312,
+   "duration": 7.48,
+   "end": 27.2646,
+   "gap_after": 0.0,
+   "words": [
+    {
+     "word": "On",
+     "start": 21.0312,
+     "end": 21.1312,
+     "frame": 631
+    },
+    {
+     "word": "conventional",
+     "start": 21.2112,
+     "end": 21.3912,
+     "frame": 636
+    },
+    {
+     "word": "sites,",
+     "start": 21.3912,
+     "end": 21.8412,
+     "frame": 642
+    },
+    {
+     "word": "McDonald's",
+     "start": 22.1112,
+     "end": 22.5112,
+     "frame": 663
+    },
+    {
+     "word": "controls",
+     "start": 22.6212,
+     "end": 22.8612,
+     "frame": 679
+    },
+    {
+     "word": "land",
+     "start": 22.8612,
+     "end": 23.2812,
+     "frame": 686
+    },
+    {
+     "word": "and",
+     "start": 23.2812,
+     "end": 23.5212,
+     "frame": 698
+    },
+    {
+     "word": "building",
+     "start": 23.5212,
+     "end": 23.7412,
+     "frame": 706
+    },
+    {
+     "word": "through",
+     "start": 23.7812,
+     "end": 24.1412,
+     "frame": 713
+    },
+    {
+     "word": "ownership",
+     "start": 24.1512,
+     "end": 24.4912,
+     "frame": 725
+    },
+    {
+     "word": "or",
+     "start": 24.4912,
+     "end": 24.7512,
+     "frame": 735
+    },
+    {
+     "word": "leases,",
+     "start": 24.7512,
+     "end": 24.9312,
+     "frame": 743
+    },
+    {
+     "word": "then",
+     "start": 24.9312,
+     "end": 25.5112,
+     "frame": 748
+    },
+    {
+     "word": "takes",
+     "start": 25.5112,
+     "end": 25.7512,
+     "frame": 765
+    },
+    {
+     "word": "rent",
+     "start": 25.7512,
+     "end": 25.9912,
+     "frame": 773
+    },
+    {
+     "word": "with",
+     "start": 25.9912,
+     "end": 26.2112,
+     "frame": 780
+    },
+    {
+     "word": "minimums",
+     "start": 26.2112,
+     "end": 26.7512,
+     "frame": 786
+    },
+    {
+     "word": "due.",
+     "start": 26.7512,
+     "end": 27.2712,
+     "frame": 803
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Rents brought in $10.4 billion in 2025, from $26.9 billion in overall revenue.",
+   "start": 27.2646,
+   "duration": 7.14,
+   "end": 33.2146,
+   "gap_after": 0.4707,
+   "words": [
+    {
+     "word": "Rents",
+     "start": 27.4646,
+     "end": 27.5646,
+     "frame": 824
+    },
+    {
+     "word": "brought",
+     "start": 27.6246,
+     "end": 27.6346,
+     "frame": 829
+    },
+    {
+     "word": "in",
+     "start": 27.6346,
+     "end": 27.7736,
+     "frame": 829
+    },
+    {
+     "word": "$10.4",
+     "start": 27.7846,
+     "end": 28.5046,
+     "frame": 834
+    },
+    {
+     "word": "billion",
+     "start": 28.5046,
+     "end": 28.8446,
+     "frame": 855
+    },
+    {
+     "word": "in",
+     "start": 28.8446,
+     "end": 29.4046,
+     "frame": 865
+    },
+    {
+     "word": "2025,",
+     "start": 29.4246,
+     "end": 30.2746,
+     "frame": 883
+    },
+    {
+     "word": "from",
+     "start": 30.5046,
+     "end": 30.5146,
+     "frame": 915
+    },
+    {
+     "word": "$26.9",
+     "start": 30.5146,
+     "end": 31.4936,
+     "frame": 915
+    },
+    {
+     "word": "billion",
+     "start": 31.4936,
+     "end": 31.7336,
+     "frame": 945
+    },
+    {
+     "word": "in",
+     "start": 31.7336,
+     "end": 32.3536,
+     "frame": 952
+    },
+    {
+     "word": "overall",
+     "start": 32.3536,
+     "end": 32.6136,
+     "frame": 971
+    },
+    {
+     "word": "revenue.",
+     "start": 32.6136,
+     "end": 33.2136,
+     "frame": 978
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Deals promise over $31 billion, including over $3 billion due in 2026.",
+   "start": 33.6068,
+   "duration": 6.33,
+   "end": 38.8818,
+   "gap_after": 0.0,
+   "words": [
+    {
+     "word": "Deals",
+     "start": 33.6068,
+     "end": 33.8268,
+     "frame": 1008
+    },
+    {
+     "word": "promise",
+     "start": 33.9368,
+     "end": 34.0968,
+     "frame": 1018
+    },
+    {
+     "word": "over",
+     "start": 34.0968,
+     "end": 34.4368,
+     "frame": 1023
+    },
+    {
+     "word": "$31",
+     "start": 34.4368,
+     "end": 34.8368,
+     "frame": 1033
+    },
+    {
+     "word": "billion,",
+     "start": 34.8368,
+     "end": 35.6868,
+     "frame": 1045
+    },
+    {
+     "word": "including",
+     "start": 35.9068,
+     "end": 36.0668,
+     "frame": 1077
+    },
+    {
+     "word": "over",
+     "start": 36.0768,
+     "end": 36.3568,
+     "frame": 1082
+    },
+    {
+     "word": "$3",
+     "start": 36.3668,
+     "end": 36.6468,
+     "frame": 1091
+    },
+    {
+     "word": "billion",
+     "start": 36.6468,
+     "end": 36.9468,
+     "frame": 1099
+    },
+    {
+     "word": "due",
+     "start": 37.0468,
+     "end": 37.5668,
+     "frame": 1111
+    },
+    {
+     "word": "in",
+     "start": 37.5668,
+     "end": 37.7068,
+     "frame": 1127
+    },
+    {
+     "word": "2026.",
+     "start": 37.7068,
+     "end": 38.4068,
+     "frame": 1131
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Those conventional leases run 20 years, so quiet Tuesdays hit operators first.",
+   "start": 38.8818,
+   "duration": 4.57,
+   "end": 42.6902,
+   "gap_after": 0.5683,
+   "words": [
+    {
+     "word": "Those",
+     "start": 38.9718,
+     "end": 38.9818,
+     "frame": 1169
+    },
+    {
+     "word": "conventional",
+     "start": 38.9818,
+     "end": 39.1608,
+     "frame": 1169
+    },
+    {
+     "word": "leases",
+     "start": 39.1608,
+     "end": 39.6608,
+     "frame": 1175
+    },
+    {
+     "word": "run",
+     "start": 39.6608,
+     "end": 39.8808,
+     "frame": 1190
+    },
+    {
+     "word": "20",
+     "start": 39.8808,
+     "end": 40.1608,
+     "frame": 1196
+    },
+    {
+     "word": "years,",
+     "start": 40.1608,
+     "end": 40.7008,
+     "frame": 1205
+    },
+    {
+     "word": "so",
+     "start": 40.7008,
+     "end": 40.7208,
+     "frame": 1221
+    },
+    {
+     "word": "quiet",
+     "start": 40.7818,
+     "end": 41.0218,
+     "frame": 1223
+    },
+    {
+     "word": "Tuesdays",
+     "start": 41.0218,
+     "end": 41.6218,
+     "frame": 1231
+    },
+    {
+     "word": "hit",
+     "start": 41.6318,
+     "end": 41.8518,
+     "frame": 1249
+    },
+    {
+     "word": "operators",
+     "start": 41.8518,
+     "end": 42.1718,
+     "frame": 1256
+    },
+    {
+     "word": "first.",
+     "start": 42.1718,
+     "end": 42.7318,
+     "frame": 1265
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Send this to someone who thinks burgers pay bills.",
+   "start": 43.1638,
+   "duration": 2.289,
+   "end": 45.0713,
+   "gap_after": 0.0,
+   "words": [
+    {
+     "word": "Send",
+     "start": 43.1738,
+     "end": 43.1838,
+     "frame": 1295
+    },
+    {
+     "word": "this",
+     "start": 43.1838,
+     "end": 43.4428,
+     "frame": 1296
+    },
+    {
+     "word": "to",
+     "start": 43.5338,
+     "end": 43.6538,
+     "frame": 1306
+    },
+    {
+     "word": "someone",
+     "start": 43.6538,
+     "end": 43.8738,
+     "frame": 1310
+    },
+    {
+     "word": "who",
+     "start": 43.8738,
+     "end": 44.0938,
+     "frame": 1316
+    },
+    {
+     "word": "thinks",
+     "start": 44.0938,
+     "end": 44.4138,
+     "frame": 1323
+    },
+    {
+     "word": "burgers",
+     "start": 44.4138,
+     "end": 44.5938,
+     "frame": 1332
+    },
+    {
+     "word": "pay",
+     "start": 44.5938,
+     "end": 45.0338,
+     "frame": 1338
+    },
+    {
+     "word": "bills.",
+     "start": 45.0338,
+     "end": 45.0938,
+     "frame": 1351
+    }
+   ]
+  }
+ ],
+ "word_count": 130,
+ "alignment_method": "stable_ts forced alignment (faster-whisper base.en, cpu/int8, exact Kokoro text, suppress_silence)"
+}

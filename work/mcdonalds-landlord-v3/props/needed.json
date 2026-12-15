@@ -1,0 +1,10 @@
+{
+  "slug": "mcdonalds-landlord-v3",
+  "note": "Blockout_only procedural maquettes ship now; drop sculpted .glb files at these paths (plain FAT32 copies to video/public/props/mcdonalds-landlord-v3/) and the scene HeroSlot auto-overrides via GlbProp with zero scene rewrites (pass useGlbProps input prop). Verify each with render_reel.py --mode prop-check before production swap.",
+  "props": [
+    {"name": "hero_corner_diner", "file": "hero_corner_diner.glb", "targetSize": 3.6, "metric": 3.6, "facing": "+Z", "facingAxis": "+Z"},
+    {"name": "hero_burger_tray", "file": "hero_burger_tray.glb", "targetSize": 1.3, "metric": 1.3, "facing": "+Z", "facingAxis": "+Z"},
+    {"name": "hero_brass_rent_clock", "file": "hero_brass_rent_clock.glb", "targetSize": 1.6, "metric": 1.6, "facing": "+Z", "facingAxis": "+Z"},
+    {"name": "hero_notary_stamp", "file": "hero_notary_stamp.glb", "targetSize": 1.1, "metric": 1.1, "facing": "+Z", "facingAxis": "+Z"}
+  ]
+}

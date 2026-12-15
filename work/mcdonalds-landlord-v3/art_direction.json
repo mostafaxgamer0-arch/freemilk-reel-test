@@ -1,0 +1,45 @@
+{
+  "slug": "mcdonalds-landlord-v3",
+  "world": "The Architectural Lease-Clock Maquette — warm travertine studio miniatures contrasted against wet rainy-Tuesday slate asphalt and petrol-charcoal ledger data stages, where surveyor's brass reveals the real estate engine underneath.",
+  "thesis": "The Architectural Lease-Clock Maquette — warm travertine studio miniatures contrasted against wet rainy-Tuesday slate asphalt and petrol-charcoal ledger data stages, where surveyor's brass reveals the real estate engine underneath.",
+  "palette": {
+    "studioBg": "#F4EFE6",
+    "rainStageBg": "#1C2632",
+    "dataBg": "#0D151C",
+    "accentPrimary": "#C99A3B",
+    "accentSecondary": "#A62626",
+    "accentWeather": "#4B7FA3",
+    "inkDark": "#161B22",
+    "inkLight": "#F2ECE1"
+  },
+  "lookMapping": {
+    "body": "matte architectural limestone/travertine roughness 0.84 with makeMicroGrainTexture micro-grain",
+    "accent": "satin terracotta architectural enamel roughness 0.48 metalness 0.08",
+    "brass": "brushed surveyor's brass metalness 0.86 envMapIntensity 1.35 via RoomEnvironment PMREM",
+    "dark": "wet rain-slate asphalt matte anodized iron roughness 0.32 on rain beats, 0.72 on dry beats",
+    "glass": "recessed warm-lit frosted diner windows emissive #FFCE7A emissiveIntensity 0.65"
+  },
+  "caption_mode": "editorial_supers",
+  "stages": ["studio", "studio_macro", "rain_street", "data", "climax_studio", "end_card"],
+  "stageEnvironments": [
+    {"id": "studio", "render": "StudioStage white travertine cyclorama", "bg": "#F4EFE6"},
+    {"id": "studio_macro", "render": "StudioStage white travertine macro counter/deed framing", "bg": "#F4EFE6"},
+    {"id": "rain_street", "render": "StudioStage dark wet-slate street with rain streaks and warm window glow", "bg": "#1C2632"},
+    {"id": "data", "render": "DataStage petrol-charcoal blueprint grid", "bg": "#0D151C"},
+    {"id": "climax_studio", "render": "ascending aerial studio empire, brass-lit parcels on twilight slate", "bg": "#18212B"},
+    {"id": "end_card", "render": "static centered end card", "bg": "#0D151C"}
+  ],
+  "runningDevice": "LEASE LEDGER milestone bar (upper safe zone) advancing TRAFFIC -> FRANCHISED -> MINIMUM DUE -> 20-YR LOCK",
+  "running_motif": {
+    "label": "LEASE LEDGER",
+    "states": ["01 TRAFFIC", "02 FRANCHISED", "03 MINIMUM DUE", "04 20-YR LOCK"],
+    "surfaceRule": "surface=light (charcoal-on-matte pill) on #F4EFE6 beats; surface=dark on #1C2632 / #0D151C beats; locked at y=190..240"
+  },
+  "signatureMoments": [
+    "B09 vault-lid parcel reveal: diner shell hinges on rear edge exposing brass LAND + BUILDING slab (in-world 3D typography seated flush y=slabTopY)",
+    "B10 sole-reel stamp slam: notary stamp plunges onto y=deedTopY leaving embossed MINIMUM DUE; the only stamp/seal animation in the reel",
+    "B15 climax empire: single parcel expands to 9-lot brass-lit block with in-world road lettering LAND PAYS BILLS"
+  ],
+  "transitionFamily": ["hard word-onset cut", "scale-momentum match cut"],
+  "notes": "Bespoke v3 world authored for this slug only. No palette, shot, or scene reuse from prior slugs. Procedural maquette heroes are blockout_only pending sculpted .glb drop-in via props/needed.json (OverrideOrBlockout slots in scene HeroSlot component)."
+}

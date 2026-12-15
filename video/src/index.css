@@ -1,0 +1,10 @@
+/* Inter is injected per-composition via staticFile() @font-face (explicit,
+   bundle-safe). An absolute /fonts/... url here breaks webpack resolution
+   ("D:\ins quality\video\fonts\... doesn't exist") at bundle time. */
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #07050d;
+}

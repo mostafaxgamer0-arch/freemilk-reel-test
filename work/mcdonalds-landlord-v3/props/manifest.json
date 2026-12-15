@@ -1,0 +1,45 @@
+{
+  "slug": "mcdonalds-landlord-v3",
+  "props": [
+    {
+      "name": "hero_corner_diner",
+      "type": "procedural_hero",
+      "component": "HeroCornerDiner",
+      "file": "hero_corner_diner.glb",
+      "role": "Corner fast-food restaurant maquette on parcel plinth with hinged shell for vault-lid reveal (Beats 1,4,9,15)",
+      "source": "bespoke procedural maquette (ExtrudeGeometry mansard roofline, inset glowing windows, drive-thru canopy, layered plinth)",
+      "subjectAccurate": true,
+      "blockout_only": true
+    },
+    {
+      "name": "hero_burger_tray",
+      "type": "procedural_hero",
+      "component": "HeroBurgerTray",
+      "file": "hero_burger_tray.glb",
+      "role": "Serving tray with layered burger maquette, fry sleeve and cup (Beats 3,8)",
+      "source": "bespoke procedural maquette (LatheGeometry bun/patty stack, beveled tray)",
+      "subjectAccurate": true,
+      "blockout_only": true
+    },
+    {
+      "name": "hero_brass_rent_clock",
+      "type": "procedural_hero",
+      "component": "HeroBrassRentClock",
+      "file": "hero_brass_rent_clock.glb",
+      "role": "Brushed-brass rent clock with frame-driven hands and pendulum (Beat 6)",
+      "source": "bespoke procedural assembly (turned torus bezel, recessed ivory face, twin-rod pendulum)",
+      "subjectAccurate": true,
+      "blockout_only": true
+    },
+    {
+      "name": "hero_notary_stamp",
+      "type": "procedural_hero",
+      "component": "HeroNotaryStamp",
+      "file": "hero_notary_stamp.glb",
+      "role": "Notary stamp that lands flush on deed slab y=deedTopY (Beat 10, sole stamp animation)",
+      "source": "bespoke procedural assembly (LatheGeometry walnut grip, brass collar and block, min.y grounded at 0)",
+      "subjectAccurate": true,
+      "blockout_only": true
+    }
+  ]
+}

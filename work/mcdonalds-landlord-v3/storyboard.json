@@ -1,0 +1,1388 @@
+{
+ "title": "McDonald's Landlord — The Rent Clock (v3)",
+ "slug": "mcdonalds-landlord-v3",
+ "thesis": "On conventional sites McDonald's controls the land and building and collects contracted minimum rent — a slow lunch hits the operator first while the rent roll keeps paying.",
+ "visualWorld": "Architectural Lease-Clock Maquette: travertine studio miniatures, rainy-Tuesday wet slate, petrol-charcoal ledger data stages, surveyor's brass.",
+ "runningDevice": "LEASE LEDGER milestone bar advancing 01 TRAFFIC -> 02 FRANCHISED -> 03 MINIMUM DUE -> 04 20-YR LOCK",
+ "endingCta": "Send this to someone who thinks burgers pay bills. End card: WHO OWNS THE BUILDING? / SAVE & SHARE",
+ "caption_mode": "editorial_supers",
+ "neuroCopyStatus": "PASS Phase-1 loop (4 rounds): text-lint 0.73 rewrite_potential 0.0 clarity/cognitive 1.0; humanizer scan 20/100 exit0; compare --check-facts OK 8/8; neuro-copy final L1=9 final=8 no red/monotony/premature-payoff. TRIBE NeuroScore probe ABORTED by user (V-JEPA2 stuck ~700s/it on dummy probe) — no TRIBE pass claimed. Voice pace-corrected atempo 1.20 (pitch-preserving) 54.66s->45.55s to meet validator <=47s; L4 tail alignment patched from Whisper word timestamps (see brief).",
+ "motionLanguage": {
+  "toneAxis": "calm-sharp architectural editorial",
+  "enterEase": "cubic-bezier(0.22,1,0.36,1)",
+  "exitEase": "hard word-onset cut or scale-momentum match",
+  "springConfig": {
+   "stiffness": 170,
+   "damping": 24,
+   "mass": 0.9,
+   "note": "minimal overshoot on serious finance; stamp uses damped spring"
+  },
+  "baseUnitMs": 120,
+  "staggerMs": 90,
+  "holdMinSec": 0.4,
+  "transitionFamily": [
+   "hard word-onset cut",
+   "scale-momentum match cut"
+  ],
+  "restraintList": [
+   "no camera shake",
+   "no blur on readable text",
+   "no karaoke pills",
+   "one exclusive typography slot per beat",
+   "max one stamp animation"
+  ]
+ },
+ "timelineEndSec": 47.267,
+ "shots": [
+  {
+   "id": "B01",
+   "act": "ACT 1 · THE QUIET LUNCH",
+   "startSec": 0.0,
+   "endSec": 2.82,
+   "stage": "studio",
+   "accent": "#C99A3B",
+   "kicker": "HOOK",
+   "eyebrow": "HOOK",
+   "headline": "SLOW LUNCH",
+   "sub": "Busiest spot in town, quiet at noon",
+   "voLines": [
+    "Your busiest local McDonald's has a slow lunch,"
+   ],
+   "wordAnchors": [
+    "Your busiest local McDonald's"
+   ],
+   "anchorPhrase": "Your busiest local McDonald's",
+   "cameraMove": "iso — continuous from beat start, never reversing",
+   "cameraPreset": "iso_push",
+   "sceneState": "opening_corner",
+   "camera": {
+    "fromPos": [
+     -6,
+     4,
+     10
+    ],
+    "toPos": [
+     3,
+     3,
+     12
+    ],
+    "lookAt": [
+     0,
+     -0.6,
+     0
+    ],
+    "fov": 40
+   },
+   "heroSubject": "hero_corner_diner on corner parcel plinth; two beveled miniature cars slow in drive-thru lane",
+   "whatMoves": "Cars roll then slow on 'slow lunch'; 3/4 iso push-in with continuous drift",
+   "runningDeviceState": "hidden on hook",
+   "motifState": 0,
+   "transitionOut": "Match-cut into payment meter reveal at beat end",
+   "musicState": "pulse — tight inquisitive architectural groove",
+   "sfxCues": [
+    "whoosh_soft"
+   ],
+   "threeJsObjects": "ExtrudeGeometry mansard diner, inset emissive windows, bevelled cars on lane; hemisphere+key/fill/rim, RoomEnvironment PMREM",
+   "layers": {
+    "hero": "hero_corner_diner on corner parcel plinth; two beveled minia",
+    "support": "editorial supers in exclusive typography slot",
+    "texture": "palette-consistent materials (#C99A3B) with micro-grain where travertine"
+   },
+   "safeZoneBands": {
+    "headlineY": "y=250..340",
+    "focal3DY": "y=340..1380",
+    "citationY": "y=1400..1500"
+   },
+   "subBeats": [
+    {
+     "atSec": 0.48,
+     "word": "local",
+     "action": "transform: hero slides forward"
+    },
+    {
+     "atSec": 0.94,
+     "word": "McDonald's",
+     "action": "push: camera glides with hero"
+    },
+    {
+     "atSec": 1.66,
+     "word": "has",
+     "action": "sweep: light sweeps across set"
+    },
+    {
+     "atSec": 2.08,
+     "word": "lunch,",
+     "action": "lock: brass element locks into seat"
+    }
+   ]
+  },
+  {
+   "id": "B02",
+   "act": "ACT 1 · THE QUIET LUNCH",
+   "startSec": 2.82,
+   "endSec": 4.633,
+   "stage": "studio",
+   "accent": "#C99A3B",
+   "kicker": "THE OWNER",
+   "eyebrow": "THE OWNER",
+   "headline": "STILL GETS PAID.",
+   "sub": "Owner paid anyway",
+   "voLines": [
+    "and its owner still gets paid."
+   ],
+   "wordAnchors": [
+    "and its owner still"
+   ],
+   "anchorPhrase": "and its owner still",
+   "cameraMove": "push — continuous from beat start, never reversing",
+   "cameraPreset": "low_push",
+   "sceneState": "payment_meter",
+   "camera": {
+    "fromPos": [
+     -6,
+     4,
+     10
+    ],
+    "toPos": [
+     3,
+     3,
+     12
+    ],
+    "lookAt": [
+     0,
+     -0.6,
+     0
+    ],
+    "fov": 40
+   },
+   "heroSubject": "Brass payment meter plinth sliding from diner foundation; three brass coins",
+   "whatMoves": "Meter slides out on rail contact; coins seat flush on meter top y=meterTopY on 'still gets paid'",
+   "runningDeviceState": "01 TRAFFIC activates",
+   "motifState": 0,
+   "transitionOut": "Match-cut into noon counter macro",
+   "musicState": "pulse continues",
+   "sfxCues": [
+    "chime_data",
+    "thud_architectural"
+   ],
+   "threeJsObjects": "Brass meter block, lathe-turned coins, travertine plinth; warm key light",
+   "layers": {
+    "hero": "Brass payment meter plinth sliding from diner foundation; th",
+    "support": "editorial supers in exclusive typography slot",
+    "texture": "palette-consistent materials (#C99A3B) with micro-grain where travertine"
+   },
+   "safeZoneBands": {
+    "headlineY": "y=250..340",
+    "focal3DY": "y=340..1380",
+    "citationY": "y=1400..1500"
+   },
+   "subBeats": [
+    {
+     "atSec": 2.86,
+     "word": "its",
+     "action": "rise: counter stack rises"
+    },
+    {
+     "atSec": 3.65,
+     "word": "gets",
+     "action": "hold transform: orbit: slow orbit drift continues"
+    },
+    {
+     "atSec": 3.93,
+     "word": "paid.",
+     "action": "lock: beat locks into next cut"
+    }
+   ]
+  },
+  {
+   "id": "B03",
+   "act": "ACT 1 · THE QUIET LUNCH",
+   "startSec": 4.633,
+   "endSec": 8.614,
+   "stage": "studio_macro",
+   "accent": "#A62626",
+   "kicker": "NOON RUSH",
+   "eyebrow": "NOON RUSH",
+   "headline": "TRAYS COVER BILLS?",
+   "sub": "Noon rush at the counter",
+   "voLines": [
+    "You watch trays rush at noon because burgers look like they're covering the bills."
+   ],
+   "wordAnchors": [
+    "You watch trays rush"
+   ],
+   "anchorPhrase": "You watch trays rush",
+   "cameraMove": "push — continuous from beat start, never reversing",
+   "cameraPreset": "macro_track",
+   "sceneState": "counter_rail",
+   "camera": {
+    "fromPos": [
+     -6,
+     4,
+     10
+    ],
+    "toPos": [
+     3,
+     3,
+     12
+    ],
+    "lookAt": [
+     0,
+     -0.6,
+     0
+    ],
+    "fov": 38
+   },
+   "heroSubject": "Three hero_burger_tray units on travertine counter rail; paper invoice slips behind",
+   "whatMoves": "Trays glide staggered on y=counterTopY; invoices rise dwarfed on 'because burgers look'",
+   "runningDeviceState": "01 TRAFFIC",
+   "motifState": 0,
+   "transitionOut": "Scale-momentum wipe into rainy street",
+   "musicState": "pulse continues",
+   "sfxCues": [
+    "whoosh_tight",
+    "paper_flip"
+   ],
+   "threeJsObjects": "LatheGeometry burger stacks, fluted fry sleeves, tapered cups; macro travertine counter",
+   "layers": {
+    "hero": "Three hero_burger_tray units on travertine counter rail; pap",
+    "support": "editorial supers in exclusive typography slot",
+    "texture": "palette-consistent materials (#A62626) with micro-grain where travertine"
+   },
+   "safeZoneBands": {
+    "headlineY": "y=250..340",
+    "focal3DY": "y=340..1380",
+    "citationY": "y=1400..1500"
+   },
+   "subBeats": [
+    {
+     "atSec": 4.713,
+     "word": "watch",
+     "action": "grow: parcel glow grows"
+    },
+    {
+     "atSec": 5.333,
+     "word": "rush",
+     "action": "pulse: motif pulse advances"
+    },
+    {
+     "atSec": 5.813,
+     "word": "noon",
+     "action": "spin: clock hand spins onward"
+    },
+    {
+     "atSec": 5.953,
+     "word": "because",
+     "action": "transform: signature beat transforms on this word"
+    },
+    {
+     "atSec": 6.333,
+     "word": "burgers",
+     "action": "flood: warm light floods set"
+    },
+    {
+     "atSec": 7.033,
+     "word": "like",
+     "action": "transform: hero slides forward"
+    },
+    {
+     "atSec": 7.433,
+     "word": "covering",
+     "action": "push: camera glides with hero"
+    },
+    {
+     "atSec": 7.913,
+     "word": "bills.",
+     "action": "sweep: light sweeps across set"
+    }
+   ]
+  },
+  {
+   "id": "B04",
+   "act": "ACT 1 · THE QUIET LUNCH",
+   "startSec": 8.614,
+   "endSec": 11.992,
+   "stage": "rain_street",
+   "accent": "#4B7FA3",
+   "kicker": "RAINY TUESDAY",
+   "eyebrow": "RAINY TUESDAY",
+   "headline": "EMPTY DRIVE-THRU",
+   "sub": "Rainy Tuesday, empty lane",
+   "voLines": [
+    "Picture a rainy Tuesday when your drive-thru lane sits empty."
+   ],
+   "wordAnchors": [
+    "Picture a rainy Tuesday"
+   ],
+   "anchorPhrase": "Picture a rainy Tuesday",
+   "cameraMove": "orbit — continuous from beat start, never reversing",
+   "cameraPreset": "crane_down",
+   "sceneState": "wet_street",
+   "camera": {
+    "fromPos": [
+     -6,
+     4,
+     10
+    ],
+    "toPos": [
+     3,
+     3,
+     12
+    ],
+    "lookAt": [
+     0,
+     -0.6,
+     0
+    ],
+    "fov": 40
+   },
+   "heroSubject": "hero_corner_diner on wet slate asphalt; glowing menu pedestal over empty lane; hash() rain streaks",
+   "whatMoves": "Lighting snaps cool; rain streaks fall deterministically; lane stays empty",
+   "runningDeviceState": "01 TRAFFIC",
+   "motifState": 0,
+   "transitionOut": "Hard word-onset cut into warm window interior",
+   "musicState": "half_time — cool atmospheric drop",
+   "sfxCues": [
+    "whoosh_soft"
+   ],
+   "threeJsObjects": "Wet asphalt plane roughness 0.32, rain line segments, emissive menu pedestal; cool hemisphere",
+   "layers": {
+    "hero": "hero_corner_diner on wet slate asphalt; glowing menu pedesta",
+    "support": "editorial supers in exclusive typography slot",
+    "texture": "palette-consistent materials (#4B7FA3) with micro-grain where travertine"
+   },
+   "safeZoneBands": {
+    "headlineY": "y=250..340",
+    "focal3DY": "y=340..1380",
+    "citationY": "y=1400..1500"
+   },
+   "subBeats": [
+    {
+     "atSec": 8.633,
+     "word": "a",
+     "action": "lock: brass element locks into seat"
+    },
+    {
+     "atSec": 9.094,
+     "word": "Tuesday",
+     "action": "rise: counter stack rises"
+    },
+    {
+     "atSec": 10.053,
+     "word": "your",
+     "action": "hold transform: orbit: slow orbit drift continues"
+    },
+    {
+     "atSec": 10.754,
+     "word": "lane",
+     "action": "grow: parcel glow grows"
+    },
+    {
+     "atSec": 11.274,
+     "word": "empty.",
+     "action": "pulse: motif pulse advances"
+    }
+   ]
+  },
+  {
+   "id": "B05",
+   "act": "ACT 1 · THE QUIET LUNCH",
+   "startSec": 11.992,
+   "endSec": 13.032,
+   "stage": "rain_street",
+   "accent": "#4B7FA3",
+   "kicker": "THE CREW",
+   "eyebrow": "THE CREW",
+   "headline": "STILL CLOCKS IN",
+   "sub": "Crew clocks in anyway",
+   "voLines": [
+    "The crew still clocks in"
+   ],
+   "wordAnchors": [
+    "The crew still clocks"
+   ],
+   "anchorPhrase": "The crew still clocks",
+   "cameraMove": "push — continuous from beat start, never reversing",
+   "cameraPreset": "window_push",
+   "sceneState": "warm_window",
+   "camera": {
+    "fromPos": [
+     -6,
+     4,
+     10
+    ],
+    "toPos": [
+     3,
+     3,
+     12
+    ],
+    "lookAt": [
+     0,
+     -0.6,
+     0
+    ],
+    "fov": 38
+   },
+   "heroSubject": "Warm glowing diner window close-up; brass punch-card and wall timecard slot",
+   "whatMoves": "Punch-card drops into slot y=slotTopY on 'clocks in'; interior warms while street stays blue",
+   "runningDeviceState": "02 FRANCHISED pre-arm",
+   "motifState": 1,
+   "transitionOut": "Hard cut on 'while' into rent clock spotlight",
+   "musicState": "half_time continues",
+   "sfxCues": [
+    "thud_architectural"
+   ],
+   "threeJsObjects": "Recessed emissive window panes, brass slot plate, punch-card slab; warm point light inside",
+   "layers": {
+    "hero": "Warm glowing diner window close-up; brass punch-card and wal",
+    "support": "editorial supers in exclusive typography slot",
+    "texture": "palette-consistent materials (#4B7FA3) with micro-grain where travertine"
+   },
+   "safeZoneBands": {
+    "headlineY": "y=250..340",
+    "focal3DY": "y=340..1380",
+    "citationY": "y=1400..1500"
+   },
+   "subBeats": [
+    {
+     "atSec": 12.092,
+     "word": "crew",
+     "action": "spin: clock hand spins onward"
+    },
+    {
+     "atSec": 12.512,
+     "word": "clocks",
+     "action": "flood: warm light floods set"
+    }
+   ]
+  },
+  {
+   "id": "B06",
+   "act": "ACT 2 · THE RENT CLOCK",
+   "startSec": 13.032,
+   "endSec": 14.556,
+   "stage": "data",
+   "accent": "#C99A3B",
+   "kicker": "RENT CLOCK",
+   "eyebrow": "RENT CLOCK",
+   "headline": "STILL TICKING.",
+   "sub": "Rent clock ticks on",
+   "voLines": [
+    "while the rent clock ticks behind them."
+   ],
+   "wordAnchors": [
+    "while the rent clock"
+   ],
+   "anchorPhrase": "while the rent clock",
+   "cameraMove": "push — continuous from beat start, never reversing",
+   "cameraPreset": "clock_push",
+   "sceneState": "clock_spotlight",
+   "camera": {
+    "fromPos": [
+     -6,
+     4,
+     10
+    ],
+    "toPos": [
+     3,
+     3,
+     12
+    ],
+    "lookAt": [
+     0,
+     -0.6,
+     0
+    ],
+    "fov": 38
+   },
+   "heroSubject": "hero_brass_rent_clock in overhead spotlight behind wireframe diner outline",
+   "whatMoves": "Second hand ticks on exact half-second pulses; pendulum swings deterministically from frame",
+   "runningDeviceState": "02 FRANCHISED",
+   "motifState": 1,
+   "transitionOut": "Crash-cut into 10x10 lot matrix",
+   "musicState": "tape_stop_silence — bounded tension dropout, then crash re-entry next beat",
+   "sfxCues": [
+    "ticker_click"
+   ],
+   "threeJsObjects": "Turned brass torus bezel, ivory clock face, twin-rod pendulum; single overhead spotlight",
+   "layers": {
+    "hero": "hero_brass_rent_clock in overhead spotlight behind wireframe",
+    "support": "editorial supers in exclusive typography slot",
+    "texture": "palette-consistent materials (#C99A3B) with micro-grain where travertine"
+   },
+   "safeZoneBands": {
+    "headlineY": "y=250..340",
+    "focal3DY": "y=340..1380",
+    "citationY": "y=1400..1500"
+   },
+   "subBeats": [
+    {
+     "atSec": 13.272,
+     "word": "the",
+     "action": "transform: hero slides forward"
+    },
+    {
+     "atSec": 13.792,
+     "word": "ticks",
+     "action": "push: camera glides with hero"
+    },
+    {
+     "atSec": 14.312,
+     "word": "them.",
+     "action": "sweep: light sweeps across set"
+    }
+   ]
+  },
+  {
+   "id": "B07",
+   "act": "ACT 2 · THE RENT CLOCK",
+   "startSec": 14.556,
+   "endSec": 18.636,
+   "stage": "data",
+   "accent": "#C99A3B",
+   "kicker": "45,356 RESTAURANTS",
+   "eyebrow": "45,356 RESTAURANTS",
+   "headline": "MOST FRANCHISED",
+   "sub": "45,356 restaurants systemwide",
+   "voLines": [
+    "Most of the 45,356 restaurants are franchised,"
+   ],
+   "wordAnchors": [
+    "Most of the 45,356"
+   ],
+   "anchorPhrase": "Most of the 45,356",
+   "cameraMove": "drone — continuous from beat start, never reversing",
+   "cameraPreset": "drone_matrix",
+   "sceneState": "lot_matrix",
+   "camera": {
+    "fromPos": [
+     -6,
+     4,
+     10
+    ],
+    "toPos": [
+     3,
+     3,
+     12
+    ],
+    "lookAt": [
+     0,
+     -0.6,
+     0
+    ],
+    "fov": 36
+   },
+   "heroSubject": "LotMatrix3D 10x10 architectural tiles: 95 brass franchised tiles, 5 slate company tiles",
+   "whatMoves": "Tiles snap upright in deterministic hash wave; brass tiles illuminate first",
+   "runningDeviceState": "02 FRANCHISED locks active",
+   "motifState": 1,
+   "transitionOut": "Match-cut down to split plinth counter",
+   "musicState": "crash_drop — full authoritative beat re-entry",
+   "sfxCues": [
+    "crash_drop",
+    "riser_subtle",
+    "chime_data"
+   ],
+   "threeJsObjects": "100 beveled lot tiles on dark plinth, brass emissive tiles, pyramid roof blocks; cool grid floor",
+   "layers": {
+    "hero": "LotMatrix3D 10x10 architectural tiles: 95 brass franchised t",
+    "support": "editorial supers in exclusive typography slot",
+    "texture": "palette-consistent materials (#C99A3B) with micro-grain where travertine"
+   },
+   "safeZoneBands": {
+    "headlineY": "y=250..340",
+    "focal3DY": "y=340..1380",
+    "citationY": "y=1400..1500"
+   },
+   "subBeats": [
+    {
+     "atSec": 14.816,
+     "word": "of",
+     "action": "lock: brass element locks into seat"
+    },
+    {
+     "atSec": 16.116,
+     "word": "restaurants",
+     "action": "hold transform: rise: counter stack rises"
+    },
+    {
+     "atSec": 17.256,
+     "word": "are",
+     "action": "hold transform: orbit: slow orbit drift continues"
+    },
+    {
+     "atSec": 17.756,
+     "word": "franchised,",
+     "action": "grow: parcel glow grows"
+    },
+    {
+     "atSec": 18.636,
+     "word": "so",
+     "action": "hold transform: holds into next beat"
+    }
+   ],
+   "dataArchetype": "LotMatrix3D",
+   "citation": "McDonald's FY2025 10-K",
+   "lotLabels": [
+    "MOST FRANCHISED",
+    "45,356 TOTAL"
+   ]
+  },
+  {
+   "id": "B08",
+   "act": "ACT 2 · THE RENT CLOCK",
+   "startSec": 18.636,
+   "endSec": 21.031,
+   "stage": "studio",
+   "accent": "#C99A3B",
+   "kicker": "FRANCHISEE STAFF",
+   "eyebrow": "FRANCHISEE STAFF",
+   "headline": "WORKS FOR SOMEONE ELSE",
+   "sub": "Your server works for the operator",
+   "voLines": [
+    "so the person feeding you works for someone else."
+   ],
+   "wordAnchors": [
+    "so the person feeding"
+   ],
+   "anchorPhrase": "so the person feeding",
+   "cameraMove": "drone — continuous from beat start, never reversing",
+   "cameraPreset": "crane_up",
+   "sceneState": "split_plinth",
+   "camera": {
+    "fromPos": [
+     -6,
+     4,
+     10
+    ],
+    "toPos": [
+     3,
+     3,
+     12
+    ],
+    "lookAt": [
+     0,
+     -0.6,
+     0
+    ],
+    "fov": 38
+   },
+   "heroSubject": "Two-tier stepped plinth: burger tray counter below, brass LANDLORD deed marker above on column",
+   "whatMoves": "Camera cranes from lower tray tier to upper brass deed tier; column connects tiers",
+   "runningDeviceState": "02 FRANCHISED",
+   "motifState": 1,
+   "transitionOut": "ACT TURN — scale-momentum morph into vault-lid parcel reveal",
+   "musicState": "crash_drop groove settles",
+   "sfxCues": [
+    "whoosh_tight",
+    "thud_architectural"
+   ],
+   "threeJsObjects": "Stepped travertine tiers, tray hero, brass deed marker with extruded label; vertical column",
+   "layers": {
+    "hero": "Two-tier stepped plinth: burger tray counter below, brass LA",
+    "support": "editorial supers in exclusive typography slot",
+    "texture": "palette-consistent materials (#C99A3B) with micro-grain where travertine"
+   },
+   "safeZoneBands": {
+    "headlineY": "y=250..340",
+    "focal3DY": "y=340..1380",
+    "citationY": "y=1400..1500"
+   },
+   "subBeats": [
+    {
+     "atSec": 18.676,
+     "word": "the",
+     "action": "pulse: motif pulse advances"
+    },
+    {
+     "atSec": 19.366,
+     "word": "you",
+     "action": "spin: clock hand spins onward"
+    },
+    {
+     "atSec": 19.856,
+     "word": "for",
+     "action": "flood: warm light floods set"
+    },
+    {
+     "atSec": 20.316,
+     "word": "else.",
+     "action": "transform: hero slides forward"
+    }
+   ]
+  },
+  {
+   "id": "B09",
+   "act": "ACT 3 · THE LEASE BOOK",
+   "startSec": 21.031,
+   "endSec": 24.931,
+   "stage": "studio",
+   "accent": "#A62626",
+   "kicker": "CONVENTIONAL SITES",
+   "eyebrow": "CONVENTIONAL SITES",
+   "headline": "LAND + BUILDING",
+   "sub": "Land and building control",
+   "voLines": [
+    "On conventional sites, McDonald's controls land and building through ownership or leases,"
+   ],
+   "wordAnchors": [
+    "On conventional sites, McDonald's"
+   ],
+   "anchorPhrase": "On conventional sites, McDonald's",
+   "cameraMove": "orbit — continuous from beat start, never reversing",
+   "cameraPreset": "orbit_vault",
+   "sceneState": "vault_parcel",
+   "camera": {
+    "fromPos": [
+     -6,
+     4,
+     10
+    ],
+    "toPos": [
+     3,
+     3,
+     12
+    ],
+    "lookAt": [
+     0,
+     -0.6,
+     0
+    ],
+    "fov": 38
+   },
+   "heroSubject": "hero_corner_diner shell hinged at rear edge over glowing brass parcel slab with in-world LAND + BUILDING lettering flush on slab top",
+   "whatMoves": "Shell hinges up backOut on 'ownership or leases'; brass slab floods warm light",
+   "runningDeviceState": "03 MINIMUM DUE activates",
+   "motifState": 2,
+   "transitionOut": "Scale-momentum cut into macro deed stamp",
+   "musicState": "half_time — tactile precision groove",
+   "sfxCues": [
+    "whoosh_soft",
+    "thud_architectural",
+    "chime_data"
+   ],
+   "threeJsObjects": "Hinged shell pivot group, recessed brass parcel slab, extruded in-world typography; warm flood light",
+   "layers": {
+    "hero": "hero_corner_diner shell hinged at rear edge over glowing bra",
+    "support": "editorial supers in exclusive typography slot",
+    "texture": "palette-consistent materials (#A62626) with micro-grain where travertine"
+   },
+   "safeZoneBands": {
+    "headlineY": "y=250..340",
+    "focal3DY": "y=340..1380",
+    "citationY": "y=1400..1500"
+   },
+   "subBeats": [
+    {
+     "atSec": 21.211,
+     "word": "conventional",
+     "action": "push: camera glides with hero"
+    },
+    {
+     "atSec": 22.111,
+     "word": "McDonald's",
+     "action": "hold transform: sweep: light sweeps across set"
+    },
+    {
+     "atSec": 22.621,
+     "word": "controls",
+     "action": "lock: brass element locks into seat"
+    },
+    {
+     "atSec": 23.281,
+     "word": "and",
+     "action": "rise: counter stack rises"
+    },
+    {
+     "atSec": 23.781,
+     "word": "through",
+     "action": "orbit: slow orbit drift continues"
+    },
+    {
+     "atSec": 24.151,
+     "word": "ownership",
+     "action": "transform: signature beat transforms on this word"
+    },
+    {
+     "atSec": 24.491,
+     "word": "or",
+     "action": "grow: parcel glow grows"
+    }
+   ]
+  },
+  {
+   "id": "B10",
+   "act": "ACT 3 · THE LEASE BOOK",
+   "startSec": 24.931,
+   "endSec": 27.465,
+   "stage": "studio_macro",
+   "accent": "#A62626",
+   "kicker": "RENT TERMS",
+   "eyebrow": "RENT TERMS",
+   "headline": "MINIMUMS DUE.",
+   "sub": "Minimum rent due",
+   "voLines": [
+    "then takes rent with minimums due."
+   ],
+   "wordAnchors": [
+    "then takes rent with"
+   ],
+   "anchorPhrase": "then takes rent with",
+   "cameraMove": "crash — continuous from beat start, never reversing",
+   "cameraPreset": "macro_stamp",
+   "sceneState": "deed_macro",
+   "camera": {
+    "fromPos": [
+     -6,
+     4,
+     10
+    ],
+    "toPos": [
+     3,
+     3,
+     12
+    ],
+    "lookAt": [
+     0,
+     -0.6,
+     0
+    ],
+    "fov": 36
+   },
+   "heroSubject": "Exposed brass deed slab macro; hero_notary_stamp above deed top surface",
+   "whatMoves": "Stamp plunges and contacts y=deedTopY zero gap on 'minimums', rebounds damped spring leaving embossed MINIMUM DUE",
+   "runningDeviceState": "03 MINIMUM DUE",
+   "motifState": 2,
+   "transitionOut": "Hard cut into split-flap rent figure",
+   "musicState": "half_time then varispeed micro-dip on stamp, lift re-entry",
+   "sfxCues": [
+    "stamp_lock"
+   ],
+   "threeJsObjects": "Macro brass deed slab, lathe walnut stamp grip, brass collar block; overhead macro light",
+   "layers": {
+    "hero": "Exposed brass deed slab macro; hero_notary_stamp above deed ",
+    "support": "editorial supers in exclusive typography slot",
+    "texture": "palette-consistent materials (#A62626) with micro-grain where travertine"
+   },
+   "safeZoneBands": {
+    "headlineY": "y=250..340",
+    "focal3DY": "y=340..1380",
+    "citationY": "y=1400..1500"
+   },
+   "subBeats": [
+    {
+     "atSec": 25.511,
+     "word": "takes",
+     "action": "pulse: motif pulse advances"
+    },
+    {
+     "atSec": 25.991,
+     "word": "with",
+     "action": "spin: clock hand spins onward"
+    },
+    {
+     "atSec": 26.211,
+     "word": "minimums",
+     "action": "transform: signature beat transforms on this word"
+    },
+    {
+     "atSec": 26.751,
+     "word": "due.",
+     "action": "flood: warm light floods set"
+    }
+   ]
+  },
+  {
+   "id": "B11",
+   "act": "ACT 3 · THE LEASE BOOK",
+   "startSec": 27.465,
+   "endSec": 30.505,
+   "stage": "data",
+   "accent": "#C99A3B",
+   "kicker": "2025 RENT",
+   "eyebrow": "2025 RENT",
+   "headline": "10.4 BILLION IN RENT",
+   "sub": "Rent revenue in 2025",
+   "voLines": [
+    "Rents brought in $10.4 billion in 2025,"
+   ],
+   "wordAnchors": [
+    "Rents brought in $10.4"
+   ],
+   "anchorPhrase": "Rents brought in $10.4",
+   "cameraMove": "push — continuous from beat start, never reversing",
+   "cameraPreset": "flap_push",
+   "sceneState": "split_flap",
+   "camera": {
+    "fromPos": [
+     -6,
+     4,
+     10
+    ],
+    "toPos": [
+     3,
+     3,
+     12
+    ],
+    "lookAt": [
+     0,
+     -0.6,
+     0
+    ],
+    "fov": 36
+   },
+   "heroSubject": "SplitFlapBoard mechanical panels rolling to $10.4B and 2025",
+   "whatMoves": "Digits roll mechanically and lock on '2025'; ticker ticks only inside roll span",
+   "runningDeviceState": "03 MINIMUM DUE",
+   "motifState": 2,
+   "transitionOut": "Match-cut pullback into podium comparison",
+   "musicState": "lift — escalating financial tension",
+   "sfxCues": [
+    "chime_data"
+   ],
+   "threeJsObjects": "DOM split-flap panels over DataStage grid; brass rims",
+   "layers": {
+    "hero": "SplitFlapBoard mechanical panels rolling to $10.4B and 2025",
+    "support": "editorial supers in exclusive typography slot",
+    "texture": "palette-consistent materials (#C99A3B) with micro-grain where travertine"
+   },
+   "safeZoneBands": {
+    "headlineY": "y=250..340",
+    "focal3DY": "y=340..1380",
+    "citationY": "y=1400..1500"
+   },
+   "subBeats": [
+    {
+     "atSec": 27.625,
+     "word": "brought",
+     "action": "transform: hero slides forward"
+    },
+    {
+     "atSec": 28.505,
+     "word": "billion",
+     "action": "hold transform: push: camera glides with hero"
+    },
+    {
+     "atSec": 29.425,
+     "word": "2025,",
+     "action": "hold transform: sweep: light sweeps across set"
+    },
+    {
+     "atSec": 30.505,
+     "word": "from",
+     "action": "hold transform: holds into next beat"
+    }
+   ],
+   "dataArchetype": "SplitFlapBoard",
+   "citation": "McDonald's FY2025 10-K",
+   "flapLabels": [
+    "$10.4B RENT",
+    "2025"
+   ]
+  },
+  {
+   "id": "B12",
+   "act": "ACT 3 · THE LEASE BOOK",
+   "startSec": 30.505,
+   "endSec": 33.607,
+   "stage": "data",
+   "accent": "#C99A3B",
+   "kicker": "OVERALL REVENUE",
+   "eyebrow": "OVERALL REVENUE",
+   "headline": "OF 26.9 BILLION TOTAL",
+   "sub": "Share of overall revenue",
+   "voLines": [
+    "from $26.9 billion in overall revenue."
+   ],
+   "wordAnchors": [
+    "from $26.9 billion in"
+   ],
+   "anchorPhrase": "from $26.9 billion in",
+   "cameraMove": "orbit — continuous from beat start, never reversing",
+   "cameraPreset": "podium_orbit",
+   "sceneState": "podiums",
+   "camera": {
+    "fromPos": [
+     -6,
+     4,
+     10
+    ],
+    "toPos": [
+     3,
+     3,
+     12
+    ],
+    "lookAt": [
+     0,
+     -0.6,
+     0
+    ],
+    "fov": 36
+   },
+   "heroSubject": "PodiumCompare3D categorical pair: brass RENT podium left, ivory REVENUE podium right, single post-rise labels",
+   "whatMoves": "Podiums extrude and settle; single front labels reveal only after rise completes",
+   "runningDeviceState": "03 MINIMUM DUE",
+   "motifState": 2,
+   "transitionOut": "Crisp stage-switch wipe into filing card",
+   "musicState": "lift continues",
+   "sfxCues": [
+    "riser_subtle",
+    "thud_architectural"
+   ],
+   "threeJsObjects": "Beveled podiums with rim trim, front label plates bonded to faces, no trend line; petrol grid floor",
+   "layers": {
+    "hero": "PodiumCompare3D categorical pair: brass RENT podium left, iv",
+    "support": "editorial supers in exclusive typography slot",
+    "texture": "palette-consistent materials (#C99A3B) with micro-grain where travertine"
+   },
+   "safeZoneBands": {
+    "headlineY": "y=250..340",
+    "focal3DY": "y=340..1380",
+    "citationY": "y=1400..1500"
+   },
+   "subBeats": [
+    {
+     "atSec": 30.515,
+     "word": "$26.9",
+     "action": "lock: brass element locks into seat"
+    },
+    {
+     "atSec": 31.494,
+     "word": "billion",
+     "action": "hold transform: rise: counter stack rises"
+    },
+    {
+     "atSec": 32.354,
+     "word": "overall",
+     "action": "hold transform: orbit: slow orbit drift continues"
+    },
+    {
+     "atSec": 32.614,
+     "word": "revenue.",
+     "action": "lock: beat locks into next cut"
+    },
+    {
+     "atSec": 33.607,
+     "word": "Deals",
+     "action": "hold transform: holds into next beat"
+    }
+   ],
+   "dataArchetype": "PodiumCompare3D",
+   "citation": "McDonald's FY2025 10-K",
+   "podiumLabels": [
+    "$10.4B RENT",
+    "$26.9B REVENUE"
+   ]
+  },
+  {
+   "id": "B13",
+   "act": "ACT 3 · THE LEASE BOOK",
+   "startSec": 33.607,
+   "endSec": 38.972,
+   "stage": "studio",
+   "accent": "#C99A3B",
+   "kicker": "FUTURE LEASES",
+   "eyebrow": "FUTURE LEASES",
+   "headline": "OVER 31 BILLION PROMISED",
+   "sub": "Future minimum rent promised",
+   "voLines": [
+    "Deals promise over $31 billion, including over $3 billion due in 2026."
+   ],
+   "wordAnchors": [
+    "Deals promise over $31"
+   ],
+   "anchorPhrase": "Deals promise over $31",
+   "cameraMove": "push — continuous from beat start, never reversing",
+   "cameraPreset": "filing_dolly",
+   "sceneState": "filing_card",
+   "camera": {
+    "fromPos": [
+     -6,
+     4,
+     10
+    ],
+    "toPos": [
+     3,
+     3,
+     12
+    ],
+    "lookAt": [
+     0,
+     -0.6,
+     0
+    ],
+    "fov": 36
+   },
+   "heroSubject": "FilingHighlightCard tilted SEC lease table; gold highlighter sweeps $31B row then $3B due-2026 row on sub-beat",
+   "whatMoves": "Highlighter sweeps and locks on '$31 billion', secondary lock on 'including over $3 billion'; external citation suppressed, built-in footer only",
+   "runningDeviceState": "03 MINIMUM DUE",
+   "motifState": 2,
+   "transitionOut": "Hard cut into 20-year timeline",
+   "musicState": "lift sustains under document",
+   "sfxCues": [
+    "paper_flip",
+    "chime_data"
+   ],
+   "threeJsObjects": "DOM tilted filing sheet with gold sweep over travertine drafting floor; no external SourceCitation on this beat",
+   "layers": {
+    "hero": "FilingHighlightCard tilted SEC lease table; gold highlighter",
+    "support": "editorial supers in exclusive typography slot",
+    "texture": "palette-consistent materials (#C99A3B) with micro-grain where travertine"
+   },
+   "safeZoneBands": {
+    "headlineY": "y=250..340",
+    "focal3DY": "y=340..1380",
+    "citationY": "y=1400..1500"
+   },
+   "subBeats": [
+    {
+     "atSec": 33.937,
+     "word": "promise",
+     "action": "grow: parcel glow grows"
+    },
+    {
+     "atSec": 34.437,
+     "word": "$31",
+     "action": "pulse: motif pulse advances"
+    },
+    {
+     "atSec": 35.907,
+     "word": "including",
+     "action": "hold transform: spin: clock hand spins onward"
+    },
+    {
+     "atSec": 36.367,
+     "word": "$3",
+     "action": "flood: warm light floods set"
+    },
+    {
+     "atSec": 37.047,
+     "word": "due",
+     "action": "transform: hero slides forward"
+    },
+    {
+     "atSec": 37.567,
+     "word": "in",
+     "action": "push: camera glides with hero"
+    },
+    {
+     "atSec": 37.707,
+     "word": "2026.",
+     "action": "lock: beat locks into next cut"
+    },
+    {
+     "atSec": 38.972,
+     "word": "Those",
+     "action": "hold transform: holds into next beat"
+    }
+   ],
+   "dataArchetype": "FilingHighlightCard",
+   "citation": "McDonald's FY2025 10-K",
+   "filingRows": [
+    [
+     "Future minimum rent — total",
+     "$31,451M"
+    ],
+    [
+     "Due in 2026",
+     "$3,045M"
+    ],
+    [
+     "Owned sites",
+     "$15,843M"
+    ],
+    [
+     "Leased sites",
+     "$15,608M"
+    ]
+   ]
+  },
+  {
+   "id": "B14",
+   "act": "ACT 3 · THE LEASE BOOK",
+   "startSec": 38.972,
+   "endSec": 43.174,
+   "stage": "data",
+   "accent": "#4B7FA3",
+   "kicker": "20 YEARS",
+   "eyebrow": "20 YEARS",
+   "headline": "OPERATORS HIT FIRST",
+   "sub": "Long leases; operators absorb quiet days first",
+   "voLines": [
+    "Those conventional leases run 20 years, so quiet Tuesdays hit operators first."
+   ],
+   "wordAnchors": [
+    "Those conventional leases run"
+   ],
+   "anchorPhrase": "Those conventional leases run",
+   "cameraMove": "orbit — continuous from beat start, never reversing",
+   "cameraPreset": "timeline_sweep",
+   "sceneState": "timeline_rail",
+   "camera": {
+    "fromPos": [
+     -6,
+     4,
+     10
+    ],
+    "toPos": [
+     3,
+     3,
+     12
+    ],
+    "lookAt": [
+     0,
+     -0.6,
+     0
+    ],
+    "fov": 36
+   },
+   "heroSubject": "TimelineStage3D brass beam YR01 to YR20 with cleared node labels; rain-blue wash over lower operator plinth",
+   "whatMoves": "Beam sweeps chronologically; cool streaks wash operator plinth on 'so quiet Tuesdays' while brass rail stays lit",
+   "runningDeviceState": "04 20-YR LOCK completes",
+   "motifState": 3,
+   "transitionOut": "ACT TURN — epic scale-morph pullback into climax empire",
+   "musicState": "lift resolves toward payoff",
+   "sfxCues": [
+    "whoosh_tight",
+    "thud_architectural"
+   ],
+   "threeJsObjects": "Chronological ribbon, node spheres with auto-clearance labels clamped X within limits; rain streak overlays",
+   "layers": {
+    "hero": "TimelineStage3D brass beam YR01 to YR20 with cleared node la",
+    "support": "editorial supers in exclusive typography slot",
+    "texture": "palette-consistent materials (#4B7FA3) with micro-grain where travertine"
+   },
+   "safeZoneBands": {
+    "headlineY": "y=250..340",
+    "focal3DY": "y=340..1380",
+    "citationY": "y=1400..1500"
+   },
+   "subBeats": [
+    {
+     "atSec": 38.982,
+     "word": "conventional",
+     "action": "sweep: light sweeps across set"
+    },
+    {
+     "atSec": 39.661,
+     "word": "run",
+     "action": "lock: brass element locks into seat"
+    },
+    {
+     "atSec": 40.161,
+     "word": "years,",
+     "action": "rise: counter stack rises"
+    },
+    {
+     "atSec": 40.701,
+     "word": "so",
+     "action": "orbit: slow orbit drift continues"
+    },
+    {
+     "atSec": 41.632,
+     "word": "hit",
+     "action": "hold transform: grow: parcel glow grows"
+    },
+    {
+     "atSec": 42.172,
+     "word": "first.",
+     "action": "pulse: motif pulse advances"
+    },
+    {
+     "atSec": 43.174,
+     "word": "Send",
+     "action": "hold transform: holds into next beat"
+    }
+   ],
+   "dataArchetype": "TimelineStage3D",
+   "citation": "McDonald's FY2025 10-K"
+  },
+  {
+   "id": "B15",
+   "act": "ACT 4 · LAND PAYS",
+   "startSec": 43.174,
+   "endSec": 45.552,
+   "stage": "climax_studio",
+   "accent": "#C99A3B",
+   "kicker": "SHARE THIS",
+   "eyebrow": "SHARE THIS",
+   "headline": "SEND THIS.",
+   "sub": "Send to a burger believer",
+   "voLines": [
+    "Send this to someone who thinks burgers pay bills."
+   ],
+   "wordAnchors": [
+    "Send this to someone"
+   ],
+   "anchorPhrase": "Send this to someone",
+   "cameraMove": "drone — continuous from beat start, never reversing",
+   "cameraPreset": "climax_empire",
+   "sceneState": "empire_islands",
+   "camera": {
+    "fromPos": [
+     -6,
+     4,
+     10
+    ],
+    "toPos": [
+     3,
+     3,
+     12
+    ],
+    "lookAt": [
+     0,
+     -0.6,
+     0
+    ],
+    "fov": 42
+   },
+   "heroSubject": "Nine-lot brass-lit city block expansion; shells dim slate while land parcels ignite gold; in-world road lettering LAND PAYS BILLS",
+   "whatMoves": "Aerial pullback expands one parcel to nine lots; brass borders ignite along boulevard lettering",
+   "runningDeviceState": "04 20-YR LOCK gold glow",
+   "motifState": 3,
+   "transitionOut": "Clean fade into centered end card hold",
+   "musicState": "key_lift plus payoff hit",
+   "sfxCues": [
+    "chime_data"
+   ],
+   "threeJsObjects": "3x3 parcel grid, dimmed diner shells, emissive brass parcel borders, extruded road typography; twilight slate",
+   "layers": {
+    "hero": "Nine-lot brass-lit city block expansion; shells dim slate wh",
+    "support": "editorial supers in exclusive typography slot",
+    "texture": "palette-consistent materials (#C99A3B) with micro-grain where travertine"
+   },
+   "safeZoneBands": {
+    "headlineY": "y=250..340",
+    "focal3DY": "y=340..1380",
+    "citationY": "y=1400..1500"
+   },
+   "subBeats": [
+    {
+     "atSec": 43.184,
+     "word": "this",
+     "action": "spin: clock hand spins onward"
+    },
+    {
+     "atSec": 43.654,
+     "word": "someone",
+     "action": "flood: warm light floods set"
+    },
+    {
+     "atSec": 44.094,
+     "word": "thinks",
+     "action": "transform: hero slides forward"
+    },
+    {
+     "atSec": 44.594,
+     "word": "pay",
+     "action": "push: camera glides with hero"
+    },
+    {
+     "atSec": 45.034,
+     "word": "bills.",
+     "action": "sweep: light sweeps across set"
+    }
+   ]
+  }
+ ]
+}

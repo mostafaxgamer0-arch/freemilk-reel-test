@@ -1,0 +1,58 @@
+{
+ "cues": [
+  {
+   "type": "pulse",
+   "start": 0.0,
+   "end": 8.614
+  },
+  {
+   "type": "half_time",
+   "start": 8.614,
+   "end": 13.032
+  },
+  {
+   "type": "tape_stop_silence",
+   "start": 13.032,
+   "end": 14.556
+  },
+  {
+   "type": "crash_drop",
+   "start": 14.556,
+   "end": 21.031
+  },
+  {
+   "type": "half_time",
+   "start": 21.031,
+   "end": 26.211
+  },
+  {
+   "type": "varispeed_down",
+   "start": 26.211,
+   "end": 26.661
+  },
+  {
+   "type": "lift",
+   "start": 26.661,
+   "end": 43.174
+  },
+  {
+   "type": "key_lift",
+   "start": 43.174,
+   "end": 45.552
+  },
+  {
+   "type": "payoff_hit",
+   "start": 43.174,
+   "end": 44.374
+  },
+  {
+   "type": "ring_tail",
+   "start": 45.552
+  }
+ ],
+ "tempo": {
+  "bpm": 108,
+  "key": "D minor / F major pivot"
+ },
+ "notes": "tape_stop bounded by B06 span (see validator); synth caps dead air at 2.0s"
+}

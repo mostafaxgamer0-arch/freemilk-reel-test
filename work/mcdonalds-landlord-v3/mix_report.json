@@ -1,0 +1,39 @@
+{
+  "sfx_max_offset_ms": 0.021,
+  "integrated_lufs": -14.5,
+  "true_peak_dbtp": -1.6,
+  "bed_vs_voice_lu": 10.9,
+  "bed_vs_voice_lu_full": 11.0,
+  "bed_active_seconds": 45.23,
+  "total_duration_sec": 47.267,
+  "bed_active_ratio": 0.9568,
+  "speech_band_margin_db": 21.55,
+  "total_sfx_cues": 20,
+  "non_ticker_cues": 20,
+  "ticker_cues": 0,
+  "beat_count": 15,
+  "max_single_sfx_type": "whoosh_tight",
+  "max_single_sfx_share_pct": 25.0,
+  "sfx_by_family": {
+    "whoosh_soft": 4,
+    "thud_architectural": 4,
+    "paper_flip": 3,
+    "whoosh_tight": 5,
+    "stamp_lock": 3,
+    "riser_subtle": 1
+  },
+  "min_non_ticker_spacing_ms": 190.0,
+  "back_to_back_identical": false,
+  "gates": {
+    "sfx_sync_le_33ms": true,
+    "lufs_in_range": true,
+    "true_peak_le_-1.5": true,
+    "bed_gap_8_13_lu": true,
+    "active_bed_ratio_ge_70pct": true,
+    "sfx_single_type_le_35pct": true,
+    "sfx_non_ticker_density_ok": true,
+    "speech_margin_ge_12db": true,
+    "speech_margin_ge_9db": true
+  },
+  "pass": true
+}
