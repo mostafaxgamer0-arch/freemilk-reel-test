@@ -1,0 +1,880 @@
+{
+  "out": "work\\mcdonalds-v4\\voice.wav",
+  "engine": "voxcpm2-gguf-clone",
+  "model": "D:\\ai-cache\\models\\VoxCPM2-GGUF\\VoxCPM2-BaseLM-Q8_0.gguf",
+  "acoustic": "D:\\ai-cache\\models\\VoxCPM2-GGUF\\VoxCPM2-Acoustic-F16.gguf",
+  "ref_wav": "assets\\voices\\channel_narrator_ref.wav",
+  "ref_text": "Let me tell you what my grandpa told me when I was just six years old. Son, always speak the truth.",
+  "clone_mode": "-r + --prompt-wav continuation",
+  "prompt_wav": "assets\\voices\\channel_narrator_prompt.wav",
+  "prompt_text": "A new generation can reignite the torch of freedom, highlighting the hope, optimism, and welcoming arms America has offered century after century.",
+  "natural_mastering": true,
+  "pronunciation_overrides": {
+    "Sonneborn": "Sonnborn"
+  },
+  "prosody_sculpt": false,
+  "gain_only_mastering": false,
+  "sentences_per_chunk": 2,
+  "chunk_styles": [
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "chunk_seeds": {
+    "1": 43,
+    "2": 43,
+    "3": 43,
+    "4": 43,
+    "5": 42
+  },
+  "seed": 42,
+  "cfg": 1.75,
+  "timesteps": 12,
+  "beats": [
+    "reveal",
+    "reveal",
+    "reveal",
+    "reveal"
+  ],
+  "sample_rate": 48000,
+  "duration_sec": 68.5614,
+  "remotion_frames_30fps": 2057,
+  "lines": [
+    {
+      "index": 1,
+      "text": "McDonald's 46.1% operating margin comes from the 95% of restaurants it doesn't operate.",
+      "start": 0.0,
+      "duration": 6.62,
+      "end": 6.62,
+      "gap_after": 0.1,
+      "words": [
+        {
+          "word": "McDonald's",
+          "start": 0.0,
+          "end": 0.46,
+          "frame": 0
+        },
+        {
+          "word": "46.1%",
+          "start": 0.49,
+          "end": 1.85,
+          "frame": 15
+        },
+        {
+          "word": "operating",
+          "start": 1.88,
+          "end": 2.34,
+          "frame": 56
+        },
+        {
+          "word": "margin",
+          "start": 2.44,
+          "end": 2.82,
+          "frame": 73
+        },
+        {
+          "word": "comes",
+          "start": 2.82,
+          "end": 3.22,
+          "frame": 85
+        },
+        {
+          "word": "from",
+          "start": 3.22,
+          "end": 3.46,
+          "frame": 97
+        },
+        {
+          "word": "the",
+          "start": 3.46,
+          "end": 3.58,
+          "frame": 104
+        },
+        {
+          "word": "95%",
+          "start": 3.58,
+          "end": 4.62,
+          "frame": 107
+        },
+        {
+          "word": "of",
+          "start": 4.62,
+          "end": 4.74,
+          "frame": 139
+        },
+        {
+          "word": "restaurants",
+          "start": 4.74,
+          "end": 5.02,
+          "frame": 142
+        },
+        {
+          "word": "it",
+          "start": 5.02,
+          "end": 5.72,
+          "frame": 151
+        },
+        {
+          "word": "doesn't",
+          "start": 5.72,
+          "end": 6.1,
+          "frame": 172
+        },
+        {
+          "word": "operate.",
+          "start": 6.1,
+          "end": 6.62,
+          "frame": 183
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Systemwide sales hit $139.4 billion across 45,356 restaurants in 2025, but revenue was $26.9 billion.",
+      "start": 6.72,
+      "duration": 11.92,
+      "end": 18.64,
+      "gap_after": 0.3311,
+      "words": [
+        {
+          "word": "Systemwide",
+          "start": 6.72,
+          "end": 7.14,
+          "frame": 202
+        },
+        {
+          "word": "sales",
+          "start": 7.14,
+          "end": 7.4,
+          "frame": 214
+        },
+        {
+          "word": "hit",
+          "start": 7.46,
+          "end": 7.82,
+          "frame": 224
+        },
+        {
+          "word": "$139.4",
+          "start": 7.82,
+          "end": 9.66,
+          "frame": 235
+        },
+        {
+          "word": "billion",
+          "start": 9.66,
+          "end": 10.12,
+          "frame": 290
+        },
+        {
+          "word": "across",
+          "start": 10.12,
+          "end": 11.06,
+          "frame": 304
+        },
+        {
+          "word": "45,356",
+          "start": 11.06,
+          "end": 12.5,
+          "frame": 332
+        },
+        {
+          "word": "restaurants",
+          "start": 12.5,
+          "end": 13.74,
+          "frame": 375
+        },
+        {
+          "word": "in",
+          "start": 13.76,
+          "end": 14.18,
+          "frame": 413
+        },
+        {
+          "word": "2025,",
+          "start": 14.18,
+          "end": 14.6,
+          "frame": 425
+        },
+        {
+          "word": "but",
+          "start": 14.65,
+          "end": 15.75,
+          "frame": 440
+        },
+        {
+          "word": "revenue",
+          "start": 15.75,
+          "end": 15.95,
+          "frame": 472
+        },
+        {
+          "word": "was",
+          "start": 15.96,
+          "end": 16.42,
+          "frame": 479
+        },
+        {
+          "word": "$26.9",
+          "start": 16.42,
+          "end": 17.68,
+          "frame": 493
+        },
+        {
+          "word": "billion.",
+          "start": 17.68,
+          "end": 18.64,
+          "frame": 530
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Franchised sales hit $129.7 billion, but McDonald's books only the rent and royalties on sales like yours.",
+      "start": 18.9711,
+      "duration": 8.35,
+      "end": 27.3211,
+      "gap_after": 0.17,
+      "words": [
+        {
+          "word": "Franchised",
+          "start": 18.9711,
+          "end": 19.3911,
+          "frame": 569
+        },
+        {
+          "word": "sales",
+          "start": 19.3911,
+          "end": 19.7311,
+          "frame": 582
+        },
+        {
+          "word": "hit",
+          "start": 19.7411,
+          "end": 20.1011,
+          "frame": 592
+        },
+        {
+          "word": "$129.7",
+          "start": 20.2211,
+          "end": 22.2211,
+          "frame": 607
+        },
+        {
+          "word": "billion,",
+          "start": 22.2211,
+          "end": 23.2711,
+          "frame": 667
+        },
+        {
+          "word": "but",
+          "start": 23.6111,
+          "end": 23.6511,
+          "frame": 708
+        },
+        {
+          "word": "McDonald's",
+          "start": 23.6511,
+          "end": 24.3311,
+          "frame": 710
+        },
+        {
+          "word": "books",
+          "start": 24.4311,
+          "end": 24.5911,
+          "frame": 733
+        },
+        {
+          "word": "only",
+          "start": 24.6011,
+          "end": 24.9211,
+          "frame": 738
+        },
+        {
+          "word": "the",
+          "start": 24.9211,
+          "end": 25.0811,
+          "frame": 748
+        },
+        {
+          "word": "rent",
+          "start": 25.0811,
+          "end": 25.3011,
+          "frame": 752
+        },
+        {
+          "word": "and",
+          "start": 25.3011,
+          "end": 25.5011,
+          "frame": 759
+        },
+        {
+          "word": "royalties",
+          "start": 25.5011,
+          "end": 25.7611,
+          "frame": 765
+        },
+        {
+          "word": "on",
+          "start": 25.7611,
+          "end": 26.2011,
+          "frame": 773
+        },
+        {
+          "word": "sales",
+          "start": 26.2011,
+          "end": 26.4211,
+          "frame": 786
+        },
+        {
+          "word": "like",
+          "start": 26.4211,
+          "end": 26.7411,
+          "frame": 793
+        },
+        {
+          "word": "yours.",
+          "start": 26.7411,
+          "end": 27.3211,
+          "frame": 802
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Those fees brought in $16.55 billion of revenue and $13.93 billion of margin.",
+      "start": 27.4911,
+      "duration": 7.27,
+      "end": 34.7611,
+      "gap_after": 0.3076,
+      "words": [
+        {
+          "word": "Those",
+          "start": 27.4911,
+          "end": 27.6311,
+          "frame": 825
+        },
+        {
+          "word": "fees",
+          "start": 27.6611,
+          "end": 27.9411,
+          "frame": 830
+        },
+        {
+          "word": "brought",
+          "start": 27.9411,
+          "end": 28.2611,
+          "frame": 838
+        },
+        {
+          "word": "in",
+          "start": 28.2611,
+          "end": 28.4611,
+          "frame": 848
+        },
+        {
+          "word": "$16.55",
+          "start": 28.5211,
+          "end": 30.0011,
+          "frame": 856
+        },
+        {
+          "word": "billion",
+          "start": 30.0011,
+          "end": 30.3411,
+          "frame": 900
+        },
+        {
+          "word": "of",
+          "start": 30.3411,
+          "end": 30.9011,
+          "frame": 910
+        },
+        {
+          "word": "revenue",
+          "start": 30.9011,
+          "end": 31.1011,
+          "frame": 927
+        },
+        {
+          "word": "and",
+          "start": 31.1011,
+          "end": 31.9211,
+          "frame": 933
+        },
+        {
+          "word": "$13.93",
+          "start": 31.9211,
+          "end": 33.0611,
+          "frame": 958
+        },
+        {
+          "word": "billion",
+          "start": 33.0611,
+          "end": 33.7011,
+          "frame": 992
+        },
+        {
+          "word": "of",
+          "start": 33.7011,
+          "end": 34.2211,
+          "frame": 1011
+        },
+        {
+          "word": "margin.",
+          "start": 34.2211,
+          "end": 34.7611,
+          "frame": 1027
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Company-owned restaurants booked $9.69 billion and earned $1.42 billion in margin.",
+      "start": 35.0687,
+      "duration": 7.38,
+      "end": 42.4487,
+      "gap_after": 0.0,
+      "words": [
+        {
+          "word": "Company-owned",
+          "start": 35.0687,
+          "end": 35.6487,
+          "frame": 1052
+        },
+        {
+          "word": "restaurants",
+          "start": 35.6487,
+          "end": 36.1887,
+          "frame": 1069
+        },
+        {
+          "word": "booked",
+          "start": 36.1887,
+          "end": 36.5487,
+          "frame": 1086
+        },
+        {
+          "word": "$9.69",
+          "start": 36.5487,
+          "end": 37.7087,
+          "frame": 1096
+        },
+        {
+          "word": "billion",
+          "start": 37.7087,
+          "end": 38.3287,
+          "frame": 1131
+        },
+        {
+          "word": "and",
+          "start": 38.3287,
+          "end": 39.1687,
+          "frame": 1150
+        },
+        {
+          "word": "earned",
+          "start": 39.1687,
+          "end": 39.3887,
+          "frame": 1175
+        },
+        {
+          "word": "$1.42",
+          "start": 39.4687,
+          "end": 40.4287,
+          "frame": 1184
+        },
+        {
+          "word": "billion",
+          "start": 40.4287,
+          "end": 40.9887,
+          "frame": 1213
+        },
+        {
+          "word": "in",
+          "start": 40.9887,
+          "end": 41.7287,
+          "frame": 1230
+        },
+        {
+          "word": "margin.",
+          "start": 41.7287,
+          "end": 42.4487,
+          "frame": 1252
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "About 90% of restaurant margin dollars come from the franchised side.",
+      "start": 42.4487,
+      "duration": 4.18,
+      "end": 46.6287,
+      "gap_after": 0.3388,
+      "words": [
+        {
+          "word": "About",
+          "start": 42.4487,
+          "end": 42.5287,
+          "frame": 1273
+        },
+        {
+          "word": "90%",
+          "start": 42.5287,
+          "end": 43.4487,
+          "frame": 1276
+        },
+        {
+          "word": "of",
+          "start": 43.4487,
+          "end": 43.6887,
+          "frame": 1303
+        },
+        {
+          "word": "restaurant",
+          "start": 43.6887,
+          "end": 43.9087,
+          "frame": 1311
+        },
+        {
+          "word": "margin",
+          "start": 43.9087,
+          "end": 44.3687,
+          "frame": 1317
+        },
+        {
+          "word": "dollars",
+          "start": 44.3687,
+          "end": 44.9687,
+          "frame": 1331
+        },
+        {
+          "word": "come",
+          "start": 44.9687,
+          "end": 45.2487,
+          "frame": 1349
+        },
+        {
+          "word": "from",
+          "start": 45.2487,
+          "end": 45.4887,
+          "frame": 1357
+        },
+        {
+          "word": "the",
+          "start": 45.4887,
+          "end": 45.6287,
+          "frame": 1365
+        },
+        {
+          "word": "franchised",
+          "start": 45.6287,
+          "end": 46.2487,
+          "frame": 1369
+        },
+        {
+          "word": "side.",
+          "start": 46.2487,
+          "end": 46.6287,
+          "frame": 1387
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Add $647 million of other revenue, subtract occupancy, overhead, and other costs, and operating income hits $12.4 billion.",
+      "start": 46.9675,
+      "duration": 10.54,
+      "end": 57.5075,
+      "gap_after": 0.18,
+      "words": [
+        {
+          "word": "Add",
+          "start": 46.9675,
+          "end": 47.0875,
+          "frame": 1409
+        },
+        {
+          "word": "$647",
+          "start": 47.1275,
+          "end": 47.5275,
+          "frame": 1414
+        },
+        {
+          "word": "million",
+          "start": 47.5275,
+          "end": 48.9075,
+          "frame": 1426
+        },
+        {
+          "word": "of",
+          "start": 48.9075,
+          "end": 49.5075,
+          "frame": 1467
+        },
+        {
+          "word": "other",
+          "start": 49.5875,
+          "end": 49.8475,
+          "frame": 1488
+        },
+        {
+          "word": "revenue,",
+          "start": 49.8475,
+          "end": 50.7275,
+          "frame": 1495
+        },
+        {
+          "word": "subtract",
+          "start": 50.7275,
+          "end": 50.9475,
+          "frame": 1522
+        },
+        {
+          "word": "occupancy,",
+          "start": 50.9475,
+          "end": 51.4675,
+          "frame": 1528
+        },
+        {
+          "word": "overhead,",
+          "start": 51.4675,
+          "end": 52.5875,
+          "frame": 1544
+        },
+        {
+          "word": "and",
+          "start": 52.5875,
+          "end": 52.6675,
+          "frame": 1578
+        },
+        {
+          "word": "other",
+          "start": 52.6675,
+          "end": 52.9075,
+          "frame": 1580
+        },
+        {
+          "word": "costs,",
+          "start": 52.9075,
+          "end": 53.5075,
+          "frame": 1587
+        },
+        {
+          "word": "and",
+          "start": 53.7075,
+          "end": 53.7675,
+          "frame": 1611
+        },
+        {
+          "word": "operating",
+          "start": 53.7675,
+          "end": 54.2075,
+          "frame": 1613
+        },
+        {
+          "word": "income",
+          "start": 54.3275,
+          "end": 54.8475,
+          "frame": 1630
+        },
+        {
+          "word": "hits",
+          "start": 54.8475,
+          "end": 55.1475,
+          "frame": 1645
+        },
+        {
+          "word": "$12.4",
+          "start": 55.1475,
+          "end": 56.2875,
+          "frame": 1654
+        },
+        {
+          "word": "billion.",
+          "start": 56.2875,
+          "end": 57.5075,
+          "frame": 1689
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "That's your 46.1% operating margin.",
+      "start": 57.6875,
+      "duration": 3.26,
+      "end": 60.9475,
+      "gap_after": 0.4699,
+      "words": [
+        {
+          "word": "That's",
+          "start": 57.6875,
+          "end": 57.9075,
+          "frame": 1731
+        },
+        {
+          "word": "your",
+          "start": 57.9075,
+          "end": 58.0075,
+          "frame": 1737
+        },
+        {
+          "word": "46.1%",
+          "start": 58.0075,
+          "end": 59.8075,
+          "frame": 1740
+        },
+        {
+          "word": "operating",
+          "start": 59.8075,
+          "end": 60.3275,
+          "frame": 1794
+        },
+        {
+          "word": "margin.",
+          "start": 60.3275,
+          "end": 60.9475,
+          "frame": 1810
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "Your burger payment feeds the sales base behind those fees.",
+      "start": 61.4174,
+      "duration": 3.59,
+      "end": 65.0074,
+      "gap_after": 0.2,
+      "words": [
+        {
+          "word": "Your",
+          "start": 61.4174,
+          "end": 61.5974,
+          "frame": 1843
+        },
+        {
+          "word": "burger",
+          "start": 61.7274,
+          "end": 62.0474,
+          "frame": 1852
+        },
+        {
+          "word": "payment",
+          "start": 62.0474,
+          "end": 62.5274,
+          "frame": 1861
+        },
+        {
+          "word": "feeds",
+          "start": 62.5274,
+          "end": 62.8674,
+          "frame": 1876
+        },
+        {
+          "word": "the",
+          "start": 62.8674,
+          "end": 63.1674,
+          "frame": 1886
+        },
+        {
+          "word": "sales",
+          "start": 63.1674,
+          "end": 63.4074,
+          "frame": 1895
+        },
+        {
+          "word": "base",
+          "start": 63.4074,
+          "end": 63.7874,
+          "frame": 1902
+        },
+        {
+          "word": "behind",
+          "start": 63.7874,
+          "end": 64.1274,
+          "frame": 1914
+        },
+        {
+          "word": "those",
+          "start": 64.1274,
+          "end": 64.3874,
+          "frame": 1924
+        },
+        {
+          "word": "fees.",
+          "start": 64.3874,
+          "end": 65.0074,
+          "frame": 1932
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "Save this before someone calls McDonald's a burger business.",
+      "start": 65.2074,
+      "duration": 3.36,
+      "end": 68.5674,
+      "gap_after": 0.0,
+      "words": [
+        {
+          "word": "Save",
+          "start": 65.2074,
+          "end": 65.3474,
+          "frame": 1956
+        },
+        {
+          "word": "this",
+          "start": 65.3474,
+          "end": 65.5474,
+          "frame": 1960
+        },
+        {
+          "word": "before",
+          "start": 65.5974,
+          "end": 65.8174,
+          "frame": 1968
+        },
+        {
+          "word": "someone",
+          "start": 65.8174,
+          "end": 66.2174,
+          "frame": 1975
+        },
+        {
+          "word": "calls",
+          "start": 66.2174,
+          "end": 66.6174,
+          "frame": 1987
+        },
+        {
+          "word": "McDonald's",
+          "start": 66.6574,
+          "end": 67.3974,
+          "frame": 2000
+        },
+        {
+          "word": "a",
+          "start": 67.3974,
+          "end": 67.5174,
+          "frame": 2022
+        },
+        {
+          "word": "burger",
+          "start": 67.5174,
+          "end": 67.8174,
+          "frame": 2026
+        },
+        {
+          "word": "business.",
+          "start": 67.8174,
+          "end": 68.5674,
+          "frame": 2035
+        }
+      ]
+    }
+  ],
+  "word_count": 122,
+  "alignment_method": "stable_ts forced alignment (faster-whisper base.en, cpu/int8, exact Kokoro text, suppress_silence)"
+}
