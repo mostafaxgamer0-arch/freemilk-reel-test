@@ -7,8 +7,8 @@ export const atFrame = (sec: number) => Math.round(sec * FPS);
 
 export type SubBeat = { atSec: number; word: string; action: string; carryMotion: boolean; event?: string };
 export type Beat = {
-  id: string; stage: "studio" | "data"; startSec: number; endSec: number; startFrame: number; endFrame: number;
-  eyebrow: string; headline: string; cameraPreset: string; sceneState: string; hero: string;
+  id: string; stage: "studio" | "data" | "studio_glass"; startSec: number; endSec: number; startFrame: number; endFrame: number;
+  eyebrow: string; headline: string; citation?: string; cameraPreset: string; sceneState: string; hero: string;
   camera: { fromPos: number[]; toPos: number[]; lookAt: number[]; fov: number; roll?: number };
   roll?: { start: number; end: number; anchor: string };
   flapLabels?: string[];

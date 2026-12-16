@@ -4,7 +4,7 @@ import { hash, lerp, seg, spring } from "../../../engine";
 import { atFrame, contact, type Beat } from "./beats";
 import { BurgerClamshell, GriddlePress, MiniRestaurant, PosTerminal, RestaurantModule } from "./Heroes";
 import { AssayLotMatrix, AssayPodiums, AssaySplitFlap, PlateLabel } from "./DataSetpieces";
-import { Billet, Seat, brass, emerald, enamel, iron, land, metal, move, rail, slide } from "./parts";
+import { Billet, Seat, brass, emerald, enamel, glass, iron, land, metal, move, rail, slide } from "./parts";
 
 const Conveyor: FC<{ frame: number; gate?: boolean }> = ({ frame, gate }) => (
   <group position={[0,-0.415,-0.035]}>

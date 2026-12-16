@@ -1,6 +1,5 @@
 import { useMemo, type FC } from "react";
-import * as THREE from "three";
-import { makeLabelTexture, seg } from "../../../engine";
+import { lerp, makeLabelTexture, seg } from "../../../engine";
 import { atFrame, contact, palette as p, type Beat } from "./beats";
 import { Billet, Seat, brass, emerald, enamel, iron, metal, rail, makeBillet, move, slide, land, type V3 } from "./parts";
 
