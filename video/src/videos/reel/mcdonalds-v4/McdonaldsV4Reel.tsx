@@ -30,7 +30,8 @@ export const McdonaldsV4Reel: FC<{ debugView?: "full" | "hero" | "macro"; turnta
   const beat = beatAt(frame);
   const finalCard = frame >= atFrame(68.8);
   const compact = beat.headline.length > 16;
-  const citation = beat.citation && /[$%]/.test(beat.headline) && beat.id !== "b09" && beat.id !== "b15";
+  const cite = beat.citation;
+  const citation = cite && /[$%]/.test(beat.headline) && beat.id !== "b09" && beat.id !== "b15" ? cite : null;
   return (
     <AbsoluteFill style={{ backgroundColor: palette.ceramic }}>
       <ThreeCanvas width={1080} height={1920} shadows>
@@ -46,7 +47,7 @@ export const McdonaldsV4Reel: FC<{ debugView?: "full" | "hero" | "macro"; turnta
       </div>
       {citation ? (
         <div style={{ position: "absolute", top: 1404, left: 60, right: 60 }}>
-          <SourceCitation text={beat.citation.toUpperCase()} atFrame={beat.startFrame + 8} backing />
+          <SourceCitation text={citation.toUpperCase()} atFrame={beat.startFrame + 8} backing />
         </div>
       ) : null}
       {finalCard ? <EndLockup title={CARD_TITLE} /> : null}
