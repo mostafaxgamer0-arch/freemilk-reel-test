@@ -1,0 +1,205 @@
+{
+  "title": "McDonald's: The Two Engines Behind 46.1%",
+  "slug": "mcdonalds-v4",
+  "thesis": "Systemwide sales are not booked revenue; franchise fees and company-operated sales have different economics.",
+  "visualWorld": "Commercial Test Kitchen Meets Precision Assay Bench",
+  "runningDevice": "Four-stage cumulative assay bar with active pip and completed brass pips",
+  "endingCta": "Save this before someone calls McDonald's a burger business.",
+  "caption_mode": "editorial_supers",
+  "validationProfile": "locked-70s-v4",
+  "sfxProfile": "authored-v4",
+  "sfxDesign": [
+    ["b01.air","whoosh_soft",0.06],["b01.snap","stamp_lock",0],
+    ["b02.lift","whoosh_tight",0],["b02.rail","stamp_lock",-0.27],
+    ["b03.roll","ticker_click",0.14],["b03.roll","ticker_click",0.78],["b03.roll","ticker_click",1.56],["b03.chime","chime_data",-0.06],
+    ["b04.land","thud_architectural",0],["b04.ripple","stamp_lock",0],
+    ["b05.slice","whoosh_tight",0.55],["b05.book","thud_architectural",0],
+    ["b06.rollers","whoosh_soft",0.1289],
+    ["b07.tap","chime_data",0],["b07.gate","stamp_lock",0],
+    ["b08.roll","ticker_click",0.2589],["b08.roll","ticker_click",0.9289],["b08.roll","ticker_click",1.6189],["b08.ingot","chime_data",0],
+    ["b09.proof","paper_flip",0],["b09.shave","riser_subtle",0],
+    ["b10.ratchet","stamp_lock",0],
+    ["b11.slam","thud_architectural",0],["b11.release","whoosh_soft",0],
+    ["b12.divider","chime_data",0],["b12.matrix","stamp_lock",0],
+    ["b13.cap","chime_data",0],["b13.spring","riser_subtle",0],
+    ["b14.shear","whoosh_tight",0],["b14.tray","whoosh_soft",0.42],
+    ["b15.proof","chime_data",0],["b15.ingot","thud_architectural",0],
+    ["b16.clamp","stamp_lock",0],["b16.bass","thud_architectural",0],
+    ["b17.pack","paper_flip",0],["b17.tap","chime_data",0],["b17.glide","whoosh_soft",0],
+    ["b18.tray","whoosh_tight",0],["b18.lock","thud_architectural",0],["b18.resolve","riser_subtle",0]
+  ],
+  "timelineEndSec": 70.0,
+  "motionLanguage": {
+    "toneAxis": "Dry, bright precision mechanics",
+    "enterEase": "cubic-bezier(0.22,1,0.36,1)",
+    "exitEase": "linear camera carry into onset cut",
+    "springConfig": {"stiffness": 190, "damping": 27, "mass": 1, "note": "Restrained contact settle"},
+    "baseUnitMs": 120, "staggerMs": 65, "holdMinSec": 0.35,
+    "transitionFamily": ["straight cut", "duration-preserving mechanical match"],
+    "restraintList": ["no shake, blurred type or bottom karaoke", "one focal mechanism", "projected geometry stays inside the centre lane"]
+  },
+  "safeZoneBands": {"motifY": "y=180..255", "headlineY": "y=280..560", "focal3DY": "y=570..1350", "citationY": "y=1400..1500"},
+  "shots": [
+    {"id":"b01","act":"FOOTPRINT","startSec":0,"endSec":3.58,"stage":"studio","accent":"#D99B16","eyebrow":"OPERATING MARGIN","kicker":"OPERATING MARGIN","headline":"46.1% MARGIN","anchorPhrase":"McDonald's 46.1% operating margin","voLines":["McDonald's 46.1% operating margin comes from the"],"motifState":0,"citation":"McDonald's FY2025 Form 10-K","cameraPreset":"low_hood_arc","sceneState":"opening_griddle","cameraMove":"Low push with left arc and continuous drift","camera":{"fromPos":[0.83,1.29,4.42],"toPos":[0.47,1.21,3.88],"lookAt":[0,0.28,0],"fov":35},"heroSubject":"Griddle press and brass assay caliper","whatMoves":"Caliper opens then locks at the ratio; key crosses the hood","transitionOut":"Straight cut","musicState":"Dry pulse","sfxCues":["steel air slide","caliper snap"],"threeJsObjects":"Chamfered hood, ribbed platen, steel deck, brass slider, warm key and cool rim","layers":{"hero":"Press and caliper assembly","support":"Deck rail and assay marks","texture":"Brushed steel and tile seams"},"revealSec":0.49,"subBeats":[
+      {"atSec":0.49,"word":"46.1%","action":"lock: brass caliper slides home; beam travels across hood","carryMotion":true,"event":"b01.snap"},
+      {"atSec":1.88,"word":"operating","action":"hold: beam drifts while caliper opens over the ratio"},
+      {"atSec":2.44,"word":"margin","action":"sweep: jaws read the enamel trip"},
+      {"atSec":2.82,"word":"comes","action":"draw: follow the sliding brass jaw"},
+      {"atSec":3.22,"word":"from","action":"push: settle on the caliper rail axis"},
+      {"atSec":3.46,"word":"the","action":"sweep: warm key breaks over the hood"}
+    ]},
+    {"id":"b02","act":"FOOTPRINT","startSec":3.58,"endSec":6.72,"stage":"data","accent":"#D99B16","eyebrow":"FRANCHISED FOOTPRINT","kicker":"FRANCHISED FOOTPRINT","headline":"95% UNOPERATED","anchorPhrase":"95% of restaurants it","voLines":["95% of restaurants it doesn't operate."],"motifState":0,"citation":"McDonald's FY2025 Form 10-K","cameraPreset":"assay_crane","sceneState":"franchise_roofs","cameraMove":"Oblique crane up and right yaw with constant travel","camera":{"fromPos":[-2.4,3.3,4.4],"toPos":[-1.8,4.15,4.05],"lookAt":[0,0.16,0],"fov":35},"heroSubject":"Ten by ten restaurant-roof matrix","whatMoves":"Brass roofs lift in a wave onto their stops; five red roofs stay at deck height","transitionOut":"Straight cut","musicState":"Dry pulse","sfxCues":["unlatch","brass stop"],"threeJsObjects":"Instanced roof prisms, moving risers, machined grid plate","layers":{"hero":"LotMatrix3D franchise grid","support":"Brass toll rails","texture":"Calibrated alloy"},"dataArchetype":"LotMatrix3D","lotLabels":["FRANCHISED","COMPANY-RUN"],"revealSec":3.58,"subBeats":[
+      {"atSec":3.58,"word":"95%","action":"rise: brass roofs lift in a wave; rail detent seats","carryMotion":true,"event":"b02.lift"},
+      {"atSec":4.62,"word":"of","action":"hold: outer rail receives the raised group","event":"b02.rail"},
+      {"atSec":4.74,"word":"restaurants","action":"sweep: warm key rakes across the matrix"},
+      {"atSec":5.02,"word":"it","action":"draw: look up through the grid"},
+      {"atSec":5.72,"word":"doesn't","action":"push: isolate the five red roofs"},
+      {"atSec":6.1,"word":"operate.","action":"sweep: camera peels off the gantry"}
+    ]},
+    {"id":"b03","act":"FOOTPRINT","startSec":6.72,"endSec":10.12,"stage":"data","accent":"#D99B16","eyebrow":"SYSTEMWIDE SALES","kicker":"SYSTEMWIDE SALES","headline":"$139.4B TOTAL","anchorPhrase":"Systemwide sales hit $139.4","voLines":["Systemwide sales hit $139.4 billion across"],"motifState":0,"citation":"McDonald's FY2025 Form 10-K","cameraPreset":"wide_tray_track","sceneState":"sales_gantry","cameraMove":"Rightward track over the tray with a mild push","camera":{"fromPos":[-1.22,1.63,5.65],"toPos":[0.68,1.43,5.14],"lookAt":[0,0.47,0],"fov":35},"heroSubject":"Steel split-flap gantry and sales tray","whatMoves":"Mechanical flaps roll while brass tokens cascade into the scale pan","transitionOut":"Straight cut","musicState":"Driving build","sfxCues":["flap roll","landing chime"],"threeJsObjects":"Physical steel display, glass and stacked brass tokens","layers":{"hero":"SplitFlapBoard single figure","support":"Token weigh tray","texture":"Steel fins and glass edge"},"dataArchetype":"SplitFlapBoard","flapLabels":["SYSTEMWIDE SALES $139.4B"],"roll":{"start":7.55,"end":9.5,"anchor":"b03.roll"},"revealSec":7.82,"subBeats":[
+      {"atSec":7.14,"word":"sales","action":"draw: first brass token lands in weigh tray","event":"b03.roll"},
+      {"atSec":7.46,"word":"hit","action":"spin: gantry starts rolling digits","carryMotion":true,"event":"b03.roll"},
+      {"atSec":7.82,"word":"$139.4","action":"spin: digits spin during the spoken number","carryMotion":true},
+      {"atSec":9.6,"word":"(hold)","action":"hold: steady pan follows the live reading to its finish"},
+      {"atSec":9.66,"word":"billion","action":"lock: flaps finish and settle; scale swings","event":"b03.chime"},
+      {"atSec":10.12,"word":"across","action":"sweep: lateral travel toward the fleet carry trip"}
+    ]},
+    {"id":"b04","act":"SALES VS REVENUE","startSec":10.12,"endSec":13.76,"stage":"studio","accent":"#D99B16","eyebrow":"FRANCHISED FOOTPRINT","kicker":"FRANCHISED FOOTPRINT","headline":"45,356 STORES","anchorPhrase":"across 45,356 restaurants in","voLines":["45,356 restaurants in 2025,"],"motifState":1,"citation":"McDonald's FY2025 Form 10-K","cameraPreset":"fleet_high_orbit","sceneState":"restaurant_fleet","cameraMove":"High three-quarter orbit left with steady expansion","camera":{"fromPos":[1.95,3.35,3.9],"toPos":[0.84,3.96,4.49],"lookAt":[0,0.13,0],"fov":35},"heroSubject":"Restaurant module and miniature drive-thru fleet","whatMoves":"Central maquette seats flush; visible rings step outward on the grid","transitionOut":"Straight cut","musicState":"Driving build","sfxCues":["module set-down","ripple click"],"threeJsObjects":"Hero maquette, recessed windows, two radial ranks of miniature modules, tile seams","layers":{"hero":"Restaurant module","support":"Fleet ripple","texture":"Steel, enamel and warm glass"},"revealSec":11.06,"subBeats":[
+      {"atSec":10.12,"word":"across","action":"draw: pan sweeps to the open deck"},
+      {"atSec":11.06,"word":"45,356","action":"hold: first module seats on contact; inner ring waits","event":"b04.land"},
+      {"atSec":12.5,"word":"restaurants","action":"hold: concentric roofs step outward under steady rotation","carryMotion":true,"event":"b04.ripple"},
+      {"atSec":13.76,"word":"in","action":"push: camera draws up toward the franchise sign"}
+    ]},
+    {"id":"b05","act":"SALES VS REVENUE","startSec":13.76,"endSec":18.9711,"stage":"data","accent":"#14533C","eyebrow":"BOOKED REVENUE","kicker":"BOOKED REVENUE","headline":"ONLY $26.9B","anchorPhrase":"in 2025, but revenue","voLines":["but revenue was $26.9 billion."],"motifState":1,"citation":"McDonald's FY2025 Form 10-K","cameraPreset":"scale_pullback","sceneState":"booked_slice","cameraMove":"Dolly back and tilt down on the gate","camera":{"fromPos":[0.14,1.13,4.35],"toPos":[-0.56,1.64,5.53],"lookAt":[0,0.39,0],"fov":35},"heroSubject":"Systemwide and booked-revenue podiums","whatMoves":"Toll blade slices the tall steel column; the short emerald podium seats in view","transitionOut":"Straight cut","musicState":"Silence then half-time","sfxCues":["steel blade","booked weight"],"threeJsObjects":"Two chamfered bars, etched plates and sliding blade","layers":{"hero":"PodiumCompare3D categorical comparison","support":"Gate and calibration scale","texture":"Stainless and anodised emerald"},"dataArchetype":"PodiumCompare3D","podiumLabels":["SYSTEMWIDE","$26.9B"],"revealSec":16.42,"subBeats":[
+      {"atSec":13.76,"word":"in","action":"hold: camera backs away from the balanced bars"},
+      {"atSec":14.18,"word":"2025,","action":"draw: read the twin assay pedestals"},
+      {"atSec":14.65,"word":"but","action":"draw: stainless blade enters the tall column","carryMotion":true,"event":"b05.slice"},
+      {"atSec":15.75,"word":"revenue","action":"hold: blade slices through the untouched width"},
+      {"atSec":15.96,"word":"was","action":"fall: booked podium settles into view"},
+      {"atSec":16.42,"word":"$26.9","action":"lock: emerald block lands; blade retracts below it","event":"b05.book"},
+      {"atSec":17.68,"word":"billion.","action":"hold: camera rises over the new relative height"}
+    ]},
+    {"id":"b06","act":"SALES VS REVENUE","startSec":18.9711,"endSec":22.16,"stage":"studio","accent":"#D99B16","eyebrow":"FRANCHISED SALES","kicker":"FRANCHISED SALES","headline":"$129.7B OUTSIDE VOLUME","anchorPhrase":"Franchised sales hit $129.7","voLines":["Franchised sales hit $129.7 billion,"],"motifState":1,"citation":"McDonald's FY2025 Form 10-K","cameraPreset":"under_glass_track","sceneState":"franchise_conveyor","cameraMove":"Low track under the deck along the brass stream","camera":{"fromPos":[-1.45,0.62,4.82],"toPos":[0.92,0.78,4.53],"lookAt":[0,0.05,0],"fov":35},"heroSubject":"Frosted restaurant counter and under-deck conveyor","whatMoves":"Brass blocks pass under the module on turning steel rollers","transitionOut":"Straight cut","musicState":"Half-time","sfxCues":["roller rush","metal detent"],"threeJsObjects":"Frosted deck, inset glass, cast-iron legs, rollers and brass stock","layers":{"hero":"Under-glass sales stream","support":"Restaurant module","texture":"Frosted glass and alloy rollers"},"revealSec":20.2211,"subBeats":[
+      {"atSec":18.9711,"word":"Franchised","action":"hold: low pan finds the turning rollers","carryMotion":true,"event":"b06.rollers"},
+      {"atSec":19.3911,"word":"sales","action":"sweep: brass blocks enter the lit window"},
+      {"atSec":19.7411,"word":"hit","action":"push: edge of the glass comes forward"},
+      {"atSec":20.2211,"word":"$129.7","action":"lock: detent seats while blocks pass below the glass","carryMotion":true,"event":"b06.detent"},
+      {"atSec":21.85,"word":"(hold)","action":"hold: rollers carry the stock beyond the spoken figure"},
+      {"atSec":22.2211,"word":"billion,","action":"draw: view the blocks leaving the rail"}
+    ]},
+    {"id":"b07","act":"SALES VS REVENUE","startSec":22.16,"endSec":27.4911,"stage":"studio","accent":"#D99B16","eyebrow":"THE FEE FILTER","kicker":"THE FEE FILTER","headline":"RENT & ROYALTIES ONLY","anchorPhrase":"billion, but McDonald's books","voLines":["but McDonald's books only the rent and royalties on sales like yours."],"motifState":1,"citation":"McDonald's FY2025 Form 10-K","cameraPreset":"pos_gate_push","sceneState":"fee_filter","cameraMove":"Tight push with three-degree clockwise roll","camera":{"fromPos":[1.48,1.55,4.5],"toPos":[0.55,1.38,3.92],"lookAt":[0,0.18,0],"fov":35,"roll":3},"heroSubject":"POS terminal, diverter jaw and fee chute","whatMoves":"Card tap opens a narrow fee channel upward while the broad sales flow continues beneath","transitionOut":"Straight cut","musicState":"Half-time","sfxCues":["card tap","brass clack"],"threeJsObjects":"Angled POS and two visibly separate brass channels","layers":{"hero":"POS and moving gate","support":"Lower conveyor","texture":"Dark glass and warm brass"},"revealSec":25.5011,"subBeats":[
+      {"atSec":22.2211,"word":"billion,","action":"draw: high view of the counter and roller table"},
+      {"atSec":23.6111,"word":"but","action":"hold: stepper camera closes on the card reader"},
+      {"atSec":23.6511,"word":"McDonald's","action":"pulse: brass gate contacts counter and settles","event":"b07.tap"},
+      {"atSec":24.4311,"word":"books","action":"hold: gate rises off the stream below"},
+      {"atSec":24.6011,"word":"only","action":"draw: narrow brass channel catches the stream"},
+      {"atSec":24.9211,"word":"the","action":"push: follow the thin line upward"},
+      {"atSec":25.0811,"word":"rent","action":"lock: gate drops into position at the rail","event":"b07.gate"},
+      {"atSec":25.3011,"word":"and","action":"sweep: fee flow remains visible in chute"},
+      {"atSec":25.5011,"word":"royalties","action":"draw: five slots sit in the raised face"},
+      {"atSec":25.7611,"word":"on","action":"push: pull back toward the POS counter"},
+      {"atSec":26.2011,"word":"sales","action":"spin: wide stream keeps moving below"},
+      {"atSec":26.4211,"word":"like","action":"sweep: row of brass blocks crosses frame"},
+      {"atSec":26.7411,"word":"yours.","action":"draw: channel leaves right edge and camera rolls"}
+    ]},
+    {"id":"b08","act":"TWO-ENGINE MIX","startSec":27.4911,"endSec":31.1011,"stage":"data","accent":"#D99B16","eyebrow":"FRANCHISED FEES","kicker":"FRANCHISED FEES","headline":"$16.55B FEE REVENUE","anchorPhrase":"Those fees brought in","voLines":["Those fees brought in $16.55 billion of revenue"],"motifState":2,"citation":"McDonald's FY2025 Form 10-K","cameraPreset":"ingot_rise","sceneState":"fee_gantry","cameraMove":"Steady vertical rise following the stacking ingots","camera":{"fromPos":[0.8,1.24,5.2],"toPos":[0.38,2.31,4.89],"lookAt":[0,0.5,0],"fov":35},"heroSubject":"Single split-flap fee counter and scale pan","whatMoves":"Ingot stack seats and the gantry resolves to the revenue figure","transitionOut":"Straight cut","musicState":"Counter-pulse","sfxCues":["flap roll","ingot clink"],"threeJsObjects":"Beveled gantry and close-stacked ingots","layers":{"hero":"SplitFlapBoard and stack","support":"Assay scale pan","texture":"Brushed steel and brass"},"dataArchetype":"SplitFlapBoard","flapLabels":["FEE REVENUE $16.55B"],"roll":{"start":28.15,"end":29.9,"anchor":"b08.roll"},"revealSec":28.5211,"subBeats":[
+      {"atSec":27.4911,"word":"Those","action":"hold: camera takes the new angle as the guard comes in"},
+      {"atSec":27.6611,"word":"fees","action":"draw: blank flaps align in gantry"},
+      {"atSec":27.9411,"word":"brought","action":"spin: gantry begins rolling digits","carryMotion":true,"event":"b08.roll"},
+      {"atSec":28.2611,"word":"in","action":"spin: weighted stock grows in the pan"},
+      {"atSec":28.5211,"word":"$16.55","action":"spin: digit reels turn over the spoken number","carryMotion":true},
+      {"atSec":30.0011,"word":"billion","action":"hold: reading settles; top ingot seats on pan","event":"b08.ingot"},
+      {"atSec":30.3411,"word":"of","action":"rise: vertical view lifts past the counter"},
+      {"atSec":30.9011,"word":"revenue","action":"draw: final flap comes into view"}
+    ]},
+    {"id":"b09","act":"TWO-ENGINE MIX","startSec":31.1011,"endSec":35.0687,"stage":"data","accent":"#14533C","eyebrow":"FRANCHISED MARGIN","kicker":"FRANCHISED MARGIN","headline":"$13.93B MARGIN","anchorPhrase":"and $13.93 billion of","voLines":["and $13.93 billion of margin."],"motifState":2,"citation":"McDonald's FY2025 Form 10-K","citationMode":"native","cameraPreset":"filing_east_drift","sceneState":"franchised_excerpt","cameraMove":"Slow push with three-degree right drift","camera":{"fromPos":[-0.84,1.67,4.86],"toPos":[-0.54,1.42,4.25],"lookAt":[0,0.27,0],"fov":35},"heroSubject":"Franchised-margin filing and brass skimmer","whatMoves":"Highlight catches the exact filing row; skimmer leaves the emerald margin height","transitionOut":"Straight cut","musicState":"Counter-pulse","sfxCues":["filing lock","brass shave"],"threeJsObjects":"Grounded filing rail, green ingot and brass thin sheet","layers":{"hero":"FilingHighlightCard","support":"Skimmer and margin ingot","texture":"Filing paper and frosted steel"},"dataArchetype":"FilingHighlightCard","revealSec":31.9211,"subBeats":[
+      {"atSec":31.1011,"word":"and","action":"push: camera drifts across the ground rail"},
+      {"atSec":31.9211,"word":"$13.93","action":"lock: proof line glows; hold the skimmer travel","event":"b09.proof"},
+      {"atSec":33.0611,"word":"billion","action":"cut: blade shaves the slice while the camera holds","event":"b09.shave"},
+      {"atSec":33.7011,"word":"of","action":"sweep: line highlights the remaining green block"},
+      {"atSec":34.2211,"word":"margin.","action":"draw: hold both on the proof rail"}
+    ]},
+    {"id":"b10","act":"TWO-ENGINE MIX","startSec":35.0687,"endSec":39.4687,"stage":"studio","accent":"#C92A2A","eyebrow":"COMPANY-OWNED","kicker":"COMPANY-OWNED","headline":"$9.69B STORE SALES","anchorPhrase":"Company-owned restaurants booked $9.69","voLines":["Company-owned restaurants booked $9.69 billion"],"motifState":2,"citation":"McDonald's FY2025 Form 10-K","cameraPreset":"press_low_setup","sceneState":"griddle_hover","cameraMove":"Low press push-in and slight tilt upward","camera":{"fromPos":[-1.29,0.86,4.55],"toPos":[-0.81,1.13,3.87],"lookAt":[0,0.56,0],"fov":35},"heroSubject":"Griddle press above company sales stock","whatMoves":"Iron press descends on guide rods and ratchets at hover; red stock sits on the bed","transitionOut":"Straight cut","musicState":"Counter-pulse","sfxCues":["iron slide","ratchet"],"threeJsObjects":"Chamfered press hood, ribbed platen and solid red stock","layers":{"hero":"Griddle press","support":"Sales stock and keyed supports","texture":"Enamel and cast iron"},"revealSec":36.5487,"subBeats":[
+      {"atSec":35.0687,"word":"Company-owned","action":"hold: view rises from the cold iron deck"},
+      {"atSec":35.6487,"word":"restaurants","action":"draw: support rods come into view"},
+      {"atSec":36.1887,"word":"booked","action":"push: press starts its slow descent"},
+      {"atSec":36.5487,"word":"$9.69","action":"lock: ratchet seats; view drops to the hood ribs","event":"b10.ratchet"},
+      {"atSec":37.7087,"word":"billion","action":"hold: supports carry the weight under the bed"},
+      {"atSec":38.3287,"word":"and","action":"draw: the red stock sits clear below"},
+      {"atSec":39.1687,"word":"earned","action":"hold: press rises slowly off the stock; pan levels"}
+    ]},
+    {"id":"b11","act":"TWO-ENGINE MIX","startSec":39.4687,"endSec":42.4487,"stage":"data","accent":"#14533C","eyebrow":"COMPANY-OWNED MARGIN","kicker":"COMPANY-OWNED MARGIN","headline":"ONLY $1.42B MARGIN","anchorPhrase":"$1.42 billion in margin.","voLines":["and earned $1.42 billion in margin."],"motifState":2,"citation":"McDonald's FY2025 Form 10-K","cameraPreset":"hydraulic_recoil","sceneState":"margin_compression","cameraMove":"Push with restrained contact recoil and right orbit","camera":{"fromPos":[-0.92,1.47,5.15],"toPos":[0.49,1.48,4.62],"lookAt":[0,0.49,0],"fov":35},"heroSubject":"Hydraulic podiums and compression platen","whatMoves":"Platen compresses emerald stock to 14.7% height and ejects red cost shavings along the tray","transitionOut":"Straight cut","musicState":"Counter-pulse","sfxCues":["hydraulic slam","release hiss"],"threeJsObjects":"Dual category podiums, guided platen, red shavings, front labels","layers":{"hero":"PodiumCompare3D compression comparison","support":"Cast-iron guides and collection lip","texture":"Enamel, iron and anodised green"},"dataArchetype":"PodiumCompare3D","podiumLabels":["STORE SALES","$1.42B"],"revealSec":39.4687,"subBeats":[
+      {"atSec":39.4687,"word":"$1.42","action":"lock: press slams and compresses the green stock","event":"b11.slam"},
+      {"atSec":40.4287,"word":"billion","action":"hold: platen lifts after release; camera settles","event":"b11.release"},
+      {"atSec":40.9887,"word":"in","action":"draw: watch the red strips leave the platen"},
+      {"atSec":41.7287,"word":"margin.","action":"sweep: civil view tracks both settled podiums"}
+    ]},
+    {"id":"b12","act":"OPERATING MARGIN","startSec":42.4487,"endSec":46.9675,"stage":"data","accent":"#14533C","eyebrow":"MARGIN DOLLAR MIX","kicker":"MARGIN DOLLAR MIX","headline":"~90% FROM FRANCHISES","anchorPhrase":"About 90% of restaurant","voLines":["About 90% of restaurant margin dollars come from the franchised side."],"motifState":3,"citation":"McDonald's FY2025 Form 10-K","cameraPreset":"diagonal_margin_grid","sceneState":"margin_grid","cameraMove":"Three-quarter diagonal glide along the brass boundary","camera":{"fromPos":[2.34,3.97,4.2],"toPos":[0.58,3.06,4.78],"lookAt":[0,0.2,0],"fov":35},"heroSubject":"Ten by ten emerald and red margin matrix","whatMoves":"Ninety emerald blocks rise in a wave behind a brass divider; the right column stays short and red","transitionOut":"Straight cut","musicState":"Harmonic lift","sfxCues":["divider contact","matrix lock"],"threeJsObjects":"One hundred instanced ingots and a brass end stop","layers":{"hero":"LotMatrix3D margin mix","support":"Brass boundary","texture":"Anodised ingots and machined deck"},"dataArchetype":"LotMatrix3D","lotLabels":["FRANCHISED","COMPANY-RUN"],"revealSec":42.5287,"subBeats":[
+      {"atSec":42.5287,"word":"90%","action":"lock: divider enters; tilted slabs move as a wave","event":"b12.divider"},
+      {"atSec":43.4487,"word":"of","action":"hold: last slab seats; camera settles over the board","event":"b12.matrix"},
+      {"atSec":43.6887,"word":"restaurant","action":"push: small drift focuses the emerald area"},
+      {"atSec":43.9087,"word":"margin","action":"sweep: steady onward move over the grid"},
+      {"atSec":44.3687,"word":"dollars","action":"draw: follow the field from the other side"},
+      {"atSec":44.9687,"word":"come","action":"push: right edge of the brass divider enters frame"},
+      {"atSec":45.2487,"word":"from","action":"sweep: hold the last ten-block red strip"},
+      {"atSec":45.4887,"word":"the","action":"draw: camera rises past the divider"},
+      {"atSec":45.6287,"word":"franchised","action":"push: settle on the green field"},
+      {"atSec":46.2487,"word":"side.","action":"sweep: read the surface and pull back"}
+    ]},
+    {"id":"b13","act":"OPERATING MARGIN","startSec":46.9675,"endSec":50.7275,"stage":"studio","accent":"#D99B16","eyebrow":"OTHER REVENUE","kicker":"OTHER REVENUE","headline":"+$647M ADDED","anchorPhrase":"Add $647 million of other","voLines":["Add $647 million of other revenue,"],"motifState":3,"citation":"McDonald's FY2025 Form 10-K","cameraPreset":"side_cap_track","sceneState":"other_revenue_cap","cameraMove":"Close leftward track with slight lift","camera":{"fromPos":[1.18,1.12,4.05],"toPos":[-0.54,1.55,3.92],"lookAt":[0,0.49,0],"fov":35},"heroSubject":"Emerald restaurant-margin core and auxiliary cap","whatMoves":"Brass cap drops flush and springs on its scale without penetrating the stack","transitionOut":"Straight cut","musicState":"Accounting drive","sfxCues":["cap seat","scale settle"],"threeJsObjects":"Chamfered core, cap and precision scale base","layers":{"hero":"Auxiliary cap","support":"Margin core and scale","texture":"Steel, brass and green alloy"},"revealSec":47.1275,"subBeats":[
+      {"atSec":46.9675,"word":"Add","action":"draw: front view of the green margin core on its deck"},
+      {"atSec":47.1275,"word":"$647","action":"lock: brass cap drops flush against the green block","event":"b13.cap"},
+      {"atSec":47.5275,"word":"million","action":"pulse: top scale springs under the load","event":"b13.spring"},
+      {"atSec":48.9075,"word":"of","action":"hold: lateral pan travels along the deck"},
+      {"atSec":49.5875,"word":"other","action":"sweep: cap sits fully on the rail"},
+      {"atSec":49.8475,"word":"revenue,","action":"draw: camera passes the cap edge"}
+    ]},
+    {"id":"b14","act":"OPERATING MARGIN","startSec":50.7275,"endSec":53.7075,"stage":"studio","accent":"#C92A2A","eyebrow":"COST BRIDGE","kicker":"COST BRIDGE","headline":"LESS OCCUPANCY & OVERHEAD","anchorPhrase":"subtract occupancy, overhead, and other","voLines":["subtract occupancy, overhead, and other costs,"],"motifState":3,"citation":"McDonald's FY2025 Form 10-K","cameraPreset":"shear_pan","sceneState":"cost_shear","cameraMove":"Push and horizontal pan following the severed sleeves","camera":{"fromPos":[-0.79,1.97,4.75],"toPos":[0.7,1.59,4.19],"lookAt":[0,0.41,0],"fov":35},"heroSubject":"Dual shear blades and red cost sleeves","whatMoves":"Blades draw two red sleeves to the collection tray; emerald core stays anchored","transitionOut":"Straight cut","musicState":"Accounting drive","sfxCues":["twin shear","tray sweep"],"threeJsObjects":"Fixed core, red occupancy and overhead pads, steel shear guides","layers":{"hero":"Twin shear assembly","support":"Side collection tray","texture":"Brushed blade edges and enamel"},"revealSec":50.9475,"subBeats":[
+      {"atSec":50.7275,"word":"subtract","action":"hold: low camera enters the machinery"},
+      {"atSec":50.9475,"word":"occupancy,","action":"cut: blade takes the red block to the tray","event":"b14.shear"},
+      {"atSec":51.4675,"word":"overhead,","action":"cut: the second sleeve clears the center","carryMotion":true,"event":"b14.tray"},
+      {"atSec":52.5875,"word":"and","action":"hold: lateral travel puts the core between the rails"},
+      {"atSec":52.6675,"word":"other","action":"sweep: camera eases off the iron guides"},
+      {"atSec":52.9075,"word":"costs,","action":"draw: finish before the blades"}
+    ]},
+    {"id":"b15","act":"OPERATING MARGIN","startSec":53.7075,"endSec":57.6875,"stage":"data","accent":"#14533C","eyebrow":"OPERATING INCOME","kicker":"OPERATING INCOME","headline":"$12.4B OPERATING INCOME","anchorPhrase":"and operating income hits $12.4","voLines":["and operating income hits $12.4 billion."],"motifState":3,"citation":"McDonald's FY2025 Form 10-K","citationMode":"native","cameraPreset":"filing_west_arc","sceneState":"operating_income_excerpt","cameraMove":"Slow push and left arc into the completed ink line","camera":{"fromPos":[1.26,1.85,4.89],"toPos":[0.55,1.59,4.26],"lookAt":[0,0.29,0],"fov":35},"heroSubject":"Operating-income filing and finished emerald ingot","whatMoves":"Filing line resolves beside the operating-income ingot; ingot slides to its stop","transitionOut":"Straight cut","musicState":"Accounting drive","sfxCues":["filing highlight","ingot lock"],"threeJsObjects":"Stainless assay frame, green stock, mounted filing sheet","layers":{"hero":"FilingHighlightCard","support":"Beveled income ingot","texture":"Filing surface and fine-grained steel"},"dataArchetype":"FilingHighlightCard","revealSec":55.1475,"subBeats":[
+      {"atSec":53.7075,"word":"and","action":"hold: low framing starts on the steel proof frame"},
+      {"atSec":53.7675,"word":"operating","action":"draw: proof sheet resolves from darkness"},
+      {"atSec":54.3275,"word":"income","action":"push: view tracks to the dark green block"},
+      {"atSec":54.8475,"word":"hits","action":"fall: the block slides toward its stop"},
+      {"atSec":55.1475,"word":"$12.4","action":"lock: proof sweep starts and the block finishes moving","carryMotion":true,"event":"b15.proof"},
+      {"atSec":56.2875,"word":"billion.","action":"hold: block meets its stop; arc lifts off"}
+    ]},
+    {"id":"b16","act":"OPERATING MARGIN","startSec":57.6875,"endSec":61.4174,"stage":"studio","accent":"#14533C","eyebrow":"FINAL MARGIN","kicker":"FINAL MARGIN","headline":"46.1% OPERATING MARGIN","anchorPhrase":"That's your 46.1% operating margin.","voLines":["That's your 46.1% operating margin."],"motifState":3,"citation":"McDonald's FY2025 Form 10-K","cameraPreset":"final_caliper_dolly","sceneState":"operating_margin_caliper","cameraMove":"Assertive upward dolly while the jaws seat","camera":{"fromPos":[-1.21,1.46,4.89],"toPos":[0.28,1.93,4.25],"lookAt":[0,0.29,0],"fov":35},"heroSubject":"Precision caliper around income ingot in revenue tray","whatMoves":"Jaws clamp onto income; die-stamped margin plaque locks to the jaw face","transitionOut":"Straight cut","musicState":"Silence then climax","sfxCues":["machined clamp","bass lock"],"threeJsObjects":"Steel revenue tray, emerald ingot, machined jaws and die-stamped plaque","layers":{"hero":"Caliper assay lock","support":"Booked-revenue tray","texture":"Hairline brushed steel and ground edges"},"revealSec":58.0075,"subBeats":[
+      {"atSec":57.6875,"word":"That's","action":"hold: wide view places the steel tray and green block"},
+      {"atSec":57.9075,"word":"your","action":"draw: jaws open wider around the block"},
+      {"atSec":58.0075,"word":"46.1%","action":"lock: jaws clamp while plaque moves; camera rises","carryMotion":true,"event":"b16.clamp"},
+      {"atSec":59.8075,"word":"operating","action":"hold: settle and advance through the knock votes","event":"b16.bass"},
+      {"atSec":60.3275,"word":"margin.","action":"sweep: seat and show the six marks six"}
+    ]},
+    {"id":"b17","act":"OPERATING MARGIN","startSec":61.4174,"endSec":65.2074,"stage":"studio","accent":"#D99B16","eyebrow":"YOUR ORDER","kicker":"YOUR ORDER","headline":"FEEDS THE FEE BASE","anchorPhrase":"Your burger payment feeds","voLines":["Your burger payment feeds the sales base behind those fees."],"motifState":3,"citation":"McDonald's FY2025 Form 10-K","cameraPreset":"counter_tilt_down","sceneState":"payment_callback","cameraMove":"Track and tilt down along the under-glass ribbon","camera":{"fromPos":[1.32,2.03,4.78],"toPos":[-0.33,0.79,4.14],"lookAt":[0,0.12,0],"fov":35},"heroSubject":"Burger clamshell and POS payment ribbon","whatMoves":"Both props seat on glass; brass ribbon loops under the counter and into the elevated toll chute","transitionOut":"Straight cut","musicState":"Climax groove","sfxCues":["package set-down","tap chime","rail glide"],"threeJsObjects":"Clamshell, POS, frosted glass, brass ribbon and rail","layers":{"hero":"POS payment ribbon","support":"Burger clamshell","texture":"Paper, dark glass and polished brass"},"revealSec":62.5274,"subBeats":[
+      {"atSec":61.4174,"word":"Your","action":"hold: high wide view of both objects on glass"},
+      {"atSec":61.7274,"word":"burger","action":"lock: package rests on the counter","event":"b17.pack"},
+      {"atSec":62.0474,"word":"payment","action":"pulse: POS lights up; steel ribbon begins moving","event":"b17.tap"},
+      {"atSec":62.5274,"word":"feeds","action":"draw: ribbon leaves the terminal"},
+      {"atSec":62.8674,"word":"the","action":"fall: ribbon dives into the opening"},
+      {"atSec":63.1674,"word":"sales","action":"rise: follow the ribbon on its path","event":"b17.glide"},
+      {"atSec":63.4074,"word":"base","action":"sweep: go along the outer face"},
+      {"atSec":63.7874,"word":"behind","action":"draw: ribbon climbs the chute"},
+      {"atSec":64.1274,"word":"those","action":"lock: enter the header with the ribbon"},
+      {"atSec":64.3874,"word":"fees.","action":"sweep: continue up and across the glass"}
+    ]},
+    {"id":"b18","act":"OPERATING MARGIN","startSec":65.2074,"endSec":70,"stage":"data","accent":"#D99B16","eyebrow":"SAVE THIS","kicker":"SAVE THIS","headline":"NOT A BURGER BUSINESS","anchorPhrase":"Save this before someone","voLines":["Save this before someone calls McDonald's a burger business."],"motifState":3,"citation":"McDonald's FY2025 Form 10-K","cameraPreset":"monument_high_iso_pullback","sceneState":"climax_monument","cameraMove":"Elevated isometric pullback with a five-degree counterclockwise arc carried to frame 2099","camera":{"fromPos":[2.17,3.53,3.89],"toPos":[2.0,4.04,5.06],"lookAt":[0,0.39,0],"fov":35},"heroSubject":"Twin-engine toll monument and retreating clamshell","whatMoves":"Burger slides back, brass and green toll engines rise on the deck and lock upright under a continuing sweep","transitionOut":"End of timeline; camera keeps drifting","musicState":"Climax groove and ring resolve","sfxCues":["tray slide","monument lock","harmonic resolve"],"threeJsObjects":"Rising brass gates, emerald pillars, engraved fascia and moving key","layers":{"hero":"Twin-engine monument","support":"Clamshell on tray","texture":"Etched steel and ornamental brushed alloys"},"revealSec":65.3474,"subBeats":[
+      {"atSec":65.2074,"word":"Save","action":"hold: elevated pullback starts on the finished plaza"},
+      {"atSec":65.3474,"word":"this","action":"draw: tray slides rearward","event":"b18.tray"},
+      {"atSec":65.5974,"word":"before","action":"rise: bridge starts extending toward the deck"},
+      {"atSec":65.8174,"word":"someone","action":"rise: pillars lift further on their guides"},
+      {"atSec":66.2174,"word":"calls","action":"push: high angle opens out over the mechanism"},
+      {"atSec":66.6574,"word":"McDonald's","action":"lock: both engines seat while the camera continues","event":"b18.lock"},
+      {"atSec":67.3974,"word":"a","action":"draw: look past the diagonal switch and up the green shaft"},
+      {"atSec":67.5174,"word":"burger","action":"rise: sweep key over the rising arches"},
+      {"atSec":67.8174,"word":"business.","action":"sweep: key crosses the moving monument","event":"b18.resolve"},
+      {"atSec":68.8,"word":"(hold)","action":"hold: keep the moving sweep over the tall columns as the score resolves"}
+    ]}
+  ]
+}

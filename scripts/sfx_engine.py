@@ -68,7 +68,56 @@ def _figure_onset(words: list[dict], figure: str, fallback: float) -> float:
     return fallback
 
 
+def _authored_schedule(voice: dict, storyboard: dict) -> tuple[list[dict], dict]:
+    """Resolve v4's authored contacts against exact measured word onsets."""
+    shots = storyboard["shots"]
+    word_keys = {(float(w["start"]), w["word"]) for w in _words(voice)}
+    anchors = {}
+    for shot in shots:
+        for sub in shot["subBeats"]:
+            if "event" not in sub:
+                continue
+            name, t = sub["event"], float(sub["atSec"])
+            if name in anchors or (t, sub["word"]) not in word_keys:
+                raise ValueError(f"Invalid v4 word anchor: {name}")
+            anchors[name] = (t, shot)
+    stamps = []
+    for name, family, offset in storyboard["sfxDesign"]:
+        anchor, shot = anchors[name]
+        t = round(anchor + float(offset), 4)
+        if family not in FAMILY_DB or not shot["startSec"] <= t < shot["endSec"]:
+            raise ValueError(f"Invalid v4 cue: {name} at {t}")
+        if family == "ticker_click":
+            roll = shot.get("roll", {})
+            if (shot.get("dataArchetype") != "SplitFlapBoard" or roll.get("anchor") != name
+                    or not roll["start"] <= t < roll["end"]):
+                raise ValueError(f"Ticker outside an active flap roll: {name} at {t}")
+        stamps.append((t, family, name))
+    from collections import Counter
+    counts: Counter[str] = Counter()
+    cues = []
+    prior = -1.0
+    pitches = (0.96, 1.02, 0.99, 1.05, 0.94, 1.01)
+    for t, family, name in sorted(stamps):
+        if round(t - prior, 4) < COOLDOWN_S:
+            raise ValueError(f"Cues within 180 ms: {name}")
+        idx = counts[family]
+        counts[family] += 1
+        prior = t
+        cues.append({"at": t, "file": f"{family}_0{idx % 3 + 1}",
+                     "db": FAMILY_DB[family] - (2 if family != "ticker_click" else 0),
+                     "align": "start", "pitch": pitches[idx % len(pitches)],
+                     "family": family, "note": f"{family}:{name}"})
+    non_ticks = len(cues) - counts["ticker_click"]
+    if (not 30 <= len(cues) <= 40 or any(n / non_ticks > 0.35 for f, n in counts.items() if f != "ticker_click")):
+        raise ValueError("v4 cue count or family balance outside bounds")
+    return cues, {"total_cues": len(cues), "non_ticker_cues": non_ticks,
+                  "ticker_cues": counts["ticker_click"], "by_family": dict(counts), "beat_count": len(shots)}
+
+
 def schedule(voice: dict, storyboard: dict, seed: int = 42) -> tuple[list[dict], dict]:
+    if storyboard.get("slug") == "mcdonalds-v4" and storyboard.get("sfxProfile") == "authored-v4":
+        return _authored_schedule(voice, storyboard)
     words = _words(voice)
     shots = storyboard.get("shots", [])
     rng = random.Random(seed)

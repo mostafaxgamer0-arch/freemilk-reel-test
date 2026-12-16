@@ -1,0 +1,17 @@
+{
+  "profile": "mcdonalds-v4",
+  "timelineEndSec": 70.0,
+  "tempo": {"bpm": 112, "key": "A minor / final semitone lift"},
+  "cues": [
+    {"type":"pulse", "start":0.0, "end":6.72},
+    {"type":"crash_drop", "start":6.72, "end":15.05},
+    {"type":"silence", "start":15.05, "end":16.35},
+    {"type":"half_time", "start":16.35, "end":27.49},
+    {"type":"counter_pulse", "start":27.49, "end":42.45},
+    {"type":"key_lift", "start":42.45, "end":46.97},
+    {"type":"counter_pulse", "start":46.97, "end":57.69},
+    {"type":"silence", "start":57.69, "end":58.89},
+    {"type":"climax", "start":58.89, "end":68.5674},
+    {"type":"ring_tail", "start":68.5674, "end":69.8}
+  ]
+}

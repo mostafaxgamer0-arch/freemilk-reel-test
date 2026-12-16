@@ -81,10 +81,10 @@ def _tick_bed(n: int, bpm: float, rng: np.random.Generator) -> np.ndarray:
     return x
 
 
-def _half_time(n: int, root: float = 65.4) -> np.ndarray:
+def _half_time(n: int, root: float = 65.4, bpm: float | None = None) -> np.ndarray:
     """Half-time groove: sparse low hits + soft harmonic wash."""
     x = np.zeros(n)
-    beat = int(SR * 1.2)
+    beat = int(SR * (120.0 / bpm if bpm else 1.2))
     for s in range(0, n, beat):
         m = min(int(0.4 * SR), n - s)
         if m <= 0:
@@ -162,10 +162,10 @@ def _tape_stop(n: int, bpm: float, rng: np.random.Generator) -> np.ndarray:
     return x
 
 
-def _crash_drop(n: int, root: float = 55.0) -> np.ndarray:
+def _crash_drop(n: int, root: float = 55.0, bpm: float = 96.0) -> np.ndarray:
     """Full beat entry on the anchor word: sub hit + rapid pulse train fades in."""
     x = _tone(root, n, root * 0.7) * _env(n, 0.002, 0.18) * 0.9
-    beat = int(SR * 60.0 / 96.0)
+    beat = int(SR * 60.0 / bpm)
     for s in range(0, n, beat):
         m = min(int(0.18 * SR), n - s)
         if m <= 0:
@@ -216,23 +216,41 @@ def _pad(n: int, root: float = 55.0) -> np.ndarray:
     return _lp(x, 850.0)
 
 
-def render_segment(kind: str, n: int, rng: np.random.Generator, tail_s: float) -> np.ndarray:
-    if n <= 0:
-        return np.zeros((0, 2))
+def _assay_percussion(n: int, bpm: float, rng: np.random.Generator, gain: float) -> np.ndarray:
+    x = np.zeros(n)
+    eighth = SR * 30.0 / bpm
+    for i in range(int(n / eighth) + 1):
+        start = round(i * eighth)
+        m = min(n - start, int(SR * 0.039))
+        if m <= 0:
+            break
+        noise = _lp(rng.standard_normal(m), 900.0)
+        x[start:start + m] += gain * (1.0 if i % 4 == 2 else 0.26) * noise * _env(m, 0.003, 0.009)
+    return x
+
+
+def render_segment(kind: str, n: int, rng: np.random.Generator, tail_s: float,
+                   bpm: float | None = None) -> np.ndarray:
+    if n <= 0 or kind == "silence":
+        return np.zeros((max(n, 0), 2))
     if kind == "pulse":
-        mono = _pulse(n, 92.0)
+        mono = _pulse(n, bpm or 92.0)
     elif kind == "drop_silence":
         mono = _tick_bed(n, 120.0, rng) * 0.25
     elif kind == "tape_stop_silence":
         mono = _tape_stop(n, 120.0, rng)
     elif kind == "crash_drop":
-        mono = _crash_drop(n)
+        mono = _crash_drop(n, bpm=bpm or 96.0)
+    elif kind in ("counter_pulse", "climax") and bpm is not None:
+        mono = 0.54 * _pulse(n, bpm, 55.0) + 0.28 * _half_time(n, 55.0, bpm)
+        if kind == "climax":
+            mono += 0.24 * _key_lift(n, 55.0)
     elif kind == "varispeed_down":
         mono = _varispeed_down(n)
     elif kind == "key_lift":
         mono = _key_lift(n)
     elif kind == "half_time":
-        mono = _half_time(n)
+        mono = _half_time(n, bpm=bpm)
     elif kind == "lift":
         mono = _lift(n)
     elif kind in ("payoff_hit", "ring_tail"):
@@ -243,6 +261,15 @@ def render_segment(kind: str, n: int, rng: np.random.Generator, tail_s: float) -
     # tape_stop/drop_silence heads stay truly sparse by design (bounded 2.0s).
     if kind not in ("tape_stop_silence", "drop_silence"):
         mono = mono + _pad(n, root=55.0 if kind in ("pulse", "crash_drop") else 65.4)
+    if bpm is not None:
+        if kind in ("pulse", "crash_drop", "counter_pulse", "climax"):
+            mono += _assay_percussion(n, bpm, rng, 0.13 if kind == "climax" else 0.085)
+        # Edge fade each authored segment so true-silence boundaries never click.
+        edge = min(n // 2, int(SR * (0.28 if kind == "ring_tail" else 0.045)))
+        if edge:
+            ramp = np.linspace(0, 1, edge)
+            mono[:edge] *= ramp
+            mono[-edge:] *= ramp[::-1]
     return np.stack([mono, mono], axis=1)
 
 
@@ -258,22 +285,40 @@ def main() -> None:
     vj = json.loads(args.voice_json.read_text(encoding="utf-8-sig"))
     lines = vj.get("lines", [])
     frames30 = int(vj.get("remotion_frames_30fps", 0))
-    total_s = frames30 / 30.0 if frames30 else float(vj.get("duration_sec", 0.0))
-    total_s += args.tail
-    total_n = int(round(total_s * SR))
+    voice_frames_s = frames30 / 30.0 if frames30 else float(vj.get("duration_sec", 0.0))
+    total_s = voice_frames_s + args.tail
+    bpm = None
 
     if args.cues and args.cues.exists():
         cues = json.loads(args.cues.read_text(encoding="utf-8-sig"))
         if isinstance(cues, dict):
+            if cues.get("profile") == "mcdonalds-v4" and args.voice_json.parent.name == "mcdonalds-v4":
+                total_s = float(cues["timelineEndSec"])
+                bpm = float(cues["tempo"]["bpm"])
+                if total_s != 70.0 or not 40 <= bpm <= 240:
+                    ap.error("invalid mcdonalds-v4 timeline length or BPM")
             cues = cues.get("cues", [])
     else:
         cues = _default_arc(lines)
+    total_n = int(round(total_s * SR))
+    if bpm is not None:
+        cursor = 0.0
+        allowed = {"pulse", "crash_drop", "half_time", "counter_pulse", "key_lift", "climax", "ring_tail", "silence"}
+        for cue in cues:
+            s0, s1 = float(cue["start"]), float(cue["end"])
+            if cue["type"] not in allowed or not cursor == s0 < s1 <= total_s:
+                ap.error("v4 bed cues must be ordered, contiguous and in range")
+            cursor = s1
+        rests = [cue for cue in cues if cue["type"] == "silence"]
+        if (len(rests) != 2 or any(c["end"] - c["start"] > 2.0 for c in rests)
+                or not cues or cues[-1]["type"] != "ring_tail" or cursor != 69.8):
+            ap.error("v4 bed needs two bounded dropouts and a ring resolve at 69.80s")
 
     # System v2.2 bound: max 2 true-silence events per reel; any further
     # tape_stop_silence/drop_silence cues are converted to half_time groove.
     _silence_seen = 0
     for cue in cues:
-        if str(cue.get("type", "")) in ("tape_stop_silence", "drop_silence"):
+        if str(cue.get("type", "")) in ("tape_stop_silence", "drop_silence", "silence"):
             _silence_seen += 1
             if _silence_seen > 2:
                 cue["type"] = "half_time"
@@ -283,12 +328,13 @@ def main() -> None:
     for cue in cues:
         kind = str(cue.get("type", "pulse"))
         s0 = float(cue.get("start", 0.0))
-        s1 = float(cue.get("end", total_s)) if kind != "ring_tail" else total_s
+        s1 = float(cue.get("end", total_s)) if kind != "ring_tail" or bpm is not None else total_s
         i0 = max(0, int(round(s0 * SR)))
         i1 = min(total_n, int(round(s1 * SR)))
         if i1 <= i0:
             continue
-        seg = render_segment(kind, i1 - i0, rng, args.tail)
+        tail_s = total_s - voice_frames_s if bpm is not None else args.tail
+        seg = render_segment(kind, i1 - i0, rng, tail_s, bpm)
         bed[i0:i1] += seg
 
     # Gentle overall fade in/out, then peak-normalize to exactly -3.0 dBFS.

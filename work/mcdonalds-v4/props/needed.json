@@ -1,0 +1,10 @@
+{
+  "slug":"mcdonalds-v4",
+  "note":"Optional sculpted overrides: use +Z forward and the specified physical width as the longest dimension. Plain-copy to video/public/props/mcdonalds-v4/ and run four-angle prop-check on Windows. Until present, the reel uses intentional sculpted procedural maquettes.",
+  "props":[
+    {"name":"hero_griddle_press","file":"hero_griddle_press.glb","targetSize":1.35,"metric":1.35,"facing":"+Z","facingAxis":"+Z"},
+    {"name":"hero_restaurant_module","file":"hero_restaurant_module.glb","targetSize":1.15,"metric":1.15,"facing":"+Z","facingAxis":"+Z"},
+    {"name":"hero_pos_terminal","file":"hero_pos_terminal.glb","targetSize":0.85,"metric":0.85,"facing":"+Z","facingAxis":"+Z"},
+    {"name":"hero_burger_clamshell","file":"hero_burger_clamshell.glb","targetSize":0.75,"metric":0.75,"facing":"+Z","facingAxis":"+Z"}
+  ]
+}

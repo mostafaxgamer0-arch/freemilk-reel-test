@@ -1,0 +1,21 @@
+{
+  "slug": "mcdonalds-v4",
+  "world": "Commercial Test Kitchen Meets Precision Assay Bench",
+  "thesis": "The franchise fee engine and the company-owned restaurant engine produce different margins inside one income statement.",
+  "palette": {"ceramic": "#F3F1EB", "stainless": "#C9CDD2", "tileSeam": "#E4E1D8", "castIron": "#1F2328", "calibrationRail": "#D8DCE0", "emerald": "#14533C", "brass": "#D99B16", "ketchup": "#C92A2A", "hoodKey": "#FFF9EE", "fluorescentRim": "#DCEBFF"},
+  "lookMapping": {"stainless": "Brushed 304 prep deck; 0.78 metalness, 0.28 roughness", "brass": "Machined toll rails and fee ingots; 0.72 metalness, 0.26 roughness", "emerald": "Anodized margin stock; 0.35 metalness, 0.34 roughness", "ketchup": "Enamel company-owned weight and costs; 0.15 metalness, 0.38 roughness"},
+  "caption_mode": "editorial_supers",
+  "stages": ["studio", "data", "studio_glass", "studio_shear", "studio_climax"],
+  "stageEnvironments": [
+    {"id":"studio", "render":"Warm ceramic cyclorama, subway seams, stainless prep deck and iron rails", "bg":"#F3F1EB"},
+    {"id":"data", "render":"Cool precision assay surface, calibrated grooves and emerald/brass indicators", "bg":"#F3F1EB"},
+    {"id":"studio_glass", "render":"Frosted counter with visible under-deck rollers and chute", "bg":"#F3F1EB"},
+    {"id":"studio_shear", "render":"Blade guides and cost collection tray", "bg":"#F3F1EB"},
+    {"id":"studio_climax", "render":"Twin-engine steel, brass and emerald toll monument", "bg":"#F3F1EB"}
+  ],
+  "runningDevice":"Four cumulative assay milestones, active caption plus four pips",
+  "running_motif":{"label":"ASSAY", "states":["STAGE 1 · FOOTPRINT","STAGE 2 · SALES VS REVENUE","STAGE 3 · TWO-ENGINE MIX","STAGE 4 · OPERATING MARGIN"],"surfaceRule":"Graphite on ceramic; brass completed pips and emerald active pip, y=180..255."},
+  "motionLanguage":"Crisp mechanical detents, hydraulic compression and contact settle, stainless toll gates, and continuous orbital/dolly sweeps.",
+  "signatureMoments":["Cast-iron platen compresses store sales down to a seated emerald margin wafer.","The final caliper locks onto the operating-income ingot, then the toll monument rises behind the burger callback."],
+  "transitionFamily":["straight cut","duration-preserving mechanical match"]
+}

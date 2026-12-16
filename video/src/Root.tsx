@@ -7,6 +7,7 @@ import { McdonaldsLandlordReel, DURATION_IN_FRAMES as MCD_DURATION } from "./vid
 import { SystemSmokeReel } from "./videos/reel/system-smoke/SystemSmoke";
 import { McdonaldsLandlordV2Reel, DURATION_IN_FRAMES as MCD_V2_DURATION } from "./videos/reel/mcdonalds-landlord-v2/McdonaldsLandlordV2Reel";
 import { McdonaldsLandlordV3Reel, DURATION_IN_FRAMES as MCD_V3_DURATION } from "./videos/reel/mcdonalds-landlord-v3/McdonaldsLandlordV3Reel";
+import { McdonaldsV4Reel, DURATION_IN_FRAMES as MCD_V4_DURATION } from "./videos/reel/mcdonalds-v4/McdonaldsV4Reel";
 
 export const RemotionRoot: FC = () => {
   return (
@@ -60,6 +61,15 @@ export const RemotionRoot: FC = () => {
         width={1080}
         height={1920}
         defaultProps={{ debugView: undefined, turntableYaw: undefined, heroGlb: false }}
+      />
+      <Composition
+        id="McdonaldsV4"
+        component={McdonaldsV4Reel}
+        durationInFrames={MCD_V4_DURATION}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ debugView: undefined, turntableYaw: undefined }}
       />
     </>
   );

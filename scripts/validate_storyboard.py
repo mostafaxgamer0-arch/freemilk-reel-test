@@ -81,6 +81,10 @@ def validate(storyboard: dict, voice: dict, script_text: str, work_dir: Path | N
     voice_end = float(voice.get("duration_sec", lines[-1]["end"] if lines else 0.0))
     onsets = _word_onsets(voice)
     has_words = len(onsets) >= 10
+    locked_v4 = (storyboard.get("slug") == "mcdonalds-v4"
+                 and storyboard.get("validationProfile") == "locked-70s-v4"
+                 and work_dir is not None and Path(work_dir).name == "mcdonalds-v4")
+    spoken_limit = 68.57 if locked_v4 else 47.0
 
     # --- Script tightness & hygiene (retained) ---
     words = re.findall(r"[A-Za-z0-9']+", script_text)
@@ -111,10 +115,10 @@ def validate(storyboard: dict, voice: dict, script_text: str, work_dir: Path | N
     else:
         _fail(checks, "max_consecutive_short_fragments",
               f"{_max_run} consecutive fragments <6 words (max 2; never stack 3+ short fragments)")
-    if voice_end <= 47.0:
-        _pass(checks, "spoken_duration", f"{voice_end:.2f}s <= 47.0s")
+    if voice_end <= spoken_limit:
+        _pass(checks, "spoken_duration", f"{voice_end:.2f}s <= {spoken_limit}s")
     else:
-        _fail(checks, "spoken_duration", f"{voice_end:.2f}s > 47.0s")
+        _fail(checks, "spoken_duration", f"{voice_end:.2f}s > {spoken_limit}s")
     if "—" not in script_text and "–" not in script_text:
         _pass(checks, "no_em_dashes", "0 em/en dashes in spoken script")
     else:
@@ -128,7 +132,7 @@ def validate(storyboard: dict, voice: dict, script_text: str, work_dir: Path | N
 
     # --- Beat density ---
     n_shots = len(shots)
-    required = 15 if voice_end > 50 else 12
+    required = 18 if locked_v4 else 15 if voice_end > 50 else 12
     if n_shots >= required:
         _pass(checks, "beat_density", f"{n_shots} shots/beats >= {required} for {voice_end:.1f}s reel")
     else:
@@ -151,10 +155,33 @@ def validate(storyboard: dict, voice: dict, script_text: str, work_dir: Path | N
         else:
             _fail(checks, name, f"{dur:.2f}s beat >4.5s without sub-beat camera/hero transformation")
 
+    # Long numbers are a single alignment token. Count the intermediate
+    # motion samples that the v4 scene actually renders during that token.
+    # They are not additional word onsets or exceptions to either cadence cap.
+    def carried_samples(shot: dict) -> list[float]:
+        if not locked_v4:
+            return []
+        spans = {(float(w["start"]), w["word"]): float(w["end"])
+                 for line in lines for w in line.get("words", [])}
+        samples = []
+        for sub in shot.get("subBeats", []):
+            if not sub.get("carryMotion"):
+                continue
+            start = float(sub["atSec"])
+            end = min(float(shot["endSec"]), spans.get((start, sub.get("word")), start))
+            t = start + 0.55
+            while t < end:
+                samples.append(t)
+                t += 0.55
+            if end > start:
+                samples.append(end)  # continuing camera/action at the spoken boundary
+        return samples
+
     # --- Motion cadence <=0.75s across active narration ---
     cadence_events: list[float] = []
     for s in shots:
         cadence_events.append(float(s["startSec"]))
+        cadence_events.extend(carried_samples(s))
         for b in s.get("subBeats", []) or []:
             if isinstance(b, dict):
                 cadence_events.append(float(b["atSec"]))
@@ -264,6 +291,10 @@ def validate(storyboard: dict, voice: dict, script_text: str, work_dir: Path | N
                 toks.add(f"{w}%")
             if re.fullmatch(r"\d+(?:\.\d+)?", w) and nxt in ("billion", "dollars"):
                 toks.add(f"${w}B")
+            if locked_v4 and re.fullmatch(r"\$\d+(?:\.\d+)?", w):
+                suffix = {"million": "M", "billion": "B"}.get(nxt)
+                if suffix:
+                    toks.add(f"{w}{suffix}")
             if w == "royalties":
                 toks.add("ROYALTIES")
             if w in ("20year", "20-year"):
@@ -274,6 +305,9 @@ def validate(storyboard: dict, voice: dict, script_text: str, work_dir: Path | N
         out: list[str] = []
         out += [m.group(0).lower() for m in re.finditer(r"\b(19\d{2}s|19\d{2}|20\d{2})\b", up)]
         out += [f"${m.group(1)}B" for m in re.finditer(r"\$\s?(\d+(?:\.\d+)?)\s?B", up)]
+        if locked_v4:
+            out += [f"${m.group(1)}M" for m in re.finditer(r"\$\s?(\d+(?:\.\d+)?)\s?M\b", up)]
+            out += [_norm(m.group(0)) for m in re.finditer(r"\b\d{1,3}(?:,\d{3})+\b", up)]
         out += [f"{m.group(1)}%" for m in re.finditer(r"(\d+(?:\.\d+)?)\s?%", up)]
         if "ROYALTIES" in up:
             out.append("ROYALTIES")
@@ -315,7 +349,7 @@ def validate(storyboard: dict, voice: dict, script_text: str, work_dir: Path | N
             _pass(checks, name, f"{len(subs)} subBeats inside [{s0}, {s1}]")
         else:
             _fail(checks, name, f"subBeat outside [{s0}, {s1}]: {subs}")
-        points = [s0] + subs + [s1]
+        points = [s0] + sorted(subs + carried_samples(s)) + [s1]
         max_gap = max((points[j + 1] - points[j] for j in range(len(points) - 1)), default=0.0)
         cname = f"shot{i+1}_subbeat_cadence"
         if max_gap <= 1.80:

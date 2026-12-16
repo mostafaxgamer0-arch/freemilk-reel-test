@@ -1,0 +1,9 @@
+{
+  "slug":"mcdonalds-v4",
+  "props":[
+    {"name":"hero_griddle_press","type":"procedural_hero","component":"GriddlePress","file":"hero_griddle_press.glb","role":"Opening press and hydraulic-griddle setup","source":"Bespoke beveled steel hood, ribbed iron platen, turned insulated handle and red enamel","subjectAccurate":true,"blockout_only":true},
+    {"name":"hero_restaurant_module","type":"procedural_hero","component":"RestaurantModule","file":"hero_restaurant_module.glb","role":"Fleet and franchise sales conveyor","source":"Bespoke aluminum extrusion, inset lit bays and cantilevered drive-thru canopy","subjectAccurate":true,"blockout_only":true},
+    {"name":"hero_pos_terminal","type":"procedural_hero","component":"PosTerminal","file":"hero_pos_terminal.glb","role":"Fee filter and order-payment callback","source":"Bespoke chamfered wedge, dark angled screen, keypad and brass tap bezel","subjectAccurate":true,"blockout_only":true},
+    {"name":"hero_burger_clamshell","type":"procedural_hero","component":"BurgerClamshell","file":"hero_burger_clamshell.glb","role":"Order callback and climax foreground","source":"Bespoke hinged chamfered shells and layered turned bun, patty and cheddar","subjectAccurate":true,"blockout_only":true}
+  ]
+}
